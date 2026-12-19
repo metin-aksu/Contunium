@@ -230,23 +230,23 @@ src/reports/report7.ts(1,27): error <span class="n">TS2307</span>: Cannot find m
             <h3>Correct answers</h3>
             <p>Across six tasks.</p>
           </div>
-          <div class="figure">18/18 <small>with Contunium, 15/18 without</small></div>
+          <div class="figure">18/18 <small>with Contunium, 14/18 without</small></div>
           <ul>
-            <li>Without it, a failing lint run's output was cut from the middle, and the agent said it could not give the counts.</li>
-            <li>With it, the same command kept its whole output and the view gave the counts exactly.</li>
+            <li>Without it, long output was cut from the middle: in two lint runs the agent said it could not give the counts, and a Jest run lost part of a failure.</li>
+            <li>With it, the same commands kept their whole output and the views gave the counts exactly.</li>
           </ul>
         </div>
         <div class="result hi">
           <div class="title">
             <div class="title-row"><h3>A full checkup</h3><span class="badge">Longest task</span></div>
-            <p>Tests, type check and lint in one session.</p>
+            <p>Four long outputs in one session.</p>
           </div>
-          <div class="figure">−34% <small>input tokens</small></div>
+          <div class="figure">−41% <small>input tokens</small></div>
           <ul>
-            <li>544k input tokens → 359k</li>
-            <li>8 turns instead of 16</li>
-            <li>17.4 KB of tool output instead of 41.5 KB</li>
-            <li>94 s instead of 116 s</li>
+            <li>434k input tokens → 257k</li>
+            <li>7 turns instead of 13</li>
+            <li>17.4 KB of tool output instead of 52.4 KB</li>
+            <li>88 s instead of 123 s</li>
           </ul>
         </div>
         <div class="result">
@@ -254,13 +254,13 @@ src/reports/report7.ts(1,27): error <span class="n">TS2307</span>: Cannot find m
             <h3>What the agent reads</h3>
             <p>Tool output in the five single-tool tasks.</p>
           </div>
-          <div class="figure">−59% <small>62 KB → 25 KB</small></div>
+          <div class="figure">−59% <small>62 KB → 26 KB</small></div>
           <ul>
             <li>tsc: 10.2 → 3.5 KB</li>
             <li>Jest: 9.8 → 4.0 KB</li>
             <li>ESLint: 9.8 KB, cut short → 4.0 KB, complete</li>
-            <li>Vitest: 7.3 → 4.6 KB</li>
-            <li>A log file: 24.9 → 9.3 KB</li>
+            <li>Vitest: 7.3 → 4.0 KB</li>
+            <li>A log file: 24.7 → 10.2 KB</li>
           </ul>
         </div>
       </div>

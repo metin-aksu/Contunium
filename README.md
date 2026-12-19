@@ -63,15 +63,15 @@ The same tasks in real Claude Code sessions with Contunium on and off: real test
 
 | Task | Correct answers, off → on | Tool output the agent read, off → on |
 |---|---|---|
-| Vitest run | 3/3 → 3/3 | 7.3 → 4.6 KB |
-| Jest run | 3/3 → 3/3 | 9.8 → 4.0 KB |
+| Vitest run | 3/3 → 3/3 | 7.3 → 4.0 KB |
+| Jest run | 2/3 → 3/3 | 9.8 → 4.0 KB |
 | tsc | 3/3 → 3/3 | 10.2 → 3.5 KB |
 | ESLint | 1/3 → 3/3 | 9.8 KB, cut short → 4.0 KB |
-| A log file | 3/3 → 3/3 | 24.9 → 9.3 KB |
-| A full checkup: tests, type check and lint | 2/3 → 3/3 | 41.5 → 17.4 KB |
+| A log file | 3/3 → 3/3 | 24.7 → 10.2 KB |
+| A full checkup: tests, type check, lint and a log | 2/3 → 3/3 | 52.4 → 17.4 KB |
 
-- Without Contunium, the failing lint run's output was cut from the middle and the agent said it could not give the counts. With it, the view gave them exactly.
-- In the full checkup the session used 34% fewer input tokens (544k → 359k) and half the turns (16 → 8).
+- Without Contunium, long output was cut from the middle: in two lint runs the agent said it could not give the counts, and a Jest run lost part of a failure. With it, the same commands kept their whole output and the views gave the counts exactly.
+- In the full checkup the session used 41% fewer input tokens (434k → 257k) and about half the turns (13 → 7).
 - On a single short task the total input stays about the same, since most of it is Claude Code's own system prompt. The gain grows with the session.
 
 The tasks, their projects and the script are in this repository: `pnpm bench` in `app/`.

@@ -52,8 +52,17 @@ describe("compressLog on real logs", () => {
         expect(byteLength(view)).toBeLessThanOrEqual(budget);
 
         const all = records(text);
-        const [, from, counts] = /^… (\d+) log records(?: from .+ to .+)?: (.+); records that differ only in numbers and ids are shown once, with a count$/.exec(view.split("\n")[0]!)!;
+        const [, from, counts, told = ""] = /^… (\d+) log records(?: from .+ to .+)?: (.+); records that differ only in numbers and ids are shown once, with a count(; one record of each kind is below(?:, and (?:the error|both errors|all \d+ errors))?|; (?:the error is|both errors are|all \d+ errors are) below)?$/.exec(view.split("\n")[0]!)!;
         expect(Number(from)).toBe(all.length);
+        // "One record of each kind is below" only when no kind is left out; "all 7 errors" only when each error record's first line is in the view.
+        expect(told.includes("one record of each kind")).toBe(!/^… \d+ other kinds? of record not shown/m.test(view));
+        const errors = all.filter((record) => record.level === "error");
+        const lines = new Set(view.split("\n").map(firstLine));
+        const which = errors.length === 1 ? "the error" : errors.length === 2 ? "both errors" : `all ${errors.length} errors`;
+        if (told.includes("error")) {
+          expect(told).toMatch(new RegExp(`(, and ${which}|; ${which} (is|are) below)$`));
+          for (const record of errors) expect(lines).toContain(record.lines[0]);
+        } else if (errors.length) expect(errors.some((record) => !lines.has(record.lines[0]!))).toBe(true);
         // Each level as the log names it, counted exactly; errors first.
         const named = counts!.split(", ").map((part) => /^(\d+) (.+)$/.exec(part.replace("crashes printed", "crash printed"))!);
         for (const [, count, name] of named) expect(all.filter((record) => record.name === name).length).toBe(Number(count));
@@ -76,12 +85,15 @@ describe("compressLog on real logs", () => {
     expect(view).toContain("2026-12-17 02:06:58,138 ERROR [orders] charge failed for order 4033\nTraceback (most recent call last):");
     expect(view).toContain("PaymentError: card_declined for order 4033");
     expect(view).toMatch(/^2026-12-17 02:06:58,380 ERROR \[orders\] charge failed for order 4070 … \[7 more lines, the same as the first one's apart from 4070\]$/m);
-    expect(view).toMatch(/^… 3 library frames not shown\njson\.decoder\.JSONDecodeError: Expecting value/m);
+    // Frames of more than a line are named: a count alone sent agents to the lines.
+    expect(view).toMatch(/^… 3 library frames not shown: json\/__init__\.py:\d+ in loads, json\/decoder\.py:\d+ in decode, json\/decoder\.py:\d+ in raw_decode\njson\.decoder\.JSONDecodeError: Expecting value/m);
     expect(view).toMatch(/^json\.decoder\.JSONDecodeError: Illegal trailing comma before end of object/m);
     expect(view).not.toContain("lib/python3");
     // The two at the end are shown, and counted with their kind.
-    expect(view).toMatch(/^… 192 more like it \(195 in all\), the last at 2026-12-17 02:06:59,127$/m);
-    expect(view.split("\n")[0]).toMatch(/^… 258 log records from 2026-12-17 02:06:57,945 to 2026-12-17 02:06:59,127: 6 ERROR, 1 crash printed without a time, 24 WARNING, 209 INFO, 18 DEBUG;/);
+    // The numbers that differ, spread: the orders that are not there are the five that failed.
+    expect(view).toMatch(/^… 192 more like it \(195 in all; order 4000–4199 but not 4033, 4070, 4107, 4144, 4181; in 10–99ms\), the last at 2026-12-17 02:06:59,127$/m);
+    expect(view).toMatch(/^… 22 more like it \(24 in all; took 1016–1895ms\), the last at 2026-12-17 02:06:59,127$/m);
+    expect(view.split("\n")[0]).toMatch(/^… 258 log records from 2026-12-17 02:06:57,945 to 2026-12-17 02:06:59,127: 6 ERROR, 1 crash printed without a time, 24 WARNING, 209 INFO, 18 DEBUG;.*; one record of each kind is below, and all 7 errors$/);
   });
 
   test("for a file, each line starts with its line number in it", () => {
@@ -95,7 +107,7 @@ describe("compressLog on real logs", () => {
       expect(rest!.startsWith(firstLine(lines[Number(number) - 1]!)) || firstLine(rest!) === lines[Number(number) - 1]).toBe(true);
     }
     expect(view).toContain("45: 2026-12-17 02:06:58,138 ERROR [orders] charge failed for order 4033\n46: Traceback (most recent call last):");
-    expect(view).toMatch(/^… 192 more like it \(195 in all\), the last on line 307 at 2026-12-17 02:06:59,127$/m);
+    expect(view).toMatch(/^… 192 more like it \(195 in all; order 4000–4199 but not 4033, 4070, 4107, 4144, 4181; in 10–99ms\), the last on line 307 at 2026-12-17 02:06:59,127$/m);
     expect(view.split("\n").at(-1)).toMatch(/^331: json\.decoder\.JSONDecodeError: Illegal trailing comma/);
     // Given room for both, the view is the same without them.
     const roomy = (numbers: boolean) => compressLog(text, 100_000, numbers)!;
@@ -113,9 +125,12 @@ describe("compressLog on real logs", () => {
   test("a Go panic keeps the project's frames and counts the runtime's", () => {
     const view = compressLog(fixture("log-go.txt"), 4096)!;
     expect(view).toContain("panic: runtime error: index out of range [0] with length 0");
-    expect(view).toMatch(/^main\.main\.func1\(.*\)\n\t\/home\/dev\/app\/main\.go:63 \+0x74\n… 3 library frames not shown\nmain\.main\(\)$/m);
     expect(view).toContain("exit status 2");
-    expect(view).not.toContain("zsortfunc.go");
+    // The runtime's frames go in last; left out, they are named, at whatever budget that is.
+    const named = "main.go:63 +0x74\n… 3 library frames not shown: sort.partialInsertionSort_func, sort.pdqsort_func, sort.Slice\nmain.main()";
+    const views = [2000, 2400, 2800, 3200, 3500, 4096].map((budget) => compressLog(fixture("log-go.txt"), budget)!);
+    expect(views.filter((each) => each.includes(named)).length).toBeGreaterThan(0);
+    for (const each of views) expect(each.includes("zsortfunc.go") || each.includes(named)).toBe(true);
     // slog's errors carry no stack: every one is shown.
     expect(view.match(/level=ERROR msg="charge failed"/g)).toHaveLength(5);
   });
@@ -131,7 +146,9 @@ describe("compressLog on real logs", () => {
     const view = compressLog(fixture("log-compose-postgres.txt"), 4096)!;
     expect(view).toMatch(/ERROR: {2}relation "orders" does not exist at character 15\ndb-1 +\| .* STATEMENT: {2}SELECT \* FROM orders WHERE status = 'open'$/m);
     expect(view).toMatch(/FATAL: {2}password authentication failed for user "app"\ndb-1 +\| .* DETAIL: {2}Connection matched/m);
-    expect(view).toMatch(/statement: BEGIN;\n… 19 more like it, the last at 2026-12-17 02:08:03\.153 UTC$/m);
+    // A unit after a space stays; the server's process id has no word before it and is not spread.
+    expect(view).toMatch(/statement: BEGIN;\n… 19 more like it \(duration 0\.008–0\.072 ms\), the last at 2026-12-17 02:08:03\.153 UTC$/m);
+    expect(view).not.toMatch(/RedisJSON_V \d/);
     expect(view).toContain("# WARNING: Redis does not require authentication");
   });
 
@@ -142,7 +159,7 @@ describe("compressLog on real logs", () => {
   });
 
   test("pino's times are read as milliseconds", () => {
-    expect(compressLog(fixture("log-compose.txt"), 4096)).toMatch(/^… 131 more like it \(134 in all\), the last at 2026-12-16T13:44:49\.102Z$/m);
+    expect(compressLog(fixture("log-compose.txt"), 4096)).toMatch(/^… 131 more like it \(134 in all; req 0–198; responseTime 0\.81–49\.67\), the last at 2026-12-16T13:44:49\.102Z$/m);
   });
 });
 
@@ -152,7 +169,8 @@ describe("compressLog", () => {
   test("records that differ in numbers, hex ids and uuids are one kind", () => {
     const text = lines(40, (i) => `2026-12-17T02:07:${String(i).padStart(2, "0")}.000Z INFO job ${i}0${i} done in ${i}ms by worker ${(0xabc123 + i).toString(16)} for ${crypto.randomUUID()}`);
     const view = compressLog(text, 4096)!;
-    expect(view).toMatch(/^… 36 more like it \(40 in all\), the last at 2026-12-17T02:07:39\.000Z$/m);
+    // Hex ids and uuids are not numbers to spread; the time is not either.
+    expect(view).toMatch(/^… 36 more like it \(40 in all; job 000–39039; in 0–39ms\), the last at 2026-12-17T02:07:39\.000Z$/m);
   });
 
   test("a folded record says what its other lines have that the first one's do not, when that is short", () => {
@@ -203,7 +221,7 @@ describe("compressLog", () => {
       "2026-12-17 02:07:02,000 INFO [orders] started again",
     ].join("\n");
     expect(compressLog(text, 4096)!.split("\n")[0]).toBe(
-      "… 5 log records from 2026-12-17 02:07:00,000 to 2026-12-17 02:07:02,000: 2 crashes printed without a time, 1 WARNING, 2 INFO; records that differ only in numbers and ids are shown once, with a count",
+      "… 5 log records from 2026-12-17 02:07:00,000 to 2026-12-17 02:07:02,000: 2 crashes printed without a time, 1 WARNING, 2 INFO; records that differ only in numbers and ids are shown once, with a count; one record of each kind is below, and both errors",
     );
   });
 

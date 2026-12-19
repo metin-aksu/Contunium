@@ -14,14 +14,16 @@ import { logRecordLine, SERVICE_PREFIX } from "./classify.ts";
 //
 // Records that differ only in numbers and ids are of one kind. The view
 // shows each kind once, where it first came, followed by a count of the
-// others ("… 28 more like it, the last at …"): first the errors, then the
+// others and the spread of the numbers that differ ("… 28 more like it
+// (30 in all; took 1012–1987ms), the last at …"): first the errors, then the
 // warnings, the other records of errors, the kinds that repeat, the rest.
 // Stack frames inside libraries (node_modules, the JDK, site-packages, Go's
-// own packages) are counted, not shown. The last few records are always
-// shown. Kinds left out are counted at the end, so every record is shown or
-// counted. The first line counts the records by level, as the log names
-// them: what an agent would otherwise count with grep. For a file, each line
-// can start with its line number in it ("45: …").
+// own packages) are counted, not shown, and named when they take more than a
+// line each. The last few records are always shown. Kinds left out are
+// counted at the end, so every record is shown or counted. The first line
+// counts the records by level, as the log names them, and says so when every
+// error is in the view: what an agent would otherwise count with grep. For a
+// file, each line can start with its line number in it ("45: …").
 
 type Level = "error" | "warning" | "other";
 
@@ -98,7 +100,12 @@ export function compressLog(text: string, budget: number, lineNumbers = false): 
   if (records.length < 3) return null;
 
   const view = new LogView(budget, lineNumbers);
-  view.add(view.piece(Rank.Always), [tallyLine(records)]);
+  // The tally says what is all there: a record of each kind, every error. Agents grepped the log for both. The layout
+  // makes room for the longest claim; a shorter one, or none, takes its place when the view holds less.
+  const tally = tallyLine(records);
+  const errors = records.filter((record) => record.level === "error").length;
+  const claim = (everyKind: boolean, everyError: boolean) => `${tally}${told(errors, everyKind, everyError)}`;
+  view.add(view.piece(Rank.Always), [claim(true, true)]);
   const tail = lastRecords(records, budget, (record) => byteLength(view.lines(record).join("\n")) + 1);
   const tailPiece = view.piece(Rank.Always);
   const kinds = new Map<string, Kind>();
@@ -124,24 +131,28 @@ export function compressLog(text: string, budget: number, lineNumbers = false): 
     }
     const first = view.record(record);
     const repeats = view.piece(REPEATS[record.level], { needs: first });
-    const fold = view.add(repeats, [], { marker: foldMarker(kinds.size, 0, 0) });
+    const fold = view.add(repeats, [], { marker: foldMarker(kinds.size, 0, 0, "") });
     kinds.set(key, new Kind(record, first, repeats, fold));
   }
   view.finish();
 
   let id = 0;
   for (const kind of kinds.values()) {
-    kind.fold.marker = foldMarker(id++, kind.more, kind.total, kind.lastTime, lineNumbers ? kind.lastLine : undefined);
+    kind.fold.marker = foldMarker(id++, kind.more, kind.total, kind.spread(), kind.lastTime, lineNumbers ? kind.lastLine : undefined);
     // The kinds most of the log is made of go in first: between Details and Frames, by how often they came.
     if (kind.level === "other") view.pieces[kind.first]!.rank = kind.more ? Rank.Details + 1 / (kind.more + 1) : Rank.Frames;
   }
 
+  /** Every error record in the view: each kind's first, and the others of the kind, the last records of the log aside. */
+  const allErrors = (shown: boolean[]) => [...kinds.values()].every((kind) => kind.level !== "error" || (shown[kind.first] && (!kind.more || shown[kind.repeats])));
+  const tell = (text: string, shown: boolean[]) => text.replace(claim(true, true), claim(!hidden(kinds, shown).kinds, allErrors(shown)));
+
   const full = layout(view.segments, view.pieces, budget);
-  if (!hidden(kinds, full.shown).kinds) return full.text;
+  if (!hidden(kinds, full.shown).kinds) return tell(full.text, full.shown);
   // Room for the count of kinds left out, as long as it can get.
   const room = byteLength(hiddenLine({ kinds: kinds.size, error: records.length, warning: records.length, other: records.length })) + 1;
   const shorter = layout(view.segments, view.pieces, budget - room);
-  return `${shorter.text}\n${hiddenLine(hidden(kinds, shorter.shown))}`;
+  return `${tell(shorter.text, shorter.shown)}\n${hiddenLine(hidden(kinds, shorter.shown))}`;
 }
 
 class Kind {
@@ -157,6 +168,9 @@ class Kind {
   total = 1;
   lastTime?: string;
   lastLine: number;
+  /** The numbers of the first line, its time aside, and their values in each record of the kind; null when they do not line up. */
+  private readonly slots: Slot[] | null;
+  private values: string[][] | null;
 
   constructor(record: LogRecord, first: number, repeats: number, fold: { marker?: Marker }) {
     this.level = record.level;
@@ -166,13 +180,101 @@ class Kind {
     this.body = bodyOf(record);
     this.lastTime = timeOf(record.head);
     this.lastLine = record.numbers[0]!;
+    this.slots = numbersOf(record.head);
+    this.values = this.slots?.map((slot) => [slot.value]) ?? null;
   }
 
   saw(record: LogRecord): void {
     this.total++;
     this.lastTime = timeOf(record.head) ?? this.lastTime;
     this.lastLine = record.numbers[0]!;
+    const values = numbersOf(record.head);
+    if (!values || values.length !== this.values?.length) this.values = null;
+    else values.forEach((slot, i) => this.values![i]!.push(slot.value));
   }
+
+  /**
+   * The numbers that differ between the records of the kind, each after the word before it: "took 1012–1987ms",
+   * "order 4000–4199 but not 4033, 4070". What an agent would otherwise work out with grep and sort.
+   */
+  spread(): string {
+    if (!this.slots || !this.values || this.total < 2) return "";
+    const parts: string[] = [];
+    this.slots.forEach((slot, i) => {
+      const values = this.values![i]!;
+      if (!slot.word || values.every((value) => value === values[0])) return;
+      const numbers = values.map(Number).sort((a, b) => a - b);
+      const low = numbers[0]!;
+      const high = numbers.at(-1)!;
+      const text = (n: number) => values.find((value) => Number(value) === n)!;
+      let part = `${slot.word}${slot.equals ? "=" : " "}${text(low)}–${text(high)}${slot.unit}`;
+      if (numbers.every(Number.isInteger) && new Set(numbers).size === numbers.length && numbers.length >= MISSING_FROM) {
+        const missing = high - low + 1 - numbers.length;
+        if (missing >= 1 && missing <= MISSING) {
+          const have = new Set(numbers);
+          const gaps: number[] = [];
+          for (let n = low; n <= high; n++) if (!have.has(n)) gaps.push(n);
+          part += ` but not ${gaps.join(", ")}`;
+        }
+      }
+      parts.push(part);
+    });
+    const text = parts.slice(0, SLOTS).join("; ");
+    return text.length <= SPREAD ? text : "";
+  }
+}
+
+/** A number in a record's first line: the word before it and the unit after it, the same in every record of the kind. */
+interface Slot {
+  value: string;
+  word: string;
+  /** "ms=96": the range keeps the form, "ms=10–99". */
+  equals: boolean;
+  unit: string;
+}
+
+/** At most this many numbers are spread, in at most this many characters. */
+const SLOTS = 3;
+const SPREAD = 160;
+/** Numbers that run from one to another, each once, with at most this many missing, name those missing: ids, mostly. */
+const MISSING = 5;
+const MISSING_FROM = 10;
+/** A number; with more than one dot it is an address or a version. */
+const NUMBER = /\d+(?:\.\d+)*/g;
+/** The word before a number, apart from it: "order 4000", "ms=96"; not "RedisJSON_V1" nor "user42", which are names. */
+const WORD_BEFORE = /([A-Za-z_]\w*)([^\w\n]{1,2})$/;
+/** "96ms", "3.2 ms"; not the next field's name ("4000 ms=96"). */
+const UNIT_AFTER = /^(?:[A-Za-zµ]{1,3}\b|%| (?:ms|us|µs|ns|s|sec|secs|seconds|[KMGT]i?B|bytes)\b)(?![=:])/;
+
+/** The numbers in a record's first line, its time, ids and addresses aside; null for an access log, whose kinds are by path. */
+function numbersOf(head: string): Slot[] | null {
+  if (ACCESS.test(head)) return null;
+  const time = timeSpan(head);
+  const blank = (match: string) => " ".repeat(match.length);
+  const text = head.replace(UUID, blank).replace(HEX, (match) => (/[a-f]|^0x/i.test(match) ? blank(match) : match));
+  const slots: Slot[] = [];
+  for (const match of text.matchAll(NUMBER)) {
+    const start = match.index;
+    const end = start + match[0].length;
+    if (time && start < time[1] && end > time[0]) continue;
+    const value = match[0];
+    const after = text.slice(end, end + 9);
+    const dotted = value.split(".").length > 2;
+    const before = dotted ? null : WORD_BEFORE.exec(text.slice(Math.max(time?.[1] ?? 0, start - 30), start));
+    slots.push({ value, word: before?.[1] ?? "", equals: before?.[2] === "=", unit: UNIT_AFTER.exec(after)?.[0] ?? "" });
+  }
+  return slots;
+}
+
+/** Where a record's time is in its first line. */
+function timeSpan(head: string): [number, number] | undefined {
+  for (const pattern of TIMES) {
+    const match = pattern.exec(head);
+    if (!match) continue;
+    const start = match.index + match[0].indexOf(match[1]!);
+    return [start, start + match[1]!.length];
+  }
+  return undefined;
 }
 
 /** Where a kind's first record goes in; other kinds get theirs when all are read: the most repeated first. */
@@ -226,9 +328,16 @@ class LogView extends Builder {
     for (let i = 1; i < record.lines.length; ) {
       const span = libraryFrame(rests, i);
       if (span) {
+        // Frames in a row are one segment, whose marker names them when they take more than a line each.
+        const names: string[] = [];
+        let end = i;
+        for (let next = span; next; next = end < rests.length ? libraryFrame(rests, end) : 0) {
+          names.push(frameName(rests.slice(end, end + next)));
+          end += next;
+        }
         frames ??= this.piece(Rank.Rest, { needs: piece });
-        this.add(frames, shown.slice(i, i + span), { marker: framesMarker(1) });
-        i += span;
+        this.add(frames, shown.slice(i, end), { marker: framesMarker(names, end - i > names.length) });
+        i = end;
         continue;
       }
       if (own++ < RECORD_LINES) this.add(piece, [shown[i]!]);
@@ -404,6 +513,14 @@ function levels({ error, warning, other }: Record<Level, number>, all: boolean):
   return all ? parts.join(", ") : parts.filter((part) => !part.startsWith("0 ")).join(", ");
 }
 
+/** "; one record of each kind is below, and all 7 errors", "; all 7 errors are below", "; one record of each kind is below", or "". */
+function told(errors: number, everyKind: boolean, everyError: boolean): string {
+  const which = errors === 1 ? "the error" : errors === 2 ? "both errors" : `all ${errors} errors`;
+  const all = errors > 0 && everyError;
+  if (everyKind) return all ? `; one record of each kind is below, and ${which}` : "; one record of each kind is below";
+  return all ? `; ${which} ${errors === 1 ? "is" : "are"} below` : "";
+}
+
 /** "258 log records from … to …: 6 ERROR, 1 crash printed without a time, 24 WARNING, 209 INFO, 18 DEBUG". */
 function tallyLine(records: LogRecord[]): string {
   const times = records.map((record) => timeOf(record.head)).filter((time) => time !== undefined);
@@ -445,16 +562,44 @@ function hiddenLine(left: { kinds: number } & Record<Level, number>): string {
 
 /**
  * Its own key: the counts of two kinds never add up. "In all" counts the records of the kind among the last
- * of the log too, which are shown: "… 192 more like it (195 in all), the last on line 329 at …".
+ * of the log too, which are shown; the spread is of them all:
+ * "… 192 more like it (195 in all; order 4000–4199 but not 4033; in 30–98ms), the last on line 329 at …".
  */
-function foldMarker(id: number, count: number, total: number, time?: string, line?: number): Marker {
-  const all = total > count + 1 ? ` (${total} in all)` : "";
+function foldMarker(id: number, count: number, total: number, spread: string, time?: string, line?: number): Marker {
+  const about = [total > count + 1 ? `${total} in all` : "", spread].filter(Boolean).join("; ");
+  const all = about ? ` (${about})` : "";
   const last = line !== undefined ? `, the last on line ${line}${time ? ` at ${time}` : ""}` : time ? `, the last at ${time}` : "";
   return { key: `fold ${id}`, count, text: (n) => `… ${n} more like it${all}${last}` };
 }
 
-function framesMarker(count: number): Marker {
-  return { key: "frames", count, text: (n) => `… ${plural(n, "library frame")} not shown` };
+/**
+ * Frames of more than a line each (Python's, Go's) are named: "… 3 library frames not shown: json/__init__.py:352 in
+ * loads, …". A count alone sent agents to the lines, to see what was in them.
+ */
+function framesMarker(names: string[], named: boolean): Marker {
+  const list = names.join(", ");
+  const say = named && names.length <= FRAME_NAMES && list.length <= FRAME_LIST ? `: ${list}` : "";
+  return {
+    key: say ? `frames ${list}` : "frames",
+    count: names.length,
+    text: (n) => `… ${plural(n, "library frame")} not shown${n === names.length ? say : ""}`,
+  };
+}
+
+/** At most this many frames are named, in at most this many characters. */
+const FRAME_NAMES = 4;
+const FRAME_LIST = 200;
+const PYTHON_FRAME = /File "([^"]+)", line (\d+)(?:, in (.+))?$/;
+const PYTHON_INSIDE = /(?:site-packages|dist-packages|lib[/\\]python[\d.]*)[/\\](.+)$/;
+
+/** A library frame, short: Python's file inside the library, its line and function; Go's function. */
+function frameName(lines: string[]): string {
+  const first = lines[0]!.trim();
+  const python = PYTHON_FRAME.exec(first);
+  if (!python) return first.replace(/^(?:at|from) /, "").replace(/\([^()]*\)$/, "");
+  const path = python[1]!;
+  const inside = PYTHON_INSIDE.exec(path)?.[1] ?? path.split(/[/\\]/).at(-1)!;
+  return `${inside}:${python[2]}${python[3] ? ` in ${python[3]}` : ""}`;
 }
 
 function recordLinesMarker(count: number): Marker {

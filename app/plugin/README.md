@@ -8,7 +8,7 @@ When a command or a file read prints more than a few KB, Contunium stores the wh
 - **Type checks** (tsc): every different error, each repeated error once with the number of places and the folders they are in.
 - **Linters** (ESLint): every rule broken, at its first place, the rest counted by rule.
 - **Package installs** (npm, pnpm): the errors, with compiler output kept.
-- **Logs**: each kind of record once, errors first, with how many more like it and when the last came; a log read from a file keeps its line numbers.
+- **Logs**: each kind of record once, errors first, with how many more like it, the range of the numbers that differ (durations, ids and which of them are missing) and when the last came; the first line says when a record of each kind and every error are shown; library frames are named, not shown; a log read from a file keeps its line numbers.
 
 Other long output shows its start, the lines that look like errors, and its end. A view always says what it left out, so the agent knows when it has everything it needs. Patches, source code and output the agent shaped itself (`grep`, `sed -n`, a range of a file) are left alone.
 

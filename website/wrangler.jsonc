@@ -1,0 +1,9 @@
+// The Cloudflare Worker that serves this folder at https://contunium.com.
+// Cloudflare builds it from GitHub's main branch with `npx wrangler deploy`;
+// without this file, wrangler writes the same settings on every build.
+{
+  "name": "contunium",
+  "compatibility_date": "2026-12-16",
+  "observability": { "enabled": true },
+  "assets": { "directory": "." }
+}

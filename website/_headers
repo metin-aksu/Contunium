@@ -1,0 +1,10 @@
+# Response headers for every page and file of the site (read by Cloudflare, not served).
+# Strict-Transport-Security: browsers that have seen the site use https for six months, even for an http:// link.
+# X-Content-Type-Options: files are taken as the type the server gives, never guessed.
+# X-Frame-Options and frame-ancestors: no other site can show this one inside its own page.
+/*
+  Strict-Transport-Security: max-age=15552000
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'
+  Referrer-Policy: strict-origin-when-cross-origin

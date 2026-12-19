@@ -2,7 +2,7 @@
 
 <h1 align="center">Contunium</h1>
 
-<p align="center"><b>All the errors. Fewer tokens.</b><br>A Claude Code plugin that keeps long tool output out of your agent's context.</p>
+<p align="center"><b>All the errors. Fewer tokens.</b><br>A Claude Code plugin that keeps long tool output out of your agent's context.<br><a href="https://contunium.com">contunium.com</a></p>
 
 When Claude Code runs your tests, type checks, linters or installs, or reads a long log, the whole output lands in its context window, and most of it is passing tests, repeated errors and routine lines. Contunium gives the agent a short view made for that tool instead: failures first, everything left out counted. The full output stays on your machine, and the agent can search it for any line the view left out.
 

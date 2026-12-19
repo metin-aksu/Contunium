@@ -1,6 +1,6 @@
 {
   "name": "contunium",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Keeps large tool output out of the context window. Long command output and big log or data file reads are indexed locally; the agent gets a short summary and searches for the rest. Nothing leaves your machine.",
   "author": { "name": "Metin Aksu" },
   "license": "MIT",

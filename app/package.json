@@ -1,6 +1,6 @@
 {
   "name": "contunium",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Local-first context saver for AI coding agents: keeps large tool output out of the context window and lets the agent search it.",
   "type": "module",
   "license": "MIT",
@@ -10,7 +10,7 @@
     "url": "git+https://github.com/metin-aksu/Contunium.git",
     "directory": "app"
   },
-  "homepage": "https://github.com/metin-aksu/Contunium#readme",
+  "homepage": "https://contunium.com",
   "bugs": "https://github.com/metin-aksu/Contunium/issues",
   "private": true,
   "bin": {

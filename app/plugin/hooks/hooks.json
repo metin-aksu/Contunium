@@ -1,0 +1,365 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "if": "Bash(npm *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(pnpm *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(yarn *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(bun *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(npx *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(bunx *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(uv *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(poetry *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(pipenv *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(bundle *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(vitest *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(jest *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(mocha *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(ava *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(tsc *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(eslint *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(biome *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(playwright *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(cypress *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(turbo *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(nx *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(pytest *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(py.test *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(tox *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(nox *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(mypy *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(pyright *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(ruff *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(flake8 *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(pylint *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(cargo *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(go *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(golangci-lint *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(make *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(gradle *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(gradlew *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(mvn *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(mvnw *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(dotnet *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(swift *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(xcodebuild *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(bazel *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(ctest *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(rspec *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(rake *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(mix *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(phpunit *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(deno *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(python -m *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(python3 -m *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(python3.* -m *)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(./*)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(node_modules/*)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(vendor/bin/*)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "if": "Bash(bin/*)",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash|Read",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/hook.mjs\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+Error: ERR_PNPM_PACKAGE_MANAGER_ADD_RESOLVE_LATEST
+
+  × adding a new package
+  ╰─▶ Failed to resolve the latest version of contunium-no-such-package-zz9: Failed to fetch metadata from https://registry.npmjs.org/contunium-no-such-package-zz9: HTTP status client error (404 Not Found)
+

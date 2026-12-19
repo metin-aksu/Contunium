@@ -1,0 +1,108 @@
+src/orders/order1.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order1.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order10.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order10.ts(4,22): error TS18048: 'order.customer' is possibly 'undefined'.
+src/orders/order10.ts(5,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order11.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order11.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order12.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order12.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order13.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order13.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order14.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order14.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order15.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order15.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order16.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order16.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order17.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order17.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order18.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order18.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order19.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order19.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order2.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order2.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order20.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order20.ts(4,22): error TS18048: 'order.customer' is possibly 'undefined'.
+src/orders/order20.ts(5,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order21.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order21.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order22.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order22.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order23.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order23.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order24.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order24.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order25.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order26.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order27.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order28.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order29.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order3.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order3.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order30.ts(4,22): error TS18048: 'order.customer' is possibly 'undefined'.
+src/orders/order30.ts(5,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order31.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order32.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order33.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order34.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order35.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order36.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order37.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order38.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order39.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order4.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order4.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order40.ts(4,22): error TS18048: 'order.customer' is possibly 'undefined'.
+src/orders/order40.ts(5,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order41.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order42.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order43.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order44.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order45.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order46.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order47.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order48.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order49.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order5.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order5.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order50.ts(4,22): error TS18048: 'order.customer' is possibly 'undefined'.
+src/orders/order50.ts(5,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order51.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order52.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order53.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order54.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order55.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order56.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order57.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order58.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order59.ts(4,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order6.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order6.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order60.ts(4,22): error TS18048: 'order.customer' is possibly 'undefined'.
+src/orders/order60.ts(5,69): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order7.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order7.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order8.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order8.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/orders/order9.ts(2,10): error TS2305: Module '"../money.ts"' has no exported member 'formatMoney'.
+src/orders/order9.ts(4,74): error TS2339: Property 'total' does not exist on type 'Order'.
+src/reports/report1.ts(4,15): error TS2741: Property 'subject' is missing in type 'Order' but required in type 'Ticket'.
+src/reports/report10.ts(2,14): error TS2322: Type 'Map<string, { id: number; lines: never[]; grandTotal: { amount: number; currency: string; }; status: "pending"; }[]>' is not assignable to type 'Map<string, Order[]>'.
+  Type '{ id: number; lines: never[]; grandTotal: { amount: number; currency: string; }; status: "pending"; }[]' is not assignable to type 'Order[]'.
+    Type '{ id: number; lines: never[]; grandTotal: { amount: number; currency: string; }; status: "pending"; }' is not assignable to type 'Order'.
+      Types of property 'status' are incompatible.
+        Type '"pending"' is not assignable to type '"open" | "paid" | "refunded"'.
+src/reports/report2.ts(2,47): error TS2322: Type 'string' is not assignable to type 'number'.
+src/reports/report3.ts(2,14): error TS2741: Property 'currency' is missing in type '{ amount: number; }' but required in type 'Money'.
+src/reports/report4.ts(1,32): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Argument of type 'number' is not assignable to parameter of type 'ArrayLike<unknown>'.
+src/reports/report5.ts(2,22): error TS2554: Expected 2 arguments, but got 1.
+src/reports/report6.ts(1,26): error TS7006: Parameter 'orders' implicitly has an 'any' type.
+src/reports/report6.ts(1,34): error TS7006: Parameter 'status' implicitly has an 'any' type.
+src/reports/report6.ts(2,25): error TS7006: Parameter 'order' implicitly has an 'any' type.
+src/reports/report7.ts(1,27): error TS2307: Cannot find module '../legacy/export.ts' or its corresponding type declarations.
+src/reports/report8.ts(2,14): error TS2322: Type '"pending"' is not assignable to type '"open" | "paid" | "refunded"'.
+src/reports/report9.ts(1,1): error TS2578: Unused '@ts-expect-error' directive.

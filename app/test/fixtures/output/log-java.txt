@@ -1,0 +1,337 @@
+2026-12-17T02:07:00.000Z INFO [orders] processed order 4000 in 96ms
+2026-12-17T02:07:00.033Z INFO [orders] queue depth 28
+2026-12-17T02:07:00.040Z INFO [orders] processed order 4001 in 51ms
+2026-12-17T02:07:00.045Z INFO [orders] processed order 4002 in 94ms
+2026-12-17T02:07:00.052Z INFO [orders] processed order 4003 in 75ms
+2026-12-17T02:07:00.059Z INFO [orders] processed order 4004 in 63ms
+2026-12-17T02:07:00.060Z WARNING [db] slow query took 1163ms
+2026-12-17T02:07:00.066Z INFO [orders] processed order 4005 in 54ms
+2026-12-17T02:07:00.072Z INFO [orders] processed order 4006 in 62ms
+2026-12-17T02:07:00.078Z INFO [orders] processed order 4007 in 84ms
+2026-12-17T02:07:00.084Z INFO [orders] processed order 4008 in 90ms
+2026-12-17T02:07:00.091Z INFO [orders] processed order 4009 in 27ms
+2026-12-17T02:07:00.096Z INFO [orders] processed order 4010 in 58ms
+2026-12-17T02:07:00.103Z INFO [orders] processed order 4011 in 54ms
+2026-12-17T02:07:00.109Z INFO [orders] processed order 4012 in 13ms
+2026-12-17T02:07:00.115Z INFO [orders] processed order 4013 in 90ms
+2026-12-17T02:07:00.122Z INFO [orders] processed order 4014 in 50ms
+2026-12-17T02:07:00.128Z INFO [orders] processed order 4015 in 90ms
+2026-12-17T02:07:00.128Z WARNING [db] slow query took 1348ms
+2026-12-17T02:07:00.128Z INFO [orders] queue depth 27
+2026-12-17T02:07:00.135Z INFO [orders] processed order 4016 in 22ms
+2026-12-17T02:07:00.141Z INFO [orders] processed order 4017 in 38ms
+2026-12-17T02:07:00.148Z INFO [orders] processed order 4018 in 18ms
+2026-12-17T02:07:00.153Z INFO [orders] processed order 4019 in 65ms
+2026-12-17T02:07:00.160Z INFO [orders] processed order 4020 in 76ms
+2026-12-17T02:07:00.166Z INFO [cache] hit ratio 0.84
+2026-12-17T02:07:00.166Z INFO [orders] processed order 4021 in 60ms
+2026-12-17T02:07:00.172Z INFO [orders] processed order 4022 in 77ms
+2026-12-17T02:07:00.179Z INFO [orders] processed order 4023 in 43ms
+2026-12-17T02:07:00.179Z WARNING [db] slow query took 1359ms
+2026-12-17T02:07:00.185Z INFO [orders] processed order 4024 in 34ms
+2026-12-17T02:07:00.191Z INFO [orders] processed order 4025 in 45ms
+2026-12-17T02:07:00.197Z INFO [orders] processed order 4026 in 98ms
+2026-12-17T02:07:00.198Z WARNING [db] slow query took 1777ms
+2026-12-17T02:07:00.203Z INFO [orders] processed order 4027 in 91ms
+2026-12-17T02:07:00.210Z INFO [cache] hit ratio 0.84
+2026-12-17T02:07:00.210Z INFO [orders] processed order 4028 in 87ms
+2026-12-17T02:07:00.216Z INFO [orders] processed order 4029 in 56ms
+2026-12-17T02:07:00.216Z WARNING [db] slow query took 1818ms
+2026-12-17T02:07:00.225Z INFO [cache] hit ratio 0.84
+2026-12-17T02:07:00.225Z INFO [orders] processed order 4030 in 47ms
+2026-12-17T02:07:00.226Z INFO [orders] queue depth 0
+2026-12-17T02:07:00.247Z INFO [orders] processed order 4031 in 54ms
+2026-12-17T02:07:00.271Z INFO [orders] processed order 4032 in 20ms
+2026-12-17T02:07:00.281Z SEVERE [orders] charge failed for order 4033
+Worker$PaymentException: could not read the gateway's answer for order 4033
+	at Worker.charge(Worker.java:23)
+	at Worker.main(Worker.java:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.execute(SourceLauncher.java:258)
+	at jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.run(SourceLauncher.java:138)
+	at jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.main(SourceLauncher.java:76)
+Caused by: java.lang.NumberFormatException: For input string: "declined-4033"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:565)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at Worker.charge(Worker.java:21)
+	... 6 more
+
+2026-12-17T02:07:00.283Z INFO [orders] processed order 4034 in 87ms
+2026-12-17T02:07:00.289Z INFO [orders] processed order 4035 in 75ms
+2026-12-17T02:07:00.295Z INFO [orders] processed order 4036 in 85ms
+2026-12-17T02:07:00.302Z INFO [orders] processed order 4037 in 54ms
+2026-12-17T02:07:00.309Z INFO [orders] processed order 4038 in 66ms
+2026-12-17T02:07:00.315Z INFO [orders] processed order 4039 in 49ms
+2026-12-17T02:07:00.322Z INFO [orders] processed order 4040 in 81ms
+2026-12-17T02:07:00.327Z INFO [orders] processed order 4041 in 21ms
+2026-12-17T02:07:00.334Z INFO [cache] hit ratio 0.87
+2026-12-17T02:07:00.334Z INFO [orders] processed order 4042 in 63ms
+2026-12-17T02:07:00.340Z INFO [orders] processed order 4043 in 44ms
+2026-12-17T02:07:00.346Z INFO [orders] processed order 4044 in 68ms
+2026-12-17T02:07:00.352Z INFO [orders] processed order 4045 in 80ms
+2026-12-17T02:07:00.352Z INFO [orders] queue depth 39
+2026-12-17T02:07:00.359Z INFO [orders] processed order 4046 in 39ms
+2026-12-17T02:07:00.365Z INFO [orders] processed order 4047 in 33ms
+2026-12-17T02:07:00.370Z INFO [orders] processed order 4048 in 80ms
+2026-12-17T02:07:00.377Z INFO [orders] processed order 4049 in 88ms
+2026-12-17T02:07:00.384Z INFO [orders] processed order 4050 in 87ms
+2026-12-17T02:07:00.390Z INFO [orders] processed order 4051 in 35ms
+2026-12-17T02:07:00.396Z INFO [orders] processed order 4052 in 24ms
+2026-12-17T02:07:00.402Z INFO [orders] processed order 4053 in 37ms
+2026-12-17T02:07:00.403Z WARNING [db] slow query took 1468ms
+2026-12-17T02:07:00.409Z INFO [orders] processed order 4054 in 22ms
+2026-12-17T02:07:00.414Z INFO [orders] processed order 4055 in 69ms
+2026-12-17T02:07:00.421Z INFO [orders] processed order 4056 in 18ms
+2026-12-17T02:07:00.428Z INFO [orders] processed order 4057 in 89ms
+2026-12-17T02:07:00.435Z INFO [orders] processed order 4058 in 84ms
+2026-12-17T02:07:00.436Z WARNING [db] slow query took 1895ms
+2026-12-17T02:07:00.442Z INFO [orders] processed order 4059 in 81ms
+2026-12-17T02:07:00.442Z WARNING [db] slow query took 1579ms
+2026-12-17T02:07:00.447Z INFO [orders] processed order 4060 in 50ms
+2026-12-17T02:07:00.448Z INFO [orders] queue depth 15
+2026-12-17T02:07:00.453Z INFO [orders] processed order 4061 in 88ms
+2026-12-17T02:07:00.460Z INFO [orders] processed order 4062 in 24ms
+2026-12-17T02:07:00.465Z INFO [orders] processed order 4063 in 44ms
+2026-12-17T02:07:00.472Z INFO [orders] processed order 4064 in 20ms
+2026-12-17T02:07:00.472Z WARNING [db] slow query took 1637ms
+2026-12-17T02:07:00.478Z INFO [cache] hit ratio 0.99
+2026-12-17T02:07:00.478Z INFO [orders] processed order 4065 in 41ms
+2026-12-17T02:07:00.484Z INFO [orders] processed order 4066 in 31ms
+2026-12-17T02:07:00.490Z INFO [orders] processed order 4067 in 56ms
+2026-12-17T02:07:00.495Z INFO [orders] processed order 4068 in 43ms
+2026-12-17T02:07:00.501Z INFO [orders] processed order 4069 in 16ms
+2026-12-17T02:07:00.508Z SEVERE [orders] charge failed for order 4070
+Worker$PaymentException: could not read the gateway's answer for order 4070
+	at Worker.charge(Worker.java:23)
+	at Worker.main(Worker.java:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.execute(SourceLauncher.java:258)
+	at jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.run(SourceLauncher.java:138)
+	at jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.main(SourceLauncher.java:76)
+Caused by: java.lang.NumberFormatException: For input string: "declined-4070"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:565)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at Worker.charge(Worker.java:21)
+	... 6 more
+
+2026-12-17T02:07:00.508Z INFO [orders] processed order 4071 in 69ms
+2026-12-17T02:07:00.515Z INFO [orders] processed order 4072 in 43ms
+2026-12-17T02:07:00.521Z INFO [orders] processed order 4073 in 41ms
+2026-12-17T02:07:00.527Z INFO [orders] processed order 4074 in 80ms
+2026-12-17T02:07:00.527Z WARNING [db] slow query took 1016ms
+2026-12-17T02:07:00.534Z INFO [orders] processed order 4075 in 36ms
+2026-12-17T02:07:00.534Z INFO [orders] queue depth 19
+2026-12-17T02:07:00.540Z INFO [orders] processed order 4076 in 44ms
+2026-12-17T02:07:00.541Z WARNING [db] slow query took 1809ms
+2026-12-17T02:07:00.547Z INFO [orders] processed order 4077 in 19ms
+2026-12-17T02:07:00.552Z INFO [orders] processed order 4078 in 56ms
+2026-12-17T02:07:00.558Z INFO [orders] processed order 4079 in 57ms
+2026-12-17T02:07:00.563Z INFO [orders] processed order 4080 in 95ms
+2026-12-17T02:07:00.569Z INFO [orders] processed order 4081 in 45ms
+2026-12-17T02:07:00.575Z INFO [orders] processed order 4082 in 18ms
+2026-12-17T02:07:00.581Z INFO [cache] hit ratio 0.89
+2026-12-17T02:07:00.581Z INFO [orders] processed order 4083 in 98ms
+2026-12-17T02:07:00.586Z INFO [cache] hit ratio 0.80
+2026-12-17T02:07:00.587Z INFO [orders] processed order 4084 in 80ms
+2026-12-17T02:07:00.593Z INFO [orders] processed order 4085 in 32ms
+2026-12-17T02:07:00.599Z INFO [orders] processed order 4086 in 80ms
+2026-12-17T02:07:00.605Z INFO [orders] processed order 4087 in 93ms
+2026-12-17T02:07:00.611Z INFO [orders] processed order 4088 in 86ms
+2026-12-17T02:07:00.617Z INFO [orders] processed order 4089 in 60ms
+2026-12-17T02:07:00.623Z INFO [orders] processed order 4090 in 22ms
+2026-12-17T02:07:00.623Z INFO [orders] queue depth 35
+2026-12-17T02:07:00.628Z INFO [orders] processed order 4091 in 15ms
+2026-12-17T02:07:00.634Z INFO [cache] hit ratio 0.98
+2026-12-17T02:07:00.634Z INFO [orders] processed order 4092 in 56ms
+2026-12-17T02:07:00.640Z INFO [cache] hit ratio 0.94
+2026-12-17T02:07:00.640Z INFO [orders] processed order 4093 in 28ms
+2026-12-17T02:07:00.646Z INFO [orders] processed order 4094 in 60ms
+2026-12-17T02:07:00.652Z INFO [orders] processed order 4095 in 13ms
+2026-12-17T02:07:00.652Z WARNING [db] slow query took 1331ms
+2026-12-17T02:07:00.659Z INFO [orders] processed order 4096 in 17ms
+2026-12-17T02:07:00.660Z WARNING [db] slow query took 1323ms
+2026-12-17T02:07:00.666Z INFO [orders] processed order 4097 in 13ms
+2026-12-17T02:07:00.672Z INFO [orders] processed order 4098 in 60ms
+2026-12-17T02:07:00.679Z INFO [orders] processed order 4099 in 97ms
+2026-12-17T02:07:00.685Z INFO [orders] processed order 4100 in 16ms
+2026-12-17T02:07:00.692Z INFO [orders] processed order 4101 in 63ms
+2026-12-17T02:07:00.697Z INFO [orders] processed order 4102 in 82ms
+2026-12-17T02:07:00.703Z INFO [orders] processed order 4103 in 42ms
+2026-12-17T02:07:00.709Z INFO [orders] processed order 4104 in 43ms
+2026-12-17T02:07:00.715Z INFO [orders] processed order 4105 in 71ms
+2026-12-17T02:07:00.715Z INFO [orders] queue depth 33
+2026-12-17T02:07:00.722Z INFO [orders] processed order 4106 in 30ms
+2026-12-17T02:07:00.729Z SEVERE [orders] charge failed for order 4107
+Worker$PaymentException: could not read the gateway's answer for order 4107
+	at Worker.charge(Worker.java:23)
+	at Worker.main(Worker.java:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.execute(SourceLauncher.java:258)
+	at jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.run(SourceLauncher.java:138)
+	at jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.main(SourceLauncher.java:76)
+Caused by: java.lang.NumberFormatException: For input string: "declined-4107"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:565)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at Worker.charge(Worker.java:21)
+	... 6 more
+
+2026-12-17T02:07:00.729Z INFO [orders] processed order 4108 in 49ms
+2026-12-17T02:07:00.736Z INFO [orders] processed order 4109 in 53ms
+2026-12-17T02:07:00.743Z INFO [orders] processed order 4110 in 31ms
+2026-12-17T02:07:00.749Z INFO [orders] processed order 4111 in 66ms
+2026-12-17T02:07:00.756Z INFO [orders] processed order 4112 in 72ms
+2026-12-17T02:07:00.757Z WARNING [db] slow query took 1885ms
+2026-12-17T02:07:00.763Z INFO [cache] hit ratio 0.92
+2026-12-17T02:07:00.763Z INFO [orders] processed order 4113 in 92ms
+2026-12-17T02:07:00.769Z INFO [orders] processed order 4114 in 96ms
+2026-12-17T02:07:00.775Z INFO [orders] processed order 4115 in 65ms
+2026-12-17T02:07:00.782Z INFO [orders] processed order 4116 in 93ms
+2026-12-17T02:07:00.883Z INFO [orders] processed order 4117 in 82ms
+2026-12-17T02:07:00.895Z INFO [orders] processed order 4118 in 19ms
+2026-12-17T02:07:00.901Z INFO [orders] processed order 4119 in 47ms
+2026-12-17T02:07:00.906Z INFO [orders] processed order 4120 in 94ms
+2026-12-17T02:07:00.906Z INFO [orders] queue depth 25
+2026-12-17T02:07:00.912Z INFO [orders] processed order 4121 in 56ms
+2026-12-17T02:07:00.919Z INFO [orders] processed order 4122 in 48ms
+2026-12-17T02:07:00.926Z INFO [orders] processed order 4123 in 26ms
+2026-12-17T02:07:00.932Z INFO [orders] processed order 4124 in 13ms
+2026-12-17T02:07:00.938Z INFO [cache] hit ratio 0.87
+2026-12-17T02:07:00.939Z INFO [orders] processed order 4125 in 36ms
+2026-12-17T02:07:00.945Z INFO [orders] processed order 4126 in 70ms
+2026-12-17T02:07:00.946Z WARNING [db] slow query took 1425ms
+2026-12-17T02:07:00.952Z INFO [orders] processed order 4127 in 44ms
+2026-12-17T02:07:00.957Z INFO [orders] processed order 4128 in 82ms
+2026-12-17T02:07:00.964Z INFO [orders] processed order 4129 in 55ms
+2026-12-17T02:07:00.979Z WARNING [db] slow query took 1375ms
+2026-12-17T02:07:00.985Z INFO [orders] processed order 4130 in 58ms
+2026-12-17T02:07:00.992Z INFO [orders] processed order 4131 in 97ms
+2026-12-17T02:07:00.998Z INFO [orders] processed order 4132 in 11ms
+2026-12-17T02:07:01.005Z INFO [orders] processed order 4133 in 69ms
+2026-12-17T02:07:01.012Z INFO [orders] processed order 4134 in 25ms
+2026-12-17T02:07:01.012Z WARNING [db] slow query took 1438ms
+2026-12-17T02:07:01.018Z INFO [orders] processed order 4135 in 76ms
+2026-12-17T02:07:01.019Z INFO [orders] queue depth 19
+2026-12-17T02:07:01.025Z INFO [orders] processed order 4136 in 46ms
+2026-12-17T02:07:01.031Z INFO [orders] processed order 4137 in 43ms
+2026-12-17T02:07:01.037Z INFO [orders] processed order 4138 in 56ms
+2026-12-17T02:07:01.043Z INFO [orders] processed order 4139 in 34ms
+2026-12-17T02:07:01.050Z INFO [orders] processed order 4140 in 93ms
+2026-12-17T02:07:01.050Z WARNING [db] slow query took 1249ms
+2026-12-17T02:07:01.057Z INFO [orders] processed order 4141 in 30ms
+2026-12-17T02:07:01.063Z INFO [orders] processed order 4142 in 77ms
+2026-12-17T02:07:01.069Z INFO [orders] processed order 4143 in 65ms
+2026-12-17T02:07:01.076Z SEVERE [orders] charge failed for order 4144
+Worker$PaymentException: could not read the gateway's answer for order 4144
+	at Worker.charge(Worker.java:23)
+	at Worker.main(Worker.java:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.execute(SourceLauncher.java:258)
+	at jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.run(SourceLauncher.java:138)
+	at jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.main(SourceLauncher.java:76)
+Caused by: java.lang.NumberFormatException: For input string: "declined-4144"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:565)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at Worker.charge(Worker.java:21)
+	... 6 more
+
+2026-12-17T02:07:01.077Z INFO [orders] processed order 4145 in 26ms
+2026-12-17T02:07:01.083Z INFO [orders] processed order 4146 in 67ms
+2026-12-17T02:07:01.090Z INFO [orders] processed order 4147 in 75ms
+2026-12-17T02:07:01.097Z INFO [orders] processed order 4148 in 25ms
+2026-12-17T02:07:01.103Z INFO [orders] processed order 4149 in 43ms
+2026-12-17T02:07:01.109Z INFO [orders] processed order 4150 in 63ms
+2026-12-17T02:07:01.109Z INFO [orders] queue depth 26
+2026-12-17T02:07:01.115Z INFO [cache] hit ratio 0.88
+2026-12-17T02:07:01.115Z INFO [orders] processed order 4151 in 53ms
+2026-12-17T02:07:01.122Z INFO [orders] processed order 4152 in 83ms
+2026-12-17T02:07:01.128Z INFO [orders] processed order 4153 in 94ms
+2026-12-17T02:07:01.134Z INFO [cache] hit ratio 0.93
+2026-12-17T02:07:01.134Z INFO [orders] processed order 4154 in 74ms
+2026-12-17T02:07:01.140Z INFO [orders] processed order 4155 in 47ms
+2026-12-17T02:07:01.146Z INFO [orders] processed order 4156 in 88ms
+2026-12-17T02:07:01.152Z INFO [orders] processed order 4157 in 21ms
+2026-12-17T02:07:01.153Z WARNING [db] slow query took 1167ms
+2026-12-17T02:07:01.159Z INFO [cache] hit ratio 0.98
+2026-12-17T02:07:01.160Z INFO [orders] processed order 4158 in 29ms
+2026-12-17T02:07:01.165Z INFO [orders] processed order 4159 in 76ms
+2026-12-17T02:07:01.171Z INFO [orders] processed order 4160 in 10ms
+2026-12-17T02:07:01.177Z INFO [orders] processed order 4161 in 47ms
+2026-12-17T02:07:01.184Z INFO [orders] processed order 4162 in 71ms
+2026-12-17T02:07:01.190Z INFO [orders] processed order 4163 in 43ms
+2026-12-17T02:07:01.196Z INFO [orders] processed order 4164 in 43ms
+2026-12-17T02:07:01.203Z INFO [orders] processed order 4165 in 28ms
+2026-12-17T02:07:01.203Z INFO [orders] queue depth 31
+2026-12-17T02:07:01.210Z INFO [orders] processed order 4166 in 27ms
+2026-12-17T02:07:01.217Z INFO [cache] hit ratio 0.90
+2026-12-17T02:07:01.217Z INFO [orders] processed order 4167 in 32ms
+2026-12-17T02:07:01.224Z INFO [orders] processed order 4168 in 80ms
+2026-12-17T02:07:01.230Z INFO [cache] hit ratio 0.89
+2026-12-17T02:07:01.231Z INFO [orders] processed order 4169 in 14ms
+2026-12-17T02:07:01.237Z INFO [orders] processed order 4170 in 59ms
+2026-12-17T02:07:01.243Z INFO [cache] hit ratio 0.90
+2026-12-17T02:07:01.244Z INFO [orders] processed order 4171 in 92ms
+2026-12-17T02:07:01.250Z INFO [orders] processed order 4172 in 22ms
+2026-12-17T02:07:01.250Z WARNING [db] slow query took 1097ms
+2026-12-17T02:07:01.257Z INFO [orders] processed order 4173 in 98ms
+2026-12-17T02:07:01.263Z INFO [orders] processed order 4174 in 17ms
+2026-12-17T02:07:01.263Z WARNING [db] slow query took 1537ms
+2026-12-17T02:07:01.268Z INFO [orders] processed order 4175 in 19ms
+2026-12-17T02:07:01.275Z INFO [orders] processed order 4176 in 53ms
+2026-12-17T02:07:01.281Z INFO [orders] processed order 4177 in 85ms
+2026-12-17T02:07:01.286Z INFO [orders] processed order 4178 in 66ms
+2026-12-17T02:07:01.292Z INFO [orders] processed order 4179 in 44ms
+2026-12-17T02:07:01.297Z INFO [orders] processed order 4180 in 32ms
+2026-12-17T02:07:01.298Z INFO [orders] queue depth 37
+2026-12-17T02:07:01.303Z SEVERE [orders] charge failed for order 4181
+Worker$PaymentException: could not read the gateway's answer for order 4181
+	at Worker.charge(Worker.java:23)
+	at Worker.main(Worker.java:41)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.execute(SourceLauncher.java:258)
+	at jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.run(SourceLauncher.java:138)
+	at jdk.compiler/com.sun.tools.javac.launcher.SourceLauncher.main(SourceLauncher.java:76)
+Caused by: java.lang.NumberFormatException: For input string: "declined-4181"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:565)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at Worker.charge(Worker.java:21)
+	... 6 more
+
+2026-12-17T02:07:01.304Z INFO [cache] hit ratio 0.93
+2026-12-17T02:07:01.304Z INFO [orders] processed order 4182 in 14ms
+2026-12-17T02:07:01.310Z INFO [orders] processed order 4183 in 23ms
+2026-12-17T02:07:01.316Z INFO [orders] processed order 4184 in 36ms
+2026-12-17T02:07:01.323Z INFO [orders] processed order 4185 in 50ms
+2026-12-17T02:07:01.329Z INFO [orders] processed order 4186 in 99ms
+2026-12-17T02:07:01.335Z INFO [orders] processed order 4187 in 41ms
+2026-12-17T02:07:01.340Z INFO [orders] processed order 4188 in 81ms
+2026-12-17T02:07:01.347Z INFO [orders] processed order 4189 in 10ms
+2026-12-17T02:07:01.353Z INFO [orders] processed order 4190 in 84ms
+2026-12-17T02:07:01.359Z INFO [orders] processed order 4191 in 21ms
+2026-12-17T02:07:01.360Z WARNING [db] slow query took 1665ms
+2026-12-17T02:07:01.365Z INFO [orders] processed order 4192 in 97ms
+2026-12-17T02:07:01.366Z WARNING [db] slow query took 1320ms
+2026-12-17T02:07:01.372Z INFO [orders] processed order 4193 in 92ms
+2026-12-17T02:07:01.379Z INFO [orders] processed order 4194 in 53ms
+2026-12-17T02:07:01.385Z INFO [orders] processed order 4195 in 42ms
+2026-12-17T02:07:01.386Z INFO [orders] queue depth 37
+2026-12-17T02:07:01.391Z INFO [orders] processed order 4196 in 12ms
+2026-12-17T02:07:01.397Z INFO [orders] processed order 4197 in 64ms
+2026-12-17T02:07:01.403Z INFO [orders] processed order 4198 in 36ms
+2026-12-17T02:07:01.410Z INFO [orders] processed order 4199 in 34ms
+2026-12-17T02:07:01.410Z WARNING [db] slow query took 1334ms
+Exception in thread "main" java.lang.NumberFormatException: For input string: "four"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:565)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at Worker.workers(Worker.java:28)
+	at Worker.main(Worker.java:51)

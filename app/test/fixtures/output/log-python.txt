@@ -1,0 +1,331 @@
+2026-12-17 02:06:57,945 INFO [orders] processed order 4000 in 96ms
+2026-12-17 02:06:57,945 INFO [orders] queue depth 28
+2026-12-17 02:06:57,951 INFO [orders] processed order 4001 in 51ms
+2026-12-17 02:06:57,958 INFO [orders] processed order 4002 in 94ms
+2026-12-17 02:06:57,964 INFO [orders] processed order 4003 in 75ms
+2026-12-17 02:06:57,970 INFO [orders] processed order 4004 in 63ms
+2026-12-17 02:06:57,970 WARNING [db] slow query took 1163ms
+2026-12-17 02:06:57,976 INFO [orders] processed order 4005 in 54ms
+2026-12-17 02:06:57,981 INFO [orders] processed order 4006 in 62ms
+2026-12-17 02:06:57,987 INFO [orders] processed order 4007 in 84ms
+2026-12-17 02:06:57,992 INFO [orders] processed order 4008 in 90ms
+2026-12-17 02:06:57,998 INFO [orders] processed order 4009 in 27ms
+2026-12-17 02:06:58,004 INFO [orders] processed order 4010 in 58ms
+2026-12-17 02:06:58,010 INFO [orders] processed order 4011 in 54ms
+2026-12-17 02:06:58,015 INFO [orders] processed order 4012 in 13ms
+2026-12-17 02:06:58,022 INFO [orders] processed order 4013 in 90ms
+2026-12-17 02:06:58,027 INFO [orders] processed order 4014 in 50ms
+2026-12-17 02:06:58,034 INFO [orders] processed order 4015 in 90ms
+2026-12-17 02:06:58,034 WARNING [db] slow query took 1348ms
+2026-12-17 02:06:58,034 INFO [orders] queue depth 27
+2026-12-17 02:06:58,039 INFO [orders] processed order 4016 in 22ms
+2026-12-17 02:06:58,044 INFO [orders] processed order 4017 in 38ms
+2026-12-17 02:06:58,049 INFO [orders] processed order 4018 in 18ms
+2026-12-17 02:06:58,055 INFO [orders] processed order 4019 in 65ms
+2026-12-17 02:06:58,062 INFO [orders] processed order 4020 in 76ms
+2026-12-17 02:06:58,068 DEBUG [cache] hit ratio 0.84
+2026-12-17 02:06:58,068 INFO [orders] processed order 4021 in 60ms
+2026-12-17 02:06:58,074 INFO [orders] processed order 4022 in 77ms
+2026-12-17 02:06:58,079 INFO [orders] processed order 4023 in 43ms
+2026-12-17 02:06:58,079 WARNING [db] slow query took 1359ms
+2026-12-17 02:06:58,086 INFO [orders] processed order 4024 in 34ms
+2026-12-17 02:06:58,092 INFO [orders] processed order 4025 in 45ms
+2026-12-17 02:06:58,098 INFO [orders] processed order 4026 in 98ms
+2026-12-17 02:06:58,098 WARNING [db] slow query took 1777ms
+2026-12-17 02:06:58,103 INFO [orders] processed order 4027 in 91ms
+2026-12-17 02:06:58,109 DEBUG [cache] hit ratio 0.84
+2026-12-17 02:06:58,110 INFO [orders] processed order 4028 in 87ms
+2026-12-17 02:06:58,115 INFO [orders] processed order 4029 in 56ms
+2026-12-17 02:06:58,115 WARNING [db] slow query took 1818ms
+2026-12-17 02:06:58,121 DEBUG [cache] hit ratio 0.84
+2026-12-17 02:06:58,121 INFO [orders] processed order 4030 in 47ms
+2026-12-17 02:06:58,121 INFO [orders] queue depth 0
+2026-12-17 02:06:58,127 INFO [orders] processed order 4031 in 54ms
+2026-12-17 02:06:58,133 INFO [orders] processed order 4032 in 20ms
+2026-12-17 02:06:58,138 ERROR [orders] charge failed for order 4033
+Traceback (most recent call last):
+  File "/home/dev/app/worker.py", line 44, in <module>
+    charge(order)
+    ~~~~~~^^^^^^^
+  File "/home/dev/app/worker.py", line 26, in charge
+    raise PaymentError(f"card_declined for order {order}")
+PaymentError: card_declined for order 4033
+2026-12-17 02:06:58,170 INFO [orders] processed order 4034 in 87ms
+2026-12-17 02:06:58,175 INFO [orders] processed order 4035 in 75ms
+2026-12-17 02:06:58,181 INFO [orders] processed order 4036 in 85ms
+2026-12-17 02:06:58,186 INFO [orders] processed order 4037 in 54ms
+2026-12-17 02:06:58,192 INFO [orders] processed order 4038 in 66ms
+2026-12-17 02:06:58,198 INFO [orders] processed order 4039 in 49ms
+2026-12-17 02:06:58,204 INFO [orders] processed order 4040 in 81ms
+2026-12-17 02:06:58,209 INFO [orders] processed order 4041 in 21ms
+2026-12-17 02:06:58,216 DEBUG [cache] hit ratio 0.87
+2026-12-17 02:06:58,216 INFO [orders] processed order 4042 in 63ms
+2026-12-17 02:06:58,222 INFO [orders] processed order 4043 in 44ms
+2026-12-17 02:06:58,228 INFO [orders] processed order 4044 in 68ms
+2026-12-17 02:06:58,234 INFO [orders] processed order 4045 in 80ms
+2026-12-17 02:06:58,234 INFO [orders] queue depth 39
+2026-12-17 02:06:58,241 INFO [orders] processed order 4046 in 39ms
+2026-12-17 02:06:58,246 INFO [orders] processed order 4047 in 33ms
+2026-12-17 02:06:58,252 INFO [orders] processed order 4048 in 80ms
+2026-12-17 02:06:58,258 INFO [orders] processed order 4049 in 88ms
+2026-12-17 02:06:58,264 INFO [orders] processed order 4050 in 87ms
+2026-12-17 02:06:58,270 INFO [orders] processed order 4051 in 35ms
+2026-12-17 02:06:58,276 INFO [orders] processed order 4052 in 24ms
+2026-12-17 02:06:58,281 INFO [orders] processed order 4053 in 37ms
+2026-12-17 02:06:58,282 WARNING [db] slow query took 1468ms
+2026-12-17 02:06:58,287 INFO [orders] processed order 4054 in 22ms
+2026-12-17 02:06:58,293 INFO [orders] processed order 4055 in 69ms
+2026-12-17 02:06:58,299 INFO [orders] processed order 4056 in 18ms
+2026-12-17 02:06:58,305 INFO [orders] processed order 4057 in 89ms
+2026-12-17 02:06:58,311 INFO [orders] processed order 4058 in 84ms
+2026-12-17 02:06:58,311 WARNING [db] slow query took 1895ms
+2026-12-17 02:06:58,317 INFO [orders] processed order 4059 in 81ms
+2026-12-17 02:06:58,317 WARNING [db] slow query took 1579ms
+2026-12-17 02:06:58,322 INFO [orders] processed order 4060 in 50ms
+2026-12-17 02:06:58,322 INFO [orders] queue depth 15
+2026-12-17 02:06:58,327 INFO [orders] processed order 4061 in 88ms
+2026-12-17 02:06:58,333 INFO [orders] processed order 4062 in 24ms
+2026-12-17 02:06:58,339 INFO [orders] processed order 4063 in 44ms
+2026-12-17 02:06:58,345 INFO [orders] processed order 4064 in 20ms
+2026-12-17 02:06:58,345 WARNING [db] slow query took 1637ms
+2026-12-17 02:06:58,351 DEBUG [cache] hit ratio 0.99
+2026-12-17 02:06:58,351 INFO [orders] processed order 4065 in 41ms
+2026-12-17 02:06:58,356 INFO [orders] processed order 4066 in 31ms
+2026-12-17 02:06:58,362 INFO [orders] processed order 4067 in 56ms
+2026-12-17 02:06:58,369 INFO [orders] processed order 4068 in 43ms
+2026-12-17 02:06:58,375 INFO [orders] processed order 4069 in 16ms
+2026-12-17 02:06:58,380 ERROR [orders] charge failed for order 4070
+Traceback (most recent call last):
+  File "/home/dev/app/worker.py", line 44, in <module>
+    charge(order)
+    ~~~~~~^^^^^^^
+  File "/home/dev/app/worker.py", line 26, in charge
+    raise PaymentError(f"card_declined for order {order}")
+PaymentError: card_declined for order 4070
+2026-12-17 02:06:58,381 INFO [orders] processed order 4071 in 69ms
+2026-12-17 02:06:58,386 INFO [orders] processed order 4072 in 43ms
+2026-12-17 02:06:58,392 INFO [orders] processed order 4073 in 41ms
+2026-12-17 02:06:58,398 INFO [orders] processed order 4074 in 80ms
+2026-12-17 02:06:58,398 WARNING [db] slow query took 1016ms
+2026-12-17 02:06:58,404 INFO [orders] processed order 4075 in 36ms
+2026-12-17 02:06:58,404 INFO [orders] queue depth 19
+2026-12-17 02:06:58,409 INFO [orders] processed order 4076 in 44ms
+2026-12-17 02:06:58,409 WARNING [db] slow query took 1809ms
+2026-12-17 02:06:58,415 INFO [orders] processed order 4077 in 19ms
+2026-12-17 02:06:58,420 INFO [orders] processed order 4078 in 56ms
+2026-12-17 02:06:58,427 INFO [orders] processed order 4079 in 57ms
+2026-12-17 02:06:58,433 INFO [orders] processed order 4080 in 95ms
+2026-12-17 02:06:58,439 INFO [orders] processed order 4081 in 45ms
+2026-12-17 02:06:58,444 INFO [orders] processed order 4082 in 18ms
+2026-12-17 02:06:58,449 DEBUG [cache] hit ratio 0.89
+2026-12-17 02:06:58,449 INFO [orders] processed order 4083 in 98ms
+2026-12-17 02:06:58,455 DEBUG [cache] hit ratio 0.80
+2026-12-17 02:06:58,455 INFO [orders] processed order 4084 in 80ms
+2026-12-17 02:06:58,461 INFO [orders] processed order 4085 in 32ms
+2026-12-17 02:06:58,467 INFO [orders] processed order 4086 in 80ms
+2026-12-17 02:06:58,473 INFO [orders] processed order 4087 in 93ms
+2026-12-17 02:06:58,480 INFO [orders] processed order 4088 in 86ms
+2026-12-17 02:06:58,486 INFO [orders] processed order 4089 in 60ms
+2026-12-17 02:06:58,492 INFO [orders] processed order 4090 in 22ms
+2026-12-17 02:06:58,492 INFO [orders] queue depth 35
+2026-12-17 02:06:58,499 INFO [orders] processed order 4091 in 15ms
+2026-12-17 02:06:58,504 DEBUG [cache] hit ratio 0.98
+2026-12-17 02:06:58,505 INFO [orders] processed order 4092 in 56ms
+2026-12-17 02:06:58,510 DEBUG [cache] hit ratio 0.94
+2026-12-17 02:06:58,510 INFO [orders] processed order 4093 in 28ms
+2026-12-17 02:06:58,516 INFO [orders] processed order 4094 in 60ms
+2026-12-17 02:06:58,521 INFO [orders] processed order 4095 in 13ms
+2026-12-17 02:06:58,521 WARNING [db] slow query took 1331ms
+2026-12-17 02:06:58,526 INFO [orders] processed order 4096 in 17ms
+2026-12-17 02:06:58,527 WARNING [db] slow query took 1323ms
+2026-12-17 02:06:58,532 INFO [orders] processed order 4097 in 13ms
+2026-12-17 02:06:58,538 INFO [orders] processed order 4098 in 60ms
+2026-12-17 02:06:58,544 INFO [orders] processed order 4099 in 97ms
+2026-12-17 02:06:58,550 INFO [orders] processed order 4100 in 16ms
+2026-12-17 02:06:58,557 INFO [orders] processed order 4101 in 63ms
+2026-12-17 02:06:58,562 INFO [orders] processed order 4102 in 82ms
+2026-12-17 02:06:58,568 INFO [orders] processed order 4103 in 42ms
+2026-12-17 02:06:58,575 INFO [orders] processed order 4104 in 43ms
+2026-12-17 02:06:58,580 INFO [orders] processed order 4105 in 71ms
+2026-12-17 02:06:58,581 INFO [orders] queue depth 33
+2026-12-17 02:06:58,586 INFO [orders] processed order 4106 in 30ms
+2026-12-17 02:06:58,592 ERROR [orders] charge failed for order 4107
+Traceback (most recent call last):
+  File "/home/dev/app/worker.py", line 44, in <module>
+    charge(order)
+    ~~~~~~^^^^^^^
+  File "/home/dev/app/worker.py", line 26, in charge
+    raise PaymentError(f"card_declined for order {order}")
+PaymentError: card_declined for order 4107
+2026-12-17 02:06:58,593 INFO [orders] processed order 4108 in 49ms
+2026-12-17 02:06:58,598 INFO [orders] processed order 4109 in 53ms
+2026-12-17 02:06:58,603 INFO [orders] processed order 4110 in 31ms
+2026-12-17 02:06:58,609 INFO [orders] processed order 4111 in 66ms
+2026-12-17 02:06:58,615 INFO [orders] processed order 4112 in 72ms
+2026-12-17 02:06:58,615 WARNING [db] slow query took 1885ms
+2026-12-17 02:06:58,621 DEBUG [cache] hit ratio 0.92
+2026-12-17 02:06:58,621 INFO [orders] processed order 4113 in 92ms
+2026-12-17 02:06:58,627 INFO [orders] processed order 4114 in 96ms
+2026-12-17 02:06:58,633 INFO [orders] processed order 4115 in 65ms
+2026-12-17 02:06:58,638 INFO [orders] processed order 4116 in 93ms
+2026-12-17 02:06:58,644 INFO [orders] processed order 4117 in 82ms
+2026-12-17 02:06:58,650 INFO [orders] processed order 4118 in 19ms
+2026-12-17 02:06:58,656 INFO [orders] processed order 4119 in 47ms
+2026-12-17 02:06:58,662 ERROR [orders] could not parse webhook payload
+Traceback (most recent call last):
+  File "/home/dev/app/worker.py", line 50, in <module>
+    handle_webhook('{"order": 4120, "status": ')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dev/app/worker.py", line 30, in handle_webhook
+    return json.loads(body)["order"]
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/json/__init__.py", line 371, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/json/decoder.py", line 358, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/json/decoder.py", line 376, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 27 (char 26)
+2026-12-17 02:06:58,665 INFO [orders] processed order 4120 in 94ms
+2026-12-17 02:06:58,665 INFO [orders] queue depth 25
+2026-12-17 02:06:58,671 INFO [orders] processed order 4121 in 56ms
+2026-12-17 02:06:58,677 INFO [orders] processed order 4122 in 48ms
+2026-12-17 02:06:58,683 INFO [orders] processed order 4123 in 26ms
+2026-12-17 02:06:58,688 INFO [orders] processed order 4124 in 13ms
+2026-12-17 02:06:58,694 DEBUG [cache] hit ratio 0.87
+2026-12-17 02:06:58,694 INFO [orders] processed order 4125 in 36ms
+2026-12-17 02:06:58,700 INFO [orders] processed order 4126 in 70ms
+2026-12-17 02:06:58,700 WARNING [db] slow query took 1425ms
+2026-12-17 02:06:58,706 INFO [orders] processed order 4127 in 44ms
+2026-12-17 02:06:58,712 INFO [orders] processed order 4128 in 82ms
+2026-12-17 02:06:58,719 INFO [orders] processed order 4129 in 55ms
+2026-12-17 02:06:58,719 WARNING [db] slow query took 1375ms
+2026-12-17 02:06:58,725 INFO [orders] processed order 4130 in 58ms
+2026-12-17 02:06:58,731 INFO [orders] processed order 4131 in 97ms
+2026-12-17 02:06:58,737 INFO [orders] processed order 4132 in 11ms
+2026-12-17 02:06:58,743 INFO [orders] processed order 4133 in 69ms
+2026-12-17 02:06:58,749 INFO [orders] processed order 4134 in 25ms
+2026-12-17 02:06:58,749 WARNING [db] slow query took 1438ms
+2026-12-17 02:06:58,755 INFO [orders] processed order 4135 in 76ms
+2026-12-17 02:06:58,756 INFO [orders] queue depth 19
+2026-12-17 02:06:58,761 INFO [orders] processed order 4136 in 46ms
+2026-12-17 02:06:58,767 INFO [orders] processed order 4137 in 43ms
+2026-12-17 02:06:58,774 INFO [orders] processed order 4138 in 56ms
+2026-12-17 02:06:58,779 INFO [orders] processed order 4139 in 34ms
+2026-12-17 02:06:58,785 INFO [orders] processed order 4140 in 93ms
+2026-12-17 02:06:58,786 WARNING [db] slow query took 1249ms
+2026-12-17 02:06:58,792 INFO [orders] processed order 4141 in 30ms
+2026-12-17 02:06:58,798 INFO [orders] processed order 4142 in 77ms
+2026-12-17 02:06:58,805 INFO [orders] processed order 4143 in 65ms
+2026-12-17 02:06:58,811 ERROR [orders] charge failed for order 4144
+Traceback (most recent call last):
+  File "/home/dev/app/worker.py", line 44, in <module>
+    charge(order)
+    ~~~~~~^^^^^^^
+  File "/home/dev/app/worker.py", line 26, in charge
+    raise PaymentError(f"card_declined for order {order}")
+PaymentError: card_declined for order 4144
+2026-12-17 02:06:58,811 INFO [orders] processed order 4145 in 26ms
+2026-12-17 02:06:58,818 INFO [orders] processed order 4146 in 67ms
+2026-12-17 02:06:58,823 INFO [orders] processed order 4147 in 75ms
+2026-12-17 02:06:58,829 INFO [orders] processed order 4148 in 25ms
+2026-12-17 02:06:58,836 INFO [orders] processed order 4149 in 43ms
+2026-12-17 02:06:58,841 INFO [orders] processed order 4150 in 63ms
+2026-12-17 02:06:58,841 INFO [orders] queue depth 26
+2026-12-17 02:06:58,847 DEBUG [cache] hit ratio 0.88
+2026-12-17 02:06:58,847 INFO [orders] processed order 4151 in 53ms
+2026-12-17 02:06:58,852 INFO [orders] processed order 4152 in 83ms
+2026-12-17 02:06:58,858 INFO [orders] processed order 4153 in 94ms
+2026-12-17 02:06:58,864 DEBUG [cache] hit ratio 0.93
+2026-12-17 02:06:58,865 INFO [orders] processed order 4154 in 74ms
+2026-12-17 02:06:58,870 INFO [orders] processed order 4155 in 47ms
+2026-12-17 02:06:58,876 INFO [orders] processed order 4156 in 88ms
+2026-12-17 02:06:58,881 INFO [orders] processed order 4157 in 21ms
+2026-12-17 02:06:58,881 WARNING [db] slow query took 1167ms
+2026-12-17 02:06:58,887 DEBUG [cache] hit ratio 0.98
+2026-12-17 02:06:58,887 INFO [orders] processed order 4158 in 29ms
+2026-12-17 02:06:58,893 INFO [orders] processed order 4159 in 76ms
+2026-12-17 02:06:58,900 INFO [orders] processed order 4160 in 10ms
+2026-12-17 02:06:58,905 INFO [orders] processed order 4161 in 47ms
+2026-12-17 02:06:58,910 INFO [orders] processed order 4162 in 71ms
+2026-12-17 02:06:58,916 INFO [orders] processed order 4163 in 43ms
+2026-12-17 02:06:58,922 INFO [orders] processed order 4164 in 43ms
+2026-12-17 02:06:58,928 INFO [orders] processed order 4165 in 28ms
+2026-12-17 02:06:58,928 INFO [orders] queue depth 31
+2026-12-17 02:06:58,934 INFO [orders] processed order 4166 in 27ms
+2026-12-17 02:06:58,940 DEBUG [cache] hit ratio 0.90
+2026-12-17 02:06:58,940 INFO [orders] processed order 4167 in 32ms
+2026-12-17 02:06:58,945 INFO [orders] processed order 4168 in 80ms
+2026-12-17 02:06:58,951 DEBUG [cache] hit ratio 0.89
+2026-12-17 02:06:58,951 INFO [orders] processed order 4169 in 14ms
+2026-12-17 02:06:58,957 INFO [orders] processed order 4170 in 59ms
+2026-12-17 02:06:58,963 DEBUG [cache] hit ratio 0.90
+2026-12-17 02:06:58,963 INFO [orders] processed order 4171 in 92ms
+2026-12-17 02:06:58,968 INFO [orders] processed order 4172 in 22ms
+2026-12-17 02:06:58,968 WARNING [db] slow query took 1097ms
+2026-12-17 02:06:58,974 INFO [orders] processed order 4173 in 98ms
+2026-12-17 02:06:58,980 INFO [orders] processed order 4174 in 17ms
+2026-12-17 02:06:58,980 WARNING [db] slow query took 1537ms
+2026-12-17 02:06:58,986 INFO [orders] processed order 4175 in 19ms
+2026-12-17 02:06:58,991 INFO [orders] processed order 4176 in 53ms
+2026-12-17 02:06:58,998 INFO [orders] processed order 4177 in 85ms
+2026-12-17 02:06:59,004 INFO [orders] processed order 4178 in 66ms
+2026-12-17 02:06:59,010 INFO [orders] processed order 4179 in 44ms
+2026-12-17 02:06:59,015 INFO [orders] processed order 4180 in 32ms
+2026-12-17 02:06:59,015 INFO [orders] queue depth 37
+2026-12-17 02:06:59,021 ERROR [orders] charge failed for order 4181
+Traceback (most recent call last):
+  File "/home/dev/app/worker.py", line 44, in <module>
+    charge(order)
+    ~~~~~~^^^^^^^
+  File "/home/dev/app/worker.py", line 26, in charge
+    raise PaymentError(f"card_declined for order {order}")
+PaymentError: card_declined for order 4181
+2026-12-17 02:06:59,022 DEBUG [cache] hit ratio 0.93
+2026-12-17 02:06:59,022 INFO [orders] processed order 4182 in 14ms
+2026-12-17 02:06:59,028 INFO [orders] processed order 4183 in 23ms
+2026-12-17 02:06:59,034 INFO [orders] processed order 4184 in 36ms
+2026-12-17 02:06:59,041 INFO [orders] processed order 4185 in 50ms
+2026-12-17 02:06:59,046 INFO [orders] processed order 4186 in 99ms
+2026-12-17 02:06:59,052 INFO [orders] processed order 4187 in 41ms
+2026-12-17 02:06:59,058 INFO [orders] processed order 4188 in 81ms
+2026-12-17 02:06:59,064 INFO [orders] processed order 4189 in 10ms
+2026-12-17 02:06:59,070 INFO [orders] processed order 4190 in 84ms
+2026-12-17 02:06:59,076 INFO [orders] processed order 4191 in 21ms
+2026-12-17 02:06:59,076 WARNING [db] slow query took 1665ms
+2026-12-17 02:06:59,082 INFO [orders] processed order 4192 in 97ms
+2026-12-17 02:06:59,083 WARNING [db] slow query took 1320ms
+2026-12-17 02:06:59,089 INFO [orders] processed order 4193 in 92ms
+2026-12-17 02:06:59,095 INFO [orders] processed order 4194 in 53ms
+2026-12-17 02:06:59,102 INFO [orders] processed order 4195 in 42ms
+2026-12-17 02:06:59,102 INFO [orders] queue depth 37
+2026-12-17 02:06:59,108 INFO [orders] processed order 4196 in 12ms
+2026-12-17 02:06:59,115 INFO [orders] processed order 4197 in 64ms
+2026-12-17 02:06:59,121 INFO [orders] processed order 4198 in 36ms
+2026-12-17 02:06:59,127 INFO [orders] processed order 4199 in 34ms
+2026-12-17 02:06:59,127 WARNING [db] slow query took 1334ms
+Traceback (most recent call last):
+  File "/home/dev/app/worker.py", line 60, in <module>
+    workers = load_config("config.json")["workers"]
+              ~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/dev/app/worker.py", line 35, in load_config
+    return json.load(f)
+           ~~~~~~~~~^^^
+  File "/usr/local/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/json/__init__.py", line 306, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook,
+        array_hook=array_hook, **kw)
+  File "/usr/local/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/json/__init__.py", line 371, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/json/decoder.py", line 358, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/json/decoder.py", line 374, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Illegal trailing comma before end of object: line 1 column 14 (char 13)

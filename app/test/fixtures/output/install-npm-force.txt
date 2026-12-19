@@ -1,0 +1,162 @@
+npm warn using --force Recommended protections disabled.
+npm warn ERESOLVE overriding peer dependency
+npm warn ERESOLVE overriding peer dependency
+npm warn ERESOLVE overriding peer dependency
+npm warn ERESOLVE overriding peer dependency
+npm warn ERESOLVE overriding peer dependency
+npm warn ERESOLVE overriding peer dependency
+npm warn ERESOLVE overriding peer dependency
+npm warn While resolving: @material-ui/core@4.12.4
+npm warn Found: react@18.3.1
+npm warn node_modules/react
+npm warn   peer react@"^16.8.0 || ^17.0.0" from @material-ui/styles@4.11.5
+npm warn   node_modules/@material-ui/core/node_modules/@material-ui/styles
+npm warn     @material-ui/styles@"^4.11.5" from @material-ui/core@4.12.4
+npm warn     node_modules/@material-ui/core
+npm warn
+npm warn Could not resolve dependency:
+npm warn peer react@"^16.8.0 || ^17.0.0" from @material-ui/core@4.12.4
+npm warn node_modules/@material-ui/core
+npm warn   @material-ui/core@"4" from the root project
+npm warn
+npm warn Conflicting peer dependency: react@17.0.2
+npm warn node_modules/react
+npm warn   peer react@"^16.8.0 || ^17.0.0" from @material-ui/core@4.12.4
+npm warn   node_modules/@material-ui/core
+npm warn     @material-ui/core@"4" from the root project
+npm warn ERESOLVE overriding peer dependency
+npm warn While resolving: @material-ui/core@4.12.4
+npm warn Found: react-dom@18.3.1
+npm warn node_modules/react-dom
+npm warn   peer react-dom@"^16.8.0 || ^17.0.0" from @material-ui/styles@4.11.5
+npm warn   node_modules/@material-ui/core/node_modules/@material-ui/styles
+npm warn     @material-ui/styles@"^4.11.5" from @material-ui/core@4.12.4
+npm warn     node_modules/@material-ui/core
+npm warn
+npm warn Could not resolve dependency:
+npm warn peer react-dom@"^16.8.0 || ^17.0.0" from @material-ui/core@4.12.4
+npm warn node_modules/@material-ui/core
+npm warn   @material-ui/core@"4" from the root project
+npm warn
+npm warn Conflicting peer dependency: react-dom@17.0.2
+npm warn node_modules/react-dom
+npm warn   peer react-dom@"^16.8.0 || ^17.0.0" from @material-ui/core@4.12.4
+npm warn   node_modules/@material-ui/core
+npm warn     @material-ui/core@"4" from the root project
+npm warn ERESOLVE overriding peer dependency
+npm warn ERESOLVE overriding peer dependency
+npm warn While resolving: enzyme-adapter-react-16@1.15.8
+npm warn Found: react@18.3.1
+npm warn node_modules/react
+npm warn   peer react@"^16.8.0 || ^17.0.0" from @material-ui/styles@4.11.5
+npm warn   node_modules/@material-ui/core/node_modules/@material-ui/styles
+npm warn     @material-ui/styles@"^4.11.5" from @material-ui/core@4.12.4
+npm warn     node_modules/@material-ui/core
+npm warn
+npm warn Could not resolve dependency:
+npm warn peer react@"^16.0.0-0" from enzyme-adapter-react-16@1.15.8
+npm warn node_modules/enzyme-adapter-react-16
+npm warn   enzyme-adapter-react-16@"*" from the root project
+npm warn
+npm warn Conflicting peer dependency: react@16.14.0
+npm warn node_modules/react
+npm warn   peer react@"^16.0.0-0" from enzyme-adapter-react-16@1.15.8
+npm warn   node_modules/enzyme-adapter-react-16
+npm warn     enzyme-adapter-react-16@"*" from the root project
+npm warn ERESOLVE overriding peer dependency
+npm warn While resolving: enzyme-adapter-react-16@1.15.8
+npm warn Found: react-dom@18.3.1
+npm warn node_modules/react-dom
+npm warn   peer react-dom@"^16.8.0 || ^17.0.0" from @material-ui/styles@4.11.5
+npm warn   node_modules/@material-ui/core/node_modules/@material-ui/styles
+npm warn     @material-ui/styles@"^4.11.5" from @material-ui/core@4.12.4
+npm warn     node_modules/@material-ui/core
+npm warn
+npm warn Could not resolve dependency:
+npm warn peer react-dom@"^16.0.0-0" from enzyme-adapter-react-16@1.15.8
+npm warn node_modules/enzyme-adapter-react-16
+npm warn   enzyme-adapter-react-16@"*" from the root project
+npm warn
+npm warn Conflicting peer dependency: react-dom@16.14.0
+npm warn node_modules/react-dom
+npm warn   peer react-dom@"^16.0.0-0" from enzyme-adapter-react-16@1.15.8
+npm warn   node_modules/enzyme-adapter-react-16
+npm warn     enzyme-adapter-react-16@"*" from the root project
+npm warn ERESOLVE overriding peer dependency
+npm warn ERESOLVE overriding peer dependency
+npm warn ERESOLVE overriding peer dependency
+npm warn While resolving: react-redux@5.1.2
+npm warn Found: react@18.3.1
+npm warn node_modules/react
+npm warn   peer react@"^16.8.0 || ^17.0.0" from @material-ui/styles@4.11.5
+npm warn   node_modules/@material-ui/core/node_modules/@material-ui/styles
+npm warn     @material-ui/styles@"^4.11.5" from @material-ui/core@4.12.4
+npm warn     node_modules/@material-ui/core
+npm warn
+npm warn Could not resolve dependency:
+npm warn peer react@"^0.14.0 || ^15.0.0-0 || ^16.0.0-0" from react-redux@5.1.2
+npm warn node_modules/react-redux
+npm warn   react-redux@"5" from the root project
+npm warn
+npm warn Conflicting peer dependency: react@16.14.0
+npm warn node_modules/react
+npm warn   peer react@"^0.14.0 || ^15.0.0-0 || ^16.0.0-0" from react-redux@5.1.2
+npm warn   node_modules/react-redux
+npm warn     react-redux@"5" from the root project
+npm warn ERESOLVE overriding peer dependency
+npm warn While resolving: react-select@2.4.4
+npm warn Found: react@18.3.1
+npm warn node_modules/react
+npm warn   peer react@"^16.8.0 || ^17.0.0" from @material-ui/styles@4.11.5
+npm warn   node_modules/@material-ui/core/node_modules/@material-ui/styles
+npm warn     @material-ui/styles@"^4.11.5" from @material-ui/core@4.12.4
+npm warn     node_modules/@material-ui/core
+npm warn
+npm warn Could not resolve dependency:
+npm warn peer react@"^15.3.0 || ^16.0.0" from react-select@2.4.4
+npm warn node_modules/react-select
+npm warn   react-select@"2" from the root project
+npm warn
+npm warn Conflicting peer dependency: react@16.14.0
+npm warn node_modules/react
+npm warn   peer react@"^15.3.0 || ^16.0.0" from react-select@2.4.4
+npm warn   node_modules/react-select
+npm warn     react-select@"2" from the root project
+npm warn ERESOLVE overriding peer dependency
+npm warn While resolving: react-select@2.4.4
+npm warn Found: react-dom@18.3.1
+npm warn node_modules/react-dom
+npm warn   peer react-dom@"^16.8.0 || ^17.0.0" from @material-ui/styles@4.11.5
+npm warn   node_modules/@material-ui/core/node_modules/@material-ui/styles
+npm warn     @material-ui/styles@"^4.11.5" from @material-ui/core@4.12.4
+npm warn     node_modules/@material-ui/core
+npm warn
+npm warn Could not resolve dependency:
+npm warn peer react-dom@"^15.3.0 || ^16.0.0" from react-select@2.4.4
+npm warn node_modules/react-select
+npm warn   react-select@"2" from the root project
+npm warn
+npm warn Conflicting peer dependency: react-dom@16.14.0
+npm warn node_modules/react-dom
+npm warn   peer react-dom@"^15.3.0 || ^16.0.0" from react-select@2.4.4
+npm warn   node_modules/react-select
+npm warn     react-select@"2" from the root project
+npm warn ERESOLVE overriding peer dependency
+npm warn ERESOLVE overriding peer dependency
+npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
+npm warn deprecated lodash.isequal@4.5.0: This package is deprecated. Use require('node:util').isDeepStrictEqual instead.
+npm warn deprecated @material-ui/styles@4.11.5: Material UI v4 doesn't receive active development since September 2021. See the guide https://mui.com/material-ui/migration/migration-v4/ to upgrade to v5.
+npm warn deprecated airbnb-prop-types@2.16.0: This package has been renamed to 'prop-types-tools'
+npm warn deprecated @material-ui/core@4.12.4: Material UI v4 doesn't receive active development since September 2021. See the guide https://mui.com/material-ui/migration/migration-v4/ to upgrade to v5.
+
+added 277 packages, and audited 278 packages in 11s
+
+112 packages are looking for funding
+  run `npm fund` for details
+
+4 moderate severity vulnerabilities
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.

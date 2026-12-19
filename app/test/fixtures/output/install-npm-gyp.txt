@@ -1,0 +1,242 @@
+npm error code 1
+npm error path /home/dev/app/native
+npm error command failed
+npm error command sh -c node-gyp rebuild
+npm error CXX(target) Release/obj.target/hash/src/hash.o
+npm error gyp info it worked if it ends with ok
+npm error gyp info using node-gyp@12.4.0
+npm error gyp info using node@24.22.0 | darwin | x64
+npm error gyp info find Python using Python version 3.15.2 found at "/usr/local/opt/python@3.15/bin/python3.15"
+npm error gyp info spawn /usr/local/opt/python@3.15/bin/python3.15
+npm error gyp info spawn args [
+npm error gyp info spawn args '/home/dev/.nvm/versions/node/v24.22.0/lib/node_modules/npm/node_modules/node-gyp/gyp/gyp_main.py',
+npm error gyp info spawn args 'binding.gyp',
+npm error gyp info spawn args '-f',
+npm error gyp info spawn args 'make',
+npm error gyp info spawn args '-I',
+npm error gyp info spawn args '/home/dev/app/native/build/config.gypi',
+npm error gyp info spawn args '-I',
+npm error gyp info spawn args '/home/dev/.nvm/versions/node/v24.22.0/lib/node_modules/npm/node_modules/node-gyp/addon.gypi',
+npm error gyp info spawn args '-I',
+npm error gyp info spawn args '/home/dev/Library/Caches/node-gyp/24.22.0/include/node/common.gypi',
+npm error gyp info spawn args '-Dlibrary=shared_library',
+npm error gyp info spawn args '-Dvisibility=default',
+npm error gyp info spawn args '-Dnode_root_dir=/home/dev/Library/Caches/node-gyp/24.22.0',
+npm error gyp info spawn args '-Dnode_gyp_dir=/home/dev/.nvm/versions/node/v24.22.0/lib/node_modules/npm/node_modules/node-gyp',
+npm error gyp info spawn args '-Dnode_lib_file=/home/dev/Library/Caches/node-gyp/24.22.0/<(target_arch)/node.lib',
+npm error gyp info spawn args '-Dmodule_root_dir=/home/dev/app/native',
+npm error gyp info spawn args '-Dnode_engine=v8',
+npm error gyp info spawn args '--depth=.',
+npm error gyp info spawn args '--no-parallel',
+npm error gyp info spawn args '--generator-output',
+npm error gyp info spawn args 'build',
+npm error gyp info spawn args '-Goutput_dir=.'
+npm error gyp info spawn args ]
+npm error gyp info spawn make
+npm error gyp info spawn args [ 'BUILDTYPE=Release', '-C', 'build' ]
+npm error ../src/hash.cc:16:21: error: no matching constructor for initialization of 'String::Utf8Value'
+npm error    16 |   String::Utf8Value input(args[0]);
+npm error       |                     ^     ~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-primitive.h:658:5: note: candidate constructor not viable: no known conversion from 'Local<Value>' to 'const Utf8Value' for 1st argument
+npm error   658 |     Utf8Value(const Utf8Value&) = delete;
+npm error       |     ^         ~~~~~~~~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-primitive.h:650:5: note: candidate constructor not viable: requires at least 2 arguments, but 1 was provided
+npm error   650 |     Utf8Value(Isolate* isolate, Local<v8::Value> obj,
+npm error       |     ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+npm error   651 |               WriteOptions options = REPLACE_INVALID_UTF8);
+npm error       |               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+npm error ../src/hash.cc:17:25: error: no matching member function for call to 'Set'
+npm error    17 |   args.GetReturnValue().Set(String::NewFromUtf8(isolate, digest(*input)));
+npm error       |   ~~~~~~~~~~~~~~~~~~~~~~^~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-function-callback.h:61:18: note: candidate function not viable: no known conversion from 'MaybeLocal<String>' to 'bool' for 1st argument
+npm error    61 |   V8_INLINE void Set(bool value);
+npm error       |                  ^   ~~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-function-callback.h:62:18: note: candidate function not viable: no known conversion from 'MaybeLocal<String>' to 'double' for 1st argument
+npm error    62 |   V8_INLINE void Set(double i);
+npm error       |                  ^   ~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-function-callback.h:63:18: note: candidate function not viable: no known conversion from 'MaybeLocal<String>' to 'int16_t' (aka 'short') for 1st argument
+npm error    63 |   V8_INLINE void Set(int16_t i);
+npm error       |                  ^   ~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-function-callback.h:64:18: note: candidate function not viable: no known conversion from 'MaybeLocal<String>' to 'int32_t' (aka 'int') for 1st argument
+npm error    64 |   V8_INLINE void Set(int32_t i);
+npm error       |                  ^   ~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-function-callback.h:65:18: note: candidate function not viable: no known conversion from 'MaybeLocal<String>' to 'int64_t' (aka 'long long') for 1st argument
+npm error    65 |   V8_INLINE void Set(int64_t i);
+npm error       |                  ^   ~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-function-callback.h:66:18: note: candidate function not viable: no known conversion from 'MaybeLocal<String>' to 'uint16_t' (aka 'unsigned short') for 1st argument
+npm error    66 |   V8_INLINE void Set(uint16_t i);
+npm error       |                  ^   ~~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-function-callback.h:67:18: note: candidate function not viable: no known conversion from 'MaybeLocal<String>' to 'uint32_t' (aka 'unsigned int') for 1st argument
+npm error    67 |   V8_INLINE void Set(uint32_t i);
+npm error       |                  ^   ~~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-function-callback.h:68:18: note: candidate function not viable: no known conversion from 'MaybeLocal<String>' to 'uint64_t' (aka 'unsigned long long') for 1st argument
+npm error    68 |   V8_INLINE void Set(uint64_t i);
+npm error       |                  ^   ~~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-function-callback.h:49:18: note: candidate template ignored: could not match 'Global' against 'MaybeLocal'
+npm error    49 |   V8_INLINE void Set(const Global<S>& handle);
+npm error       |                  ^
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-function-callback.h:53:18: note: candidate template ignored: could not match 'BasicTracedReference' against 'MaybeLocal'
+npm error    53 |   V8_INLINE void Set(const BasicTracedReference<S>& handle);
+npm error       |                  ^
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-function-callback.h:57:18: note: candidate template ignored: could not match 'Local' against 'MaybeLocal'
+npm error    57 |   V8_INLINE void Set(const Local<S> handle);
+npm error       |                  ^
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-function-callback.h:79:18: note: candidate template ignored: could not match 'S *' against 'MaybeLocal<String>'
+npm error    79 |   V8_INLINE void Set(S* whatever);
+npm error       |                  ^
+npm error ../src/hash.cc:21:42: error: too few arguments to function call, single argument 'context' was not specified
+npm error    21 |   Local<String> text = args[0]->ToString();
+npm error       |                        ~~~~~~~~~~~~~~~~~ ^
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-value.h:399:44: note: 'ToString' declared here
+npm error   399 |   V8_WARN_UNUSED_RESULT MaybeLocal<String> ToString(
+npm error       |                                            ^
+npm error   400 |       Local<Context> context) const;
+npm error       |       ~~~~~~~~~~~~~~~~~~~~~~
+npm error ../src/hash.cc:21:17: error: no viable conversion from 'MaybeLocal<String>' to 'Local<String>'
+npm error    21 |   Local<String> text = args[0]->ToString();
+npm error       |                 ^      ~~~~~~~~~~~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-local-handle.h:261:22: note: candidate constructor (the implicit copy constructor) not viable: no known conversion from 'MaybeLocal<String>' to 'const Local<v8::String> &' for 1st argument
+npm error   261 | class V8_TRIVIAL_ABI Local : public LocalBase<T>,
+npm error       |                      ^~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-local-handle.h:261:22: note: candidate constructor (the implicit move constructor) not viable: no known conversion from 'MaybeLocal<String>' to 'Local<v8::String> &&' for 1st argument
+npm error   261 | class V8_TRIVIAL_ABI Local : public LocalBase<T>,
+npm error       |                      ^~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-local-handle.h:281:13: note: candidate template ignored: could not match 'Local' against 'MaybeLocal'
+npm error   281 |   V8_INLINE Local(Local<S> that) : LocalBase<T>(that) {}
+npm error       |             ^
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-local-handle.h:405:12: note: explicit constructor is not a candidate
+npm error   405 |   explicit Local(no_checking_tag do_not_check)
+npm error       |            ^
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-local-handle.h:410:22: note: explicit constructor is not a candidate
+npm error   410 |   V8_INLINE explicit Local(const LocalBase<T>& other) : LocalBase<T>(other) {}
+npm error       |                      ^
+npm error ../src/hash.cc:26:36: error: too few arguments to function call, single argument 'context' was not specified
+npm error    26 |   int rounds = args[1]->Int32Value();
+npm error       |                ~~~~~~~~~~~~~~~~~~~ ^
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-value.h:458:40: note: 'Int32Value' declared here
+npm error   458 |   V8_WARN_UNUSED_RESULT Maybe<int32_t> Int32Value(Local<Context> context) const;
+npm error       |                                        ^          ~~~~~~~~~~~~~~~~~~~~~~
+npm error ../src/hash.cc:26:7: error: no viable conversion from 'Maybe<int32_t>' (aka 'Maybe<int>') to 'int'
+npm error    26 |   int rounds = args[1]->Int32Value();
+npm error       |       ^        ~~~~~~~~~~~~~~~~~~~~~
+npm error ../src/hash.cc:27:37: error: too few arguments to function call, single argument 'isolate' was not specified
+npm error    27 |   bool fast = args[2]->BooleanValue();
+npm error       |               ~~~~~~~~~~~~~~~~~~~~~ ^
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-value.h:447:8: note: 'BooleanValue' declared here
+npm error   447 |   bool BooleanValue(Isolate* isolate) const;
+npm error       |        ^            ~~~~~~~~~~~~~~~~
+npm error ../src/hash.cc:33:45: error: too few arguments to function call, single argument 'context' was not specified
+npm error    33 |   Local<Object> options = args[0]->ToObject();
+npm error       |                           ~~~~~~~~~~~~~~~~~ ^
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-value.h:411:44: note: 'ToObject' declared here
+npm error   411 |   V8_WARN_UNUSED_RESULT MaybeLocal<Object> ToObject(
+npm error       |                                            ^
+npm error   412 |       Local<Context> context) const;
+npm error       |       ~~~~~~~~~~~~~~~~~~~~~~
+npm error ../src/hash.cc:33:17: error: no viable conversion from 'MaybeLocal<Object>' to 'Local<Object>'
+npm error    33 |   Local<Object> options = args[0]->ToObject();
+npm error       |                 ^         ~~~~~~~~~~~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-local-handle.h:261:22: note: candidate constructor (the implicit copy constructor) not viable: no known conversion from 'MaybeLocal<Object>' to 'const Local<v8::Object> &' for 1st argument
+npm error   261 | class V8_TRIVIAL_ABI Local : public LocalBase<T>,
+npm error       |                      ^~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-local-handle.h:261:22: note: candidate constructor (the implicit move constructor) not viable: no known conversion from 'MaybeLocal<Object>' to 'Local<v8::Object> &&' for 1st argument
+npm error   261 | class V8_TRIVIAL_ABI Local : public LocalBase<T>,
+npm error       |                      ^~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-local-handle.h:281:13: note: candidate template ignored: could not match 'Local' against 'MaybeLocal'
+npm error   281 |   V8_INLINE Local(Local<S> that) : LocalBase<T>(that) {}
+npm error       |             ^
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-local-handle.h:405:12: note: explicit constructor is not a candidate
+npm error   405 |   explicit Local(no_checking_tag do_not_check)
+npm error       |            ^
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-local-handle.h:410:22: note: explicit constructor is not a candidate
+npm error   410 |   V8_INLINE explicit Local(const LocalBase<T>& other) : LocalBase<T>(other) {}
+npm error       |                      ^
+npm error ../src/hash.cc:34:32: error: no matching member function for call to 'Get'
+npm error    34 |   Local<Value> salt = options->Get(String::NewFromUtf8(isolate, "salt"));
+npm error       |                       ~~~~~~~~~^~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-object.h:297:43: note: candidate function not viable: requires 2 arguments, but 1 was provided
+npm error   297 |   V8_WARN_UNUSED_RESULT MaybeLocal<Value> Get(Local<Context> context,
+npm error       |                                           ^   ~~~~~~~~~~~~~~~~~~~~~~~
+npm error   298 |                                               Local<Value> key);
+npm error       |                                               ~~~~~~~~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-object.h:303:43: note: candidate function not viable: requires 2 arguments, but 1 was provided
+npm error   303 |   V8_WARN_UNUSED_RESULT MaybeLocal<Value> Get(Local<Context> context,
+npm error       |                                           ^   ~~~~~~~~~~~~~~~~~~~~~~~
+npm error   304 |                                               uint32_t index);
+npm error       |                                               ~~~~~~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-object.h:299:43: note: candidate function not viable: requires 3 arguments, but 1 was provided
+npm error   299 |   V8_WARN_UNUSED_RESULT MaybeLocal<Value> Get(Local<Context> context,
+npm error       |                                           ^   ~~~~~~~~~~~~~~~~~~~~~~~
+npm error   300 |                                               Local<Value> key,
+npm error       |                                               ~~~~~~~~~~~~~~~~~
+npm error   301 |                                               MaybeLocal<Object> receiver);
+npm error       |                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+npm error ../src/hash.cc:35:12: error: no matching member function for call to 'Set'
+npm error    35 |   options->Set(String::NewFromUtf8(isolate, "used"), salt);
+npm error       |   ~~~~~~~~~^~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-object.h:239:37: note: candidate function not viable: requires 3 arguments, but 2 were provided
+npm error   239 |   V8_WARN_UNUSED_RESULT Maybe<bool> Set(Local<Context> context,
+npm error       |                                     ^   ~~~~~~~~~~~~~~~~~~~~~~~
+npm error   240 |                                         Local<Value> key, Local<Value> value);
+npm error       |                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-object.h:245:37: note: candidate function not viable: requires 3 arguments, but 2 were provided
+npm error   245 |   V8_WARN_UNUSED_RESULT Maybe<bool> Set(Local<Context> context, uint32_t index,
+npm error       |                                     ^   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+npm error   246 |                                         Local<Value> value);
+npm error       |                                         ~~~~~~~~~~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-object.h:241:37: note: candidate function not viable: requires 4 arguments, but 2 were provided
+npm error   241 |   V8_WARN_UNUSED_RESULT Maybe<bool> Set(Local<Context> context,
+npm error       |                                     ^   ~~~~~~~~~~~~~~~~~~~~~~~
+npm error   242 |                                         Local<Value> key, Local<Value> value,
+npm error       |                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+npm error   243 |                                         MaybeLocal<Object> receiver);
+npm error       |                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+npm error ../src/hash.cc:40:28: error: too few arguments to function call, single argument 'context' was not specified
+npm error    40 |   return args[0]->ToNumber();
+npm error       |          ~~~~~~~~~~~~~~~~~ ^
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-value.h:394:44: note: 'ToNumber' declared here
+npm error   394 |   V8_WARN_UNUSED_RESULT MaybeLocal<Number> ToNumber(
+npm error       |                                            ^
+npm error   395 |       Local<Context> context) const;
+npm error       |       ~~~~~~~~~~~~~~~~~~~~~~
+npm error ../src/hash.cc:40:10: error: no viable conversion from returned value of type 'MaybeLocal<Number>' to function return type 'Handle<Value>' (aka 'Local<Value>')
+npm error    40 |   return args[0]->ToNumber();
+npm error       |          ^~~~~~~~~~~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-local-handle.h:261:22: note: candidate constructor (the implicit copy constructor) not viable: no known conversion from 'MaybeLocal<Number>' to 'const Local<v8::Value> &' for 1st argument
+npm error   261 | class V8_TRIVIAL_ABI Local : public LocalBase<T>,
+npm error       |                      ^~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-local-handle.h:261:22: note: candidate constructor (the implicit move constructor) not viable: no known conversion from 'MaybeLocal<Number>' to 'Local<v8::Value> &&' for 1st argument
+npm error   261 | class V8_TRIVIAL_ABI Local : public LocalBase<T>,
+npm error       |                      ^~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-local-handle.h:281:13: note: candidate template ignored: could not match 'Local' against 'MaybeLocal'
+npm error   281 |   V8_INLINE Local(Local<S> that) : LocalBase<T>(that) {}
+npm error       |             ^
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-local-handle.h:405:12: note: explicit constructor is not a candidate
+npm error   405 |   explicit Local(no_checking_tag do_not_check)
+npm error       |            ^
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/v8-local-handle.h:410:22: note: explicit constructor is not a candidate
+npm error   410 |   V8_INLINE explicit Local(const LocalBase<T>& other) : LocalBase<T>(other) {}
+npm error       |                      ^
+npm error ../src/hash.cc:50:1: warning: cast from 'void (*)(Handle<Object>)' (aka 'void (*)(Local<Object>)') to 'node::addon_register_func' (aka 'void (*)(v8::Local<v8::Object>, v8::Local<v8::Value>, void *)') converts to incompatible function type [-Wcast-function-type-mismatch]
+npm error    50 | NODE_MODULE(NODE_GYP_MODULE_NAME, Init)
+npm error       | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/node.h:1416:3: note: expanded from macro 'NODE_MODULE'
+npm error  1416 |   NODE_MODULE_X(modname, regfunc, NULL, 0)  // NOLINT (readability/null_usage)
+npm error       |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+npm error /home/dev/Library/Caches/node-gyp/24.22.0/include/node/node.h:1382:7: note: expanded from macro 'NODE_MODULE_X'
+npm error  1382 |       (node::addon_register_func) (regfunc),                          \
+npm error       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+npm error 1 warning and 13 errors generated.
+npm error make: *** [Release/obj.target/hash/src/hash.o] Error 1
+npm error gyp ERR! build error 
+npm error gyp ERR! stack Error: `make` failed with exit code: 2
+npm error gyp ERR! stack at ChildProcess.<anonymous> (/home/dev/.nvm/versions/node/v24.22.0/lib/node_modules/npm/node_modules/node-gyp/lib/build.js:219:23)
+npm error gyp ERR! System Darwin 25.6.0
+npm error gyp ERR! command "/home/dev/.nvm/versions/node/v24.22.0/bin/node" "/home/dev/.nvm/versions/node/v24.22.0/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js" "rebuild"
+npm error gyp ERR! cwd /home/dev/app/native
+npm error gyp ERR! node -v v24.22.0
+npm error gyp ERR! node-gyp -v v12.4.0
+npm error gyp ERR! $npm_package_name native-hash
+npm error gyp ERR! $npm_package_version 1.0.0
+npm error gyp ERR! not ok
+npm error A complete log of this run can be found in: /home/dev/.npm/_logs/2026-12-17T00_30_17_887Z-debug-0.log

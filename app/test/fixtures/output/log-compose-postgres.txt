@@ -1,0 +1,376 @@
+db-1  | The files belonging to this database system will be owned by user "postgres".
+db-1  | This user must also own the server process.
+db-1  | 
+db-1  | The database cluster will be initialized with locale "en_US.utf8".
+db-1  | The default database encoding has accordingly been set to "UTF8".
+cache-1  | Starting Redis Server
+cache-1  | 1:C 17 Dec 2026 02:07:49.692 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+cache-1  | 1:C 17 Dec 2026 02:07:49.692 * Redis version=8.8.6, bits=64, commit=00000000, modified=1, pid=1, just started
+cache-1  | 1:C 17 Dec 2026 02:07:49.692 * Configuration loaded
+cache-1  | 1:M 17 Dec 2026 02:07:49.693 * monotonic clock: POSIX clock_gettime
+cache-1  | 1:M 17 Dec 2026 02:07:49.693 * Running mode=standalone, port=6379.
+cache-1  | 1:M 17 Dec 2026 02:07:49.694 * <bf> RedisBloom version 8.8.3 (Git=unknown)
+cache-1  | 1:M 17 Dec 2026 02:07:49.694 * <bf> Registering configuration options: [
+cache-1  | 1:M 17 Dec 2026 02:07:49.694 * <bf> 	{ bf-error-rate       :      0.01 }
+cache-1  | 1:M 17 Dec 2026 02:07:49.694 * <bf> 	{ bf-initial-size     :       100 }
+cache-1  | 1:M 17 Dec 2026 02:07:49.694 * <bf> 	{ bf-expansion-factor :         2 }
+cache-1  | 1:M 17 Dec 2026 02:07:49.694 * <bf> 	{ cf-bucket-size      :         2 }
+cache-1  | 1:M 17 Dec 2026 02:07:49.694 * <bf> 	{ cf-initial-size     :      1024 }
+cache-1  | 1:M 17 Dec 2026 02:07:49.694 * <bf> 	{ cf-max-iterations   :        20 }
+cache-1  | 1:M 17 Dec 2026 02:07:49.694 * <bf> 	{ cf-expansion-factor :         1 }
+cache-1  | 1:M 17 Dec 2026 02:07:49.694 * <bf> 	{ cf-max-expansions   :        32 }
+cache-1  | 1:M 17 Dec 2026 02:07:49.694 * <bf> ]
+cache-1  | 1:M 17 Dec 2026 02:07:49.694 * Module 'bf' loaded from /usr/local/lib/redis/modules//redisbloom.so
+cache-1  | 1:M 17 Dec 2026 02:07:49.700 * <search> search-workers default: 4 (min of MAX_WORKER_THREADS=16 and CPU cores)
+cache-1  | 1:M 17 Dec 2026 02:07:49.701 * <search> Redis version found by RedisSearch : 8.8.6 - oss
+cache-1  | 1:M 17 Dec 2026 02:07:49.701 * <search> RediSearch version 8.8.0 (Git=d2ae026)
+cache-1  | 1:M 17 Dec 2026 02:07:49.701 * <search> Low level api version 1 initialized successfully
+db-1     | The default text search configuration will be set to "english".
+cache-1  | 1:M 17 Dec 2026 02:07:49.701 * <search> gc: ON, prefix min length: 2, min word length to stem: 4, prefix max expansions: 200, query timeout (ms): 500, timeout policy: return, oom policy: return, cursor read size: 1000, cursor max idle (ms): 300000, max doctable size: 1000000, max number of search results:  1000000, default scorer: BM25STD, 
+cache-1  | 1:M 17 Dec 2026 02:07:49.701 * <search> Initialized thread pools!
+cache-1  | 1:M 17 Dec 2026 02:07:49.701 * <search> Enabled workers threadpool of size 4
+cache-1  | 1:M 17 Dec 2026 02:07:49.703 * <search> Subscribe to config changes
+cache-1  | 1:M 17 Dec 2026 02:07:49.705 * <search> Subscribe to cluster slot migration events
+cache-1  | 1:M 17 Dec 2026 02:07:49.705 * <search> Enabled role change notification
+cache-1  | 1:M 17 Dec 2026 02:07:49.707 * <search> Cluster configuration: AUTO partitions, type: 0, coordinator timeout: 0ms
+cache-1  | 1:M 17 Dec 2026 02:07:49.708 * Module 'search' loaded from /usr/local/lib/redis/modules//redisearch.so
+cache-1  | 1:M 17 Dec 2026 02:07:49.711 * <timeseries> RedisTimeSeries version 80807, git_sha=5227e3cb03d42d1536eb48312f95fd08b40c9105
+cache-1  | 1:M 17 Dec 2026 02:07:49.711 * <timeseries> Redis version found by RedisTimeSeries : 8.8.6 - oss
+cache-1  | 1:M 17 Dec 2026 02:07:49.711 * <timeseries> Registering configuration options: [
+cache-1  | 1:M 17 Dec 2026 02:07:49.711 * <timeseries> 	{ ts-compaction-policy   :              }
+cache-1  | 1:M 17 Dec 2026 02:07:49.711 * <timeseries> 	{ ts-num-threads         :            3 }
+cache-1  | 1:M 17 Dec 2026 02:07:49.711 * <timeseries> 	{ ts-libmr-protocol      :     INTERNAL }
+cache-1  | 1:M 17 Dec 2026 02:07:49.711 * <timeseries> 	{ ts-retention-policy    :            0 }
+cache-1  | 1:M 17 Dec 2026 02:07:49.711 * <timeseries> 	{ ts-duplicate-policy    :        block }
+cache-1  | 1:M 17 Dec 2026 02:07:49.712 * <timeseries> 	{ ts-chunk-size-bytes    :         4096 }
+cache-1  | 1:M 17 Dec 2026 02:07:49.712 * <timeseries> 	{ ts-encoding            :   compressed }
+cache-1  | 1:M 17 Dec 2026 02:07:49.712 * <timeseries> 	{ ts-ignore-max-time-diff:            0 }
+cache-1  | 1:M 17 Dec 2026 02:07:49.712 * <timeseries> 	{ ts-ignore-max-val-diff :     0.000000 }
+cache-1  | 1:M 17 Dec 2026 02:07:49.712 * <timeseries> ]
+cache-1  | 1:M 17 Dec 2026 02:07:49.712 * <timeseries> Detected redis oss (cluster-enabled=no)
+cache-1  | 1:M 17 Dec 2026 02:07:49.712 * <timeseries> Subscribe to ASM events
+cache-1  | 1:M 17 Dec 2026 02:07:49.712 * <timeseries> Enabled diskless replication
+cache-1  | 1:M 17 Dec 2026 02:07:49.712 * Module 'timeseries' loaded from /usr/local/lib/redis/modules//redistimeseries.so
+cache-1  | 1:M 17 Dec 2026 02:07:49.714 * <ReJSON> Created new data type 'ReJSON-RL'
+cache-1  | 1:M 17 Dec 2026 02:07:49.715 * <ReJSON> version: 80800 git sha: unknown branch: unknown
+cache-1  | 1:M 17 Dec 2026 02:07:49.715 * <ReJSON> Exported RedisJSON_V1 API
+cache-1  | 1:M 17 Dec 2026 02:07:49.715 * <ReJSON> Exported RedisJSON_V2 API
+cache-1  | 1:M 17 Dec 2026 02:07:49.715 * <ReJSON> Exported RedisJSON_V3 API
+cache-1  | 1:M 17 Dec 2026 02:07:49.715 * <ReJSON> Exported RedisJSON_V4 API
+cache-1  | 1:M 17 Dec 2026 02:07:49.715 * <ReJSON> Exported RedisJSON_V5 API
+cache-1  | 1:M 17 Dec 2026 02:07:49.715 * <ReJSON> Exported RedisJSON_V6 API
+cache-1  | 1:M 17 Dec 2026 02:07:49.715 * <ReJSON> Exported RedisJSON_V7 API
+cache-1  | 1:M 17 Dec 2026 02:07:49.715 * <ReJSON> Enabled diskless replication
+cache-1  | 1:M 17 Dec 2026 02:07:49.716 * <ReJSON> Initialized shared string cache, thread safe: true.
+cache-1  | 1:M 17 Dec 2026 02:07:49.716 * Module 'ReJSON' loaded from /usr/local/lib/redis/modules//rejson.so
+cache-1  | 1:M 17 Dec 2026 02:07:49.716 * <search> Acquired RedisJSON_V7 API
+cache-1  | 1:M 17 Dec 2026 02:07:49.718 * Server initialized
+cache-1  | 1:M 17 Dec 2026 02:07:49.718 * Ready to accept connections tcp
+cache-1  | 1:M 17 Dec 2026 02:07:49.718 # WARNING: Redis does not require authentication and is not protected by network restrictions. Redis will accept connections from any IP address on any network interface.
+cache-1  | 1:signal-handler (1797473285) Received SIGTERM scheduling shutdown...
+cache-1  | 1:M 17 Dec 2026 02:08:05.300 * User requested shutdown...
+cache-1  | 1:M 17 Dec 2026 02:08:05.300 * Saving the final RDB snapshot before exiting.
+cache-1  | 1:M 17 Dec 2026 02:08:05.302 * BGSAVE done, 0 keys saved, 0 keys skipped, 108 bytes written.
+cache-1  | 1:M 17 Dec 2026 02:08:05.304 * DB saved on disk
+cache-1  | 1:M 17 Dec 2026 02:08:05.304 # Redis is now ready to exit, bye bye...
+cache-1  | Starting Redis Server
+cache-1  | 1:C 17 Dec 2026 02:08:05.602 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+cache-1  | 1:C 17 Dec 2026 02:08:05.602 * Redis version=8.8.6, bits=64, commit=00000000, modified=1, pid=1, just started
+cache-1  | 1:C 17 Dec 2026 02:08:05.602 * Configuration loaded
+cache-1  | 1:M 17 Dec 2026 02:08:05.602 * monotonic clock: POSIX clock_gettime
+cache-1  | 1:M 17 Dec 2026 02:08:05.603 * Running mode=standalone, port=6379.
+cache-1  | 1:M 17 Dec 2026 02:08:05.604 * <bf> RedisBloom version 8.8.3 (Git=unknown)
+cache-1  | 1:M 17 Dec 2026 02:08:05.604 * <bf> Registering configuration options: [
+cache-1  | 1:M 17 Dec 2026 02:08:05.604 * <bf> 	{ bf-error-rate       :      0.01 }
+cache-1  | 1:M 17 Dec 2026 02:08:05.604 * <bf> 	{ bf-initial-size     :       100 }
+cache-1  | 1:M 17 Dec 2026 02:08:05.604 * <bf> 	{ bf-expansion-factor :         2 }
+cache-1  | 1:M 17 Dec 2026 02:08:05.604 * <bf> 	{ cf-bucket-size      :         2 }
+cache-1  | 1:M 17 Dec 2026 02:08:05.604 * <bf> 	{ cf-initial-size     :      1024 }
+cache-1  | 1:M 17 Dec 2026 02:08:05.604 * <bf> 	{ cf-max-iterations   :        20 }
+cache-1  | 1:M 17 Dec 2026 02:08:05.604 * <bf> 	{ cf-expansion-factor :         1 }
+cache-1  | 1:M 17 Dec 2026 02:08:05.604 * <bf> 	{ cf-max-expansions   :        32 }
+cache-1  | 1:M 17 Dec 2026 02:08:05.604 * <bf> ]
+cache-1  | 1:M 17 Dec 2026 02:08:05.604 * Module 'bf' loaded from /usr/local/lib/redis/modules//redisbloom.so
+cache-1  | 1:M 17 Dec 2026 02:08:05.610 * <search> search-workers default: 4 (min of MAX_WORKER_THREADS=16 and CPU cores)
+cache-1  | 1:M 17 Dec 2026 02:08:05.610 * <search> Redis version found by RedisSearch : 8.8.6 - oss
+cache-1  | 1:M 17 Dec 2026 02:08:05.610 * <search> RediSearch version 8.8.0 (Git=d2ae026)
+cache-1  | 1:M 17 Dec 2026 02:08:05.610 * <search> Low level api version 1 initialized successfully
+cache-1  | 1:M 17 Dec 2026 02:08:05.610 * <search> gc: ON, prefix min length: 2, min word length to stem: 4, prefix max expansions: 200, query timeout (ms): 500, timeout policy: return, oom policy: return, cursor read size: 1000, cursor max idle (ms): 300000, max doctable size: 1000000, max number of search results:  1000000, default scorer: BM25STD, 
+cache-1  | 1:M 17 Dec 2026 02:08:05.610 * <search> Initialized thread pools!
+cache-1  | 1:M 17 Dec 2026 02:08:05.610 * <search> Enabled workers threadpool of size 4
+cache-1  | 1:M 17 Dec 2026 02:08:05.614 * <search> Subscribe to config changes
+cache-1  | 1:M 17 Dec 2026 02:08:05.614 * <search> Subscribe to cluster slot migration events
+cache-1  | 1:M 17 Dec 2026 02:08:05.614 * <search> Enabled role change notification
+cache-1  | 1:M 17 Dec 2026 02:08:05.615 * <search> Cluster configuration: AUTO partitions, type: 0, coordinator timeout: 0ms
+cache-1  | 1:M 17 Dec 2026 02:08:05.616 * Module 'search' loaded from /usr/local/lib/redis/modules//redisearch.so
+cache-1  | 1:M 17 Dec 2026 02:08:05.619 * <timeseries> RedisTimeSeries version 80807, git_sha=5227e3cb03d42d1536eb48312f95fd08b40c9105
+cache-1  | 1:M 17 Dec 2026 02:08:05.619 * <timeseries> Redis version found by RedisTimeSeries : 8.8.6 - oss
+cache-1  | 1:M 17 Dec 2026 02:08:05.619 * <timeseries> Registering configuration options: [
+cache-1  | 1:M 17 Dec 2026 02:08:05.619 * <timeseries> 	{ ts-compaction-policy   :              }
+cache-1  | 1:M 17 Dec 2026 02:08:05.619 * <timeseries> 	{ ts-num-threads         :            3 }
+cache-1  | 1:M 17 Dec 2026 02:08:05.619 * <timeseries> 	{ ts-libmr-protocol      :     INTERNAL }
+cache-1  | 1:M 17 Dec 2026 02:08:05.619 * <timeseries> 	{ ts-retention-policy    :            0 }
+cache-1  | 1:M 17 Dec 2026 02:08:05.619 * <timeseries> 	{ ts-duplicate-policy    :        block }
+cache-1  | 1:M 17 Dec 2026 02:08:05.619 * <timeseries> 	{ ts-chunk-size-bytes    :         4096 }
+cache-1  | 1:M 17 Dec 2026 02:08:05.619 * <timeseries> 	{ ts-encoding            :   compressed }
+cache-1  | 1:M 17 Dec 2026 02:08:05.619 * <timeseries> 	{ ts-ignore-max-time-diff:            0 }
+cache-1  | 1:M 17 Dec 2026 02:08:05.619 * <timeseries> 	{ ts-ignore-max-val-diff :     0.000000 }
+cache-1  | 1:M 17 Dec 2026 02:08:05.619 * <timeseries> ]
+cache-1  | 1:M 17 Dec 2026 02:08:05.619 * <timeseries> Detected redis oss (cluster-enabled=no)
+cache-1  | 1:M 17 Dec 2026 02:08:05.620 * <timeseries> Subscribe to ASM events
+cache-1  | 1:M 17 Dec 2026 02:08:05.622 * <timeseries> Enabled diskless replication
+cache-1  | 1:M 17 Dec 2026 02:08:05.622 * Module 'timeseries' loaded from /usr/local/lib/redis/modules//redistimeseries.so
+cache-1  | 1:M 17 Dec 2026 02:08:05.625 * <ReJSON> Created new data type 'ReJSON-RL'
+cache-1  | 1:M 17 Dec 2026 02:08:05.626 * <ReJSON> version: 80800 git sha: unknown branch: unknown
+cache-1  | 1:M 17 Dec 2026 02:08:05.628 * <ReJSON> Exported RedisJSON_V1 API
+cache-1  | 1:M 17 Dec 2026 02:08:05.628 * <ReJSON> Exported RedisJSON_V2 API
+cache-1  | 1:M 17 Dec 2026 02:08:05.628 * <ReJSON> Exported RedisJSON_V3 API
+cache-1  | 1:M 17 Dec 2026 02:08:05.628 * <ReJSON> Exported RedisJSON_V4 API
+cache-1  | 1:M 17 Dec 2026 02:08:05.628 * <ReJSON> Exported RedisJSON_V5 API
+cache-1  | 1:M 17 Dec 2026 02:08:05.628 * <ReJSON> Exported RedisJSON_V6 API
+cache-1  | 1:M 17 Dec 2026 02:08:05.628 * <ReJSON> Exported RedisJSON_V7 API
+cache-1  | 1:M 17 Dec 2026 02:08:05.628 * <ReJSON> Enabled diskless replication
+cache-1  | 1:M 17 Dec 2026 02:08:05.628 * <ReJSON> Initialized shared string cache, thread safe: true.
+cache-1  | 1:M 17 Dec 2026 02:08:05.628 * Module 'ReJSON' loaded from /usr/local/lib/redis/modules//rejson.so
+cache-1  | 1:M 17 Dec 2026 02:08:05.628 * <search> Acquired RedisJSON_V7 API
+cache-1  | 1:M 17 Dec 2026 02:08:05.629 * Server initialized
+cache-1  | 1:M 17 Dec 2026 02:08:05.629 * <search> Loading event started
+cache-1  | 1:M 17 Dec 2026 02:08:05.629 * Loading RDB produced by version 8.8.6
+cache-1  | 1:M 17 Dec 2026 02:08:05.630 * RDB age 0 seconds
+cache-1  | 1:M 17 Dec 2026 02:08:05.630 * RDB memory usage when created 1.30 Mb
+cache-1  | 1:M 17 Dec 2026 02:08:05.630 * Done loading RDB, keys loaded: 0, keys expired: 0.
+cache-1  | 1:M 17 Dec 2026 02:08:05.630 * <search> Loading event ended successfully
+cache-1  | 1:M 17 Dec 2026 02:08:05.630 * DB loaded from disk: 0.001 seconds
+cache-1  | 1:M 17 Dec 2026 02:08:05.630 * Ready to accept connections tcp
+cache-1  | 1:M 17 Dec 2026 02:08:05.630 # WARNING: Redis does not require authentication and is not protected by network restrictions. Redis will accept connections from any IP address on any network interface.
+db-1     | 
+db-1     | Data page checksums are disabled.
+db-1     | 
+db-1     | fixing permissions on existing directory /var/lib/postgresql/data ... ok
+db-1     | creating subdirectories ... ok
+db-1     | selecting dynamic shared memory implementation ... posix
+db-1     | selecting default max_connections ... 100
+db-1     | selecting default shared_buffers ... 128MB
+db-1     | selecting default time zone ... UTC
+db-1     | creating configuration files ... ok
+db-1     | running bootstrap script ... ok
+db-1     | sh: line 0: locale: not found
+db-1     | 2026-12-17 02:07:50.433 UTC [36] WARNING:  no usable system locales were found
+db-1     | performing post-bootstrap initialization ... ok
+db-1     | syncing data to disk ... ok
+db-1     | 
+db-1     | 
+db-1     | Success. You can now start the database server using:
+db-1     | 
+db-1     |     pg_ctl -D /var/lib/postgresql/data -l logfile start
+db-1     | 
+db-1     | initdb: warning: enabling "trust" authentication for local connections
+db-1     | initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+db-1     | waiting for server to start....2026-12-17 02:07:51.470 UTC [42] LOG:  starting PostgreSQL 16.16 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+db-1     | 2026-12-17 02:07:51.472 UTC [42] LOG:  listening on Unix socket "/run/postgresql/.s.PGSQL.5432"
+db-1     | 2026-12-17 02:07:51.481 UTC [45] LOG:  database system was shut down at 2026-12-17 02:07:51 UTC
+db-1     | 2026-12-17 02:07:51.487 UTC [42] LOG:  database system is ready to accept connections
+db-1     |  done
+db-1     | server started
+db-1     | 2026-12-17 02:07:51.629 UTC [51] LOG:  duration: 3.238 ms  statement: SELECT 1 FROM pg_database WHERE datname = 'shop' ;
+db-1     | 2026-12-17 02:07:51.808 UTC [53] LOG:  duration: 167.828 ms  statement: CREATE DATABASE "shop" ;
+db-1     | CREATE DATABASE
+db-1     | 
+db-1     | 
+db-1     | /usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+db-1     | 
+db-1     | waiting for server to shut down...2026-12-17 02:07:51.810 UTC [42] LOG:  received fast shutdown request
+db-1     | .2026-12-17 02:07:51.812 UTC [42] LOG:  aborting any active transactions
+db-1     | 2026-12-17 02:07:51.815 UTC [42] LOG:  background worker "logical replication launcher" (PID 48) exited with exit code 1
+db-1     | 2026-12-17 02:07:51.815 UTC [43] LOG:  shutting down
+db-1     | 2026-12-17 02:07:51.817 UTC [43] LOG:  checkpoint starting: shutdown immediate
+db-1     | 2026-12-17 02:07:51.897 UTC [43] LOG:  checkpoint complete: wrote 935 buffers (5.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.026 s, sync=0.051 s, total=0.082 s; sync files=301, longest=0.008 s, average=0.001 s; distance=4355 kB, estimate=4355 kB; lsn=0/1949CE0, redo lsn=0/1949CE0
+db-1     | 2026-12-17 02:07:51.901 UTC [42] LOG:  database system is shut down
+db-1     |  done
+db-1     | server stopped
+db-1     | 
+db-1     | PostgreSQL init process complete; ready for start up.
+db-1     | 
+db-1     | 2026-12-17 02:07:51.933 UTC [1] LOG:  starting PostgreSQL 16.16 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+db-1     | 2026-12-17 02:07:51.933 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+db-1     | 2026-12-17 02:07:51.934 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+db-1     | 2026-12-17 02:07:51.936 UTC [1] LOG:  listening on Unix socket "/run/postgresql/.s.PGSQL.5432"
+db-1     | 2026-12-17 02:07:51.940 UTC [58] LOG:  database system was shut down at 2026-12-17 02:07:51 UTC
+db-1     | 2026-12-17 02:07:51.945 UTC [1] LOG:  database system is ready to accept connections
+db-1     | 2026-12-17 02:08:02.426 UTC [68] LOG:  duration: 1.279 ms  statement: drop table if exists pgbench_accounts, pgbench_branches, pgbench_history, pgbench_tellers
+db-1     | 2026-12-17 02:08:02.429 UTC [68] LOG:  duration: 3.189 ms  statement: create table pgbench_history(tid int,bid int,aid    int,delta int,mtime timestamp,filler char(22))
+db-1     | 2026-12-17 02:08:02.431 UTC [68] LOG:  duration: 1.313 ms  statement: create table pgbench_tellers(tid int not null,bid int,tbalance int,filler char(84)) with (fillfactor=100)
+db-1     | 2026-12-17 02:08:02.432 UTC [68] LOG:  duration: 1.199 ms  statement: create table pgbench_accounts(aid    int not null,bid int,abalance int,filler char(84)) with (fillfactor=100)
+db-1     | 2026-12-17 02:08:02.433 UTC [68] LOG:  duration: 0.860 ms  statement: create table pgbench_branches(bid int not null,bbalance int,filler char(88)) with (fillfactor=100)
+db-1     | 2026-12-17 02:08:02.434 UTC [68] LOG:  duration: 0.014 ms  statement: begin
+db-1     | 2026-12-17 02:08:02.436 UTC [68] LOG:  duration: 2.445 ms  statement: truncate table pgbench_accounts, pgbench_branches, pgbench_history, pgbench_tellers
+db-1     | 2026-12-17 02:08:02.437 UTC [68] LOG:  duration: 0.308 ms  statement: insert into pgbench_branches(bid,bbalance) values(1,0)
+db-1     | 2026-12-17 02:08:02.437 UTC [68] LOG:  duration: 0.150 ms  statement: insert into pgbench_tellers(tid,bid,tbalance) values (1,1,0)
+db-1     | 2026-12-17 02:08:02.437 UTC [68] LOG:  duration: 0.042 ms  statement: insert into pgbench_tellers(tid,bid,tbalance) values (2,1,0)
+db-1     | 2026-12-17 02:08:02.437 UTC [68] LOG:  duration: 0.041 ms  statement: insert into pgbench_tellers(tid,bid,tbalance) values (3,1,0)
+db-1     | 2026-12-17 02:08:02.438 UTC [68] LOG:  duration: 0.093 ms  statement: insert into pgbench_tellers(tid,bid,tbalance) values (4,1,0)
+db-1     | 2026-12-17 02:08:02.438 UTC [68] LOG:  duration: 0.060 ms  statement: insert into pgbench_tellers(tid,bid,tbalance) values (5,1,0)
+db-1     | 2026-12-17 02:08:02.438 UTC [68] LOG:  duration: 0.046 ms  statement: insert into pgbench_tellers(tid,bid,tbalance) values (6,1,0)
+db-1     | 2026-12-17 02:08:02.438 UTC [68] LOG:  duration: 0.037 ms  statement: insert into pgbench_tellers(tid,bid,tbalance) values (7,1,0)
+db-1     | 2026-12-17 02:08:02.438 UTC [68] LOG:  duration: 0.038 ms  statement: insert into pgbench_tellers(tid,bid,tbalance) values (8,1,0)
+db-1     | 2026-12-17 02:08:02.438 UTC [68] LOG:  duration: 0.035 ms  statement: insert into pgbench_tellers(tid,bid,tbalance) values (9,1,0)
+db-1     | 2026-12-17 02:08:02.439 UTC [68] LOG:  duration: 0.046 ms  statement: insert into pgbench_tellers(tid,bid,tbalance) values (10,1,0)
+db-1     | 2026-12-17 02:08:02.568 UTC [68] LOG:  duration: 128.915 ms  statement: copy pgbench_accounts from stdin with (freeze on)
+db-1     | 2026-12-17 02:08:02.733 UTC [68] LOG:  duration: 165.317 ms  statement: commit
+db-1     | 2026-12-17 02:08:02.736 UTC [68] LOG:  duration: 2.775 ms  statement: vacuum analyze pgbench_branches
+db-1     | 2026-12-17 02:08:02.739 UTC [68] LOG:  duration: 2.767 ms  statement: vacuum analyze pgbench_tellers
+db-1     | 2026-12-17 02:08:02.777 UTC [68] LOG:  duration: 37.575 ms  statement: vacuum analyze pgbench_accounts
+db-1     | 2026-12-17 02:08:02.778 UTC [68] LOG:  duration: 1.547 ms  statement: vacuum analyze pgbench_history
+db-1     | 2026-12-17 02:08:02.784 UTC [68] LOG:  duration: 5.529 ms  statement: alter table pgbench_branches add primary key (bid)
+db-1     | 2026-12-17 02:08:02.787 UTC [68] LOG:  duration: 3.072 ms  statement: alter table pgbench_tellers add primary key (tid)
+db-1     | 2026-12-17 02:08:02.861 UTC [68] LOG:  duration: 73.673 ms  statement: alter table pgbench_accounts add primary key (aid)
+db-1     | 2026-12-17 02:08:03.110 UTC [76] LOG:  duration: 1.846 ms  statement: select count(*) from pgbench_branches
+db-1     | 2026-12-17 02:08:03.117 UTC [76] LOG:  duration: 6.537 ms  statement: select o.n, p.partstrat, pg_catalog.count(i.inhparent) from pg_catalog.pg_class as c join pg_catalog.pg_namespace as n on (n.oid = c.relnamespace) cross join lateral (select pg_catalog.array_position(pg_catalog.current_schemas(true), n.nspname)) as o(n) left join pg_catalog.pg_partitioned_table as p on (p.partrelid = c.oid) left join pg_catalog.pg_inherits as i on (c.oid = i.inhparent) where c.relname = 'pgbench_accounts' and o.n is not null group by 1, 2 order by 1 asc limit 1
+db-1     | 2026-12-17 02:08:03.117 UTC [76] LOG:  duration: 0.284 ms  statement: vacuum pgbench_branches
+db-1     | 2026-12-17 02:08:03.118 UTC [76] LOG:  duration: 0.499 ms  statement: vacuum pgbench_tellers
+db-1     | 2026-12-17 02:08:03.120 UTC [76] LOG:  duration: 1.158 ms  statement: truncate pgbench_history
+db-1     | 2026-12-17 02:08:03.127 UTC [77] LOG:  duration: 0.054 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.127 UTC [78] LOG:  duration: 0.048 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.129 UTC [77] LOG:  duration: 1.881 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + -2203 WHERE aid = 41290;
+db-1     | 2026-12-17 02:08:03.130 UTC [78] LOG:  duration: 1.800 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + 3117 WHERE aid = 23882;
+db-1     | 2026-12-17 02:08:03.130 UTC [77] LOG:  duration: 0.298 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 41290;
+db-1     | 2026-12-17 02:08:03.130 UTC [78] LOG:  duration: 0.111 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 23882;
+db-1     | 2026-12-17 02:08:03.131 UTC [78] LOG:  duration: 0.614 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + 3117 WHERE tid = 1;
+db-1     | 2026-12-17 02:08:03.131 UTC [77] LOG:  duration: 0.611 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + -2203 WHERE tid = 10;
+db-1     | 2026-12-17 02:08:03.132 UTC [77] LOG:  duration: 0.633 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + -2203 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.132 UTC [77] LOG:  duration: 0.453 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (10, 1, 41290, -2203, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.133 UTC [77] LOG:  duration: 0.624 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.133 UTC [78] LOG:  duration: 1.987 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + 3117 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.133 UTC [77] LOG:  duration: 0.057 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.134 UTC [77] LOG:  duration: 0.203 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + -4405 WHERE aid = 23546;
+db-1     | 2026-12-17 02:08:03.134 UTC [77] LOG:  duration: 0.102 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 23546;
+db-1     | 2026-12-17 02:08:03.134 UTC [78] LOG:  duration: 0.874 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (1, 1, 23882, 3117, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.134 UTC [77] LOG:  duration: 0.090 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + -4405 WHERE tid = 10;
+db-1     | 2026-12-17 02:08:03.135 UTC [78] LOG:  duration: 0.503 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.135 UTC [77] LOG:  duration: 0.513 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + -4405 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.135 UTC [77] LOG:  duration: 0.061 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (10, 1, 23546, -4405, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.135 UTC [78] LOG:  duration: 0.010 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.135 UTC [78] LOG:  duration: 0.188 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + -933 WHERE aid = 8046;
+db-1     | 2026-12-17 02:08:03.136 UTC [77] LOG:  duration: 0.392 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.136 UTC [77] LOG:  duration: 0.010 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.136 UTC [78] LOG:  duration: 0.102 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 8046;
+db-1     | 2026-12-17 02:08:03.136 UTC [77] LOG:  duration: 0.159 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + -3547 WHERE aid = 77610;
+db-1     | 2026-12-17 02:08:03.136 UTC [78] LOG:  duration: 0.091 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + -933 WHERE tid = 9;
+db-1     | 2026-12-17 02:08:03.136 UTC [77] LOG:  duration: 0.094 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 77610;
+db-1     | 2026-12-17 02:08:03.136 UTC [77] LOG:  duration: 0.074 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + -3547 WHERE tid = 1;
+db-1     | 2026-12-17 02:08:03.136 UTC [78] LOG:  duration: 0.075 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + -933 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.137 UTC [78] LOG:  duration: 0.223 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (9, 1, 8046, -933, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.138 UTC [78] LOG:  duration: 0.555 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.138 UTC [77] LOG:  duration: 1.415 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + -3547 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.138 UTC [78] LOG:  duration: 0.022 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.138 UTC [77] LOG:  duration: 0.121 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (1, 1, 77610, -3547, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.139 UTC [78] LOG:  duration: 0.337 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + -632 WHERE aid = 46768;
+db-1     | 2026-12-17 02:08:03.139 UTC [77] LOG:  duration: 0.555 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.139 UTC [77] LOG:  duration: 0.011 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.139 UTC [78] LOG:  duration: 0.371 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 46768;
+db-1     | 2026-12-17 02:08:03.139 UTC [78] LOG:  duration: 0.101 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + -632 WHERE tid = 4;
+db-1     | 2026-12-17 02:08:03.139 UTC [77] LOG:  duration: 0.363 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + 146 WHERE aid = 95806;
+db-1     | 2026-12-17 02:08:03.140 UTC [78] LOG:  duration: 0.078 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + -632 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.140 UTC [77] LOG:  duration: 0.097 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 95806;
+db-1     | 2026-12-17 02:08:03.140 UTC [78] LOG:  duration: 0.058 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (4, 1, 46768, -632, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.140 UTC [77] LOG:  duration: 0.079 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + 146 WHERE tid = 5;
+db-1     | 2026-12-17 02:08:03.140 UTC [78] LOG:  duration: 0.500 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.140 UTC [77] LOG:  duration: 0.371 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + 146 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.141 UTC [78] LOG:  duration: 0.010 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.141 UTC [77] LOG:  duration: 0.058 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (5, 1, 95806, 146, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.141 UTC [78] LOG:  duration: 0.150 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + 3902 WHERE aid = 49393;
+db-1     | 2026-12-17 02:08:03.141 UTC [78] LOG:  duration: 0.106 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 49393;
+db-1     | 2026-12-17 02:08:03.141 UTC [78] LOG:  duration: 0.079 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + 3902 WHERE tid = 8;
+db-1     | 2026-12-17 02:08:03.141 UTC [77] LOG:  duration: 0.585 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.142 UTC [77] LOG:  duration: 0.010 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.142 UTC [78] LOG:  duration: 0.159 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + 3902 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.142 UTC [78] LOG:  duration: 0.051 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (8, 1, 49393, 3902, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.142 UTC [77] LOG:  duration: 0.312 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + -1688 WHERE aid = 50783;
+db-1     | 2026-12-17 02:08:03.142 UTC [78] LOG:  duration: 0.497 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.142 UTC [77] LOG:  duration: 0.097 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 50783;
+db-1     | 2026-12-17 02:08:03.143 UTC [78] LOG:  duration: 0.009 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.143 UTC [77] LOG:  duration: 0.077 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + -1688 WHERE tid = 4;
+db-1     | 2026-12-17 02:08:03.143 UTC [77] LOG:  duration: 0.077 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + -1688 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.143 UTC [77] LOG:  duration: 0.050 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (4, 1, 50783, -1688, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.143 UTC [78] LOG:  duration: 0.216 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + -4674 WHERE aid = 77418;
+db-1     | 2026-12-17 02:08:03.143 UTC [78] LOG:  duration: 0.091 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 77418;
+db-1     | 2026-12-17 02:08:03.143 UTC [78] LOG:  duration: 0.073 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + -4674 WHERE tid = 10;
+db-1     | 2026-12-17 02:08:03.143 UTC [77] LOG:  duration: 0.383 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.143 UTC [78] LOG:  duration: 0.064 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + -4674 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.144 UTC [77] LOG:  duration: 0.009 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.144 UTC [78] LOG:  duration: 0.052 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (10, 1, 77418, -4674, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.144 UTC [77] LOG:  duration: 0.212 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + 2854 WHERE aid = 18377;
+db-1     | 2026-12-17 02:08:03.144 UTC [78] LOG:  duration: 0.432 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.144 UTC [78] LOG:  duration: 0.008 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.145 UTC [77] LOG:  duration: 0.098 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 18377;
+db-1     | 2026-12-17 02:08:03.145 UTC [78] LOG:  duration: 0.227 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + 883 WHERE aid = 13892;
+db-1     | 2026-12-17 02:08:03.145 UTC [78] LOG:  duration: 0.091 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 13892;
+db-1     | 2026-12-17 02:08:03.145 UTC [77] LOG:  duration: 0.078 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + 2854 WHERE tid = 7;
+db-1     | 2026-12-17 02:08:03.145 UTC [78] LOG:  duration: 0.153 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + 883 WHERE tid = 10;
+db-1     | 2026-12-17 02:08:03.145 UTC [77] LOG:  duration: 0.113 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + 2854 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.145 UTC [77] LOG:  duration: 0.054 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (7, 1, 18377, 2854, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.146 UTC [77] LOG:  duration: 0.480 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.146 UTC [78] LOG:  duration: 0.765 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + 883 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.146 UTC [77] LOG:  duration: 0.009 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.146 UTC [78] LOG:  duration: 0.085 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (10, 1, 13892, 883, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.146 UTC [77] LOG:  duration: 0.131 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + -653 WHERE aid = 93801;
+db-1     | 2026-12-17 02:08:03.147 UTC [77] LOG:  duration: 0.140 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 93801;
+db-1     | 2026-12-17 02:08:03.147 UTC [77] LOG:  duration: 0.083 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + -653 WHERE tid = 8;
+db-1     | 2026-12-17 02:08:03.147 UTC [78] LOG:  duration: 0.390 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.147 UTC [77] LOG:  duration: 0.065 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + -653 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.147 UTC [77] LOG:  duration: 0.052 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (8, 1, 93801, -653, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.147 UTC [78] LOG:  duration: 0.009 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.147 UTC [78] LOG:  duration: 0.205 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + -3134 WHERE aid = 70941;
+db-1     | 2026-12-17 02:08:03.148 UTC [77] LOG:  duration: 0.411 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.148 UTC [78] LOG:  duration: 0.089 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 70941;
+db-1     | 2026-12-17 02:08:03.148 UTC [77] LOG:  duration: 0.009 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.148 UTC [78] LOG:  duration: 0.071 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + -3134 WHERE tid = 10;
+db-1     | 2026-12-17 02:08:03.148 UTC [78] LOG:  duration: 0.084 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + -3134 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.148 UTC [77] LOG:  duration: 0.192 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + 2572 WHERE aid = 39817;
+db-1     | 2026-12-17 02:08:03.148 UTC [78] LOG:  duration: 0.074 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (10, 1, 70941, -3134, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.148 UTC [77] LOG:  duration: 0.110 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 39817;
+db-1     | 2026-12-17 02:08:03.149 UTC [77] LOG:  duration: 0.128 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + 2572 WHERE tid = 5;
+db-1     | 2026-12-17 02:08:03.149 UTC [78] LOG:  duration: 0.511 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.149 UTC [78] LOG:  duration: 0.009 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.149 UTC [77] LOG:  duration: 0.323 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + 2572 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.149 UTC [78] LOG:  duration: 0.143 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + -423 WHERE aid = 34937;
+db-1     | 2026-12-17 02:08:03.149 UTC [77] LOG:  duration: 0.123 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (5, 1, 39817, 2572, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.149 UTC [78] LOG:  duration: 0.093 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 34937;
+db-1     | 2026-12-17 02:08:03.150 UTC [78] LOG:  duration: 0.075 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + -423 WHERE tid = 1;
+db-1     | 2026-12-17 02:08:03.150 UTC [77] LOG:  duration: 0.570 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.150 UTC [78] LOG:  duration: 0.402 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + -423 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.150 UTC [78] LOG:  duration: 0.055 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (1, 1, 34937, -423, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.150 UTC [77] LOG:  duration: 0.072 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.151 UTC [77] LOG:  duration: 0.218 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + 887 WHERE aid = 88321;
+db-1     | 2026-12-17 02:08:03.151 UTC [78] LOG:  duration: 0.473 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.151 UTC [78] LOG:  duration: 0.009 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.151 UTC [77] LOG:  duration: 0.189 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 88321;
+db-1     | 2026-12-17 02:08:03.151 UTC [77] LOG:  duration: 0.076 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + 887 WHERE tid = 1;
+db-1     | 2026-12-17 02:08:03.151 UTC [78] LOG:  duration: 0.258 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + -4356 WHERE aid = 64510;
+db-1     | 2026-12-17 02:08:03.152 UTC [77] LOG:  duration: 0.100 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + 887 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.152 UTC [78] LOG:  duration: 0.128 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 64510;
+db-1     | 2026-12-17 02:08:03.152 UTC [77] LOG:  duration: 0.047 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (1, 1, 88321, 887, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.152 UTC [78] LOG:  duration: 0.071 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + -4356 WHERE tid = 7;
+db-1     | 2026-12-17 02:08:03.152 UTC [77] LOG:  duration: 0.434 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.152 UTC [78] LOG:  duration: 0.523 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + -4356 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.152 UTC [77] LOG:  duration: 0.009 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.152 UTC [78] LOG:  duration: 0.051 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (7, 1, 64510, -4356, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.153 UTC [77] LOG:  duration: 0.312 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + 983 WHERE aid = 36767;
+db-1     | 2026-12-17 02:08:03.153 UTC [77] LOG:  duration: 0.105 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 36767;
+db-1     | 2026-12-17 02:08:03.153 UTC [77] LOG:  duration: 0.066 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + 983 WHERE tid = 10;
+db-1     | 2026-12-17 02:08:03.153 UTC [78] LOG:  duration: 0.387 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.153 UTC [78] LOG:  duration: 0.008 ms  statement: BEGIN;
+db-1     | 2026-12-17 02:08:03.153 UTC [77] LOG:  duration: 0.072 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + 983 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.154 UTC [78] LOG:  duration: 0.226 ms  statement: UPDATE pgbench_accounts SET abalance = abalance + -4163 WHERE aid = 44230;
+db-1     | 2026-12-17 02:08:03.154 UTC [77] LOG:  duration: 0.085 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (10, 1, 36767, 983, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.154 UTC [78] LOG:  duration: 0.318 ms  statement: SELECT abalance FROM pgbench_accounts WHERE aid = 44230;
+db-1     | 2026-12-17 02:08:03.154 UTC [78] LOG:  duration: 0.123 ms  statement: UPDATE pgbench_tellers SET tbalance = tbalance + -4163 WHERE tid = 3;
+db-1     | 2026-12-17 02:08:03.155 UTC [77] LOG:  duration: 0.601 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.155 UTC [78] LOG:  duration: 0.380 ms  statement: UPDATE pgbench_branches SET bbalance = bbalance + -4163 WHERE bid = 1;
+db-1     | 2026-12-17 02:08:03.155 UTC [78] LOG:  duration: 0.072 ms  statement: INSERT INTO pgbench_history (tid, bid, aid, delta, mtime) VALUES (3, 1, 44230, -4163, CURRENT_TIMESTAMP);
+db-1     | 2026-12-17 02:08:03.156 UTC [78] LOG:  duration: 0.550 ms  statement: END;
+db-1     | 2026-12-17 02:08:03.401 UTC [85] ERROR:  relation "orders" does not exist at character 15
+db-1     | 2026-12-17 02:08:03.401 UTC [85] STATEMENT:  SELECT * FROM orders WHERE status = 'open'
+db-1     | 2026-12-17 02:08:04.840 UTC [92] LOG:  duration: 1203.279 ms  statement: SELECT pg_sleep(1.2)
+db-1     | 2026-12-17 02:08:05.103 UTC [99] FATAL:  password authentication failed for user "app"
+db-1     | 2026-12-17 02:08:05.103 UTC [99] DETAIL:  Connection matched file "/var/lib/postgresql/data/pg_hba.conf" line 128: "host all all all scram-sha-256"

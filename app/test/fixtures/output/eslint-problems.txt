@@ -1,0 +1,20 @@
+
+/home/dev/shop/src/admin/audit.js
+  3:33  error    Expected a conditional expression and instead saw an assignment  no-cond-assign
+  3:33  error    Unexpected constant condition                                    no-constant-condition
+  4:3   warning  Unexpected console statement                                     no-console
+
+/home/dev/shop/src/admin/users.js
+   2:5   warning  'cache' is never reassigned. Use 'const' instead  prefer-const
+   4:10  error    Expected '===' and instead saw '=='               eqeqeq
+   5:7   warning  'user' is never reassigned. Use 'const' instead   prefer-const
+   6:3   warning  Unexpected console statement                      no-console
+   9:25  error    'force' is defined but never used                 no-unused-vars
+  13:10  error    'report' is defined but never used                no-unused-vars
+  15:23  error    Expected '===' and instead saw '=='               eqeqeq
+  15:35  warning  Unexpected console statement                      no-console
+  17:10  error    'undefinedVariable' is not defined                no-undef
+
+✖ 12 problems (7 errors, 5 warnings)
+  0 errors and 2 warnings potentially fixable with the `--fix` option.
+

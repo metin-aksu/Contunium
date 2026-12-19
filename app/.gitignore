@@ -1,0 +1,7 @@
+node_modules/
+dist/
+pack/
+coverage/
+*.db
+*.db-wal
+*.db-shm

@@ -1,0 +1,22 @@
+$ pnpm typecheck && pnpm test && pnpm build
+$ tsc --noEmit
+$ vitest run
+
+ RUN  v5.1.2 /home/dev/contunium/app
+
+
+ Test Files  19 passed (19)
+      Tests  340 passed (340)
+   Start at  23:40:11
+   Duration  4.33s (tests 74%, import 21%, transform 4%, worker 1%)
+
+    Isolate  19 workers spawned · ~385ms startup each (spawn + environment, per file)
+             at least ~280ms faster with isolate: false — reuses workers across files instead of one per file
+
+$ node scripts/build.mjs
+
+  dist/server.mjs   1.0mb ⚠️
+  dist/hook.mjs    39.2kb
+  dist/cli.mjs     30.2kb
+
+⚡ Done in 88ms

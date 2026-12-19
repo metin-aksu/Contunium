@@ -1,0 +1,305 @@
+2026-12-16T13:30:03.479Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:30:03.715Z DEBUG [db] pool size 10, idle 9
+2026-12-16T13:30:06.679Z DEBUG [orders] processed order 4002 in 60ms
+2026-12-16T13:30:06.954Z WARN  [worker] slow query took 1200ms
+2026-12-16T13:30:10.224Z DEBUG [orders] processed order 4004 in 64ms
+2026-12-16T13:30:11.756Z INFO  [orders] processed order 4005 in 30ms
+2026-12-16T13:30:13.604Z INFO  [http] GET /api/orders/4006 200 22ms
+2026-12-16T13:30:16.473Z INFO  [http] GET /api/orders/4007 200 24ms
+2026-12-16T13:30:18.573Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:30:19.055Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:30:20.629Z INFO  [worker] heartbeat ok
+2026-12-16T13:30:21.761Z INFO  [http] GET /api/orders/4011 200 24ms
+2026-12-16T13:30:22.930Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:30:24.723Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:30:26.179Z INFO  [http] GET /api/orders/4014 200 18ms
+2026-12-16T13:30:28.483Z WARN  [cache] slow query took 1200ms
+2026-12-16T13:30:30.464Z INFO  [worker] heartbeat ok
+2026-12-16T13:30:34.124Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:30:37.718Z INFO  [db] pool size 10, idle 7
+2026-12-16T13:30:40.364Z INFO  [http] GET /api/orders/4019 200 1ms
+2026-12-16T13:30:42.935Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:30:44.272Z INFO  [http] GET /api/orders/4021 200 4ms
+2026-12-16T13:30:46.719Z INFO  [orders] processed order 4022 in 76ms
+2026-12-16T13:30:49.057Z INFO  [db] pool size 10, idle 0
+2026-12-16T13:30:52.639Z INFO  [worker] heartbeat ok
+2026-12-16T13:30:53.938Z INFO  [db] pool size 10, idle 8
+2026-12-16T13:30:53.988Z INFO  [orders] processed order 4026 in 68ms
+2026-12-16T13:30:56.382Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:31:00.342Z INFO  [worker] heartbeat ok
+2026-12-16T13:31:00.468Z INFO  [orders] processed order 4029 in 62ms
+2026-12-16T13:31:04.414Z WARN  [orders] slow query took 1200ms
+2026-12-16T13:31:08.335Z INFO  [http] GET /api/orders/4031 200 18ms
+2026-12-16T13:31:10.326Z INFO  [orders] processed order 4032 in 25ms
+2026-12-16T13:31:11.207Z INFO  [worker] heartbeat ok
+2026-12-16T13:31:13.237Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:31:15.718Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:31:19.552Z INFO  [http] GET /api/orders/4036 200 19ms
+2026-12-16T13:31:21.969Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:31:22.144Z WARN  [db] slow query took 1200ms
+2026-12-16T13:31:23.836Z DEBUG [cache] hit ratio 0.93
+2026-12-16T13:31:25.883Z INFO  [db] pool size 10, idle 5
+2026-12-16T13:31:26.558Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:31:30.191Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:31:32.082Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:31:34.983Z INFO  [orders] processed order 4044 in 17ms
+2026-12-16T13:31:36.771Z INFO  [orders] processed order 4045 in 19ms
+2026-12-16T13:31:37.165Z INFO  [http] GET /api/orders/4046 200 35ms
+2026-12-16T13:31:37.607Z INFO  [worker] heartbeat ok
+2026-12-16T13:31:41.549Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:31:43.738Z INFO  [worker] heartbeat ok
+2026-12-16T13:31:47.727Z INFO  [orders] processed order 4050 in 25ms
+2026-12-16T13:31:48.523Z DEBUG [worker] heartbeat ok
+2026-12-16T13:31:49.961Z INFO  [orders] processed order 4052 in 67ms
+2026-12-16T13:31:50.591Z INFO  [orders] processed order 4053 in 52ms
+2026-12-16T13:31:51.022Z INFO  [orders] processed order 4054 in 59ms
+2026-12-16T13:31:54.859Z INFO  [db] pool size 10, idle 1
+2026-12-16T13:31:56.632Z INFO  [http] GET /api/orders/4056 200 3ms
+2026-12-16T13:31:58.468Z INFO  [worker] heartbeat ok
+2026-12-16T13:32:01.102Z DEBUG [worker] heartbeat ok
+2026-12-16T13:32:01.231Z DEBUG [http] GET /api/orders/4059 200 4ms
+2026-12-16T13:32:02.570Z DEBUG [cache] hit ratio 0.93
+2026-12-16T13:32:03.316Z INFO  [worker] heartbeat ok
+2026-12-16T13:32:06.642Z INFO  [db] pool size 10, idle 6
+2026-12-16T13:32:10.569Z INFO  [http] GET /api/orders/4063 200 5ms
+2026-12-16T13:32:12.100Z INFO  [orders] processed order 4064 in 28ms
+2026-12-16T13:32:12.637Z INFO  [worker] heartbeat ok
+2026-12-16T13:32:16.247Z INFO  [http] GET /api/orders/4066 200 11ms
+2026-12-16T13:32:17.887Z INFO  [worker] heartbeat ok
+2026-12-16T13:32:21.671Z WARN  [http] slow query took 1200ms
+2026-12-16T13:32:22.261Z DEBUG [http] GET /api/orders/4069 200 11ms
+2026-12-16T13:32:26.184Z INFO  [orders] processed order 4070 in 53ms
+2026-12-16T13:32:28.939Z INFO  [http] GET /api/orders/4071 200 27ms
+2026-12-16T13:32:32.735Z DEBUG [orders] processed order 4072 in 2ms
+2026-12-16T13:32:34.030Z INFO  [db] pool size 10, idle 1
+2026-12-16T13:32:35.187Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:32:38.899Z INFO  [orders] processed order 4075 in 36ms
+2026-12-16T13:32:39.400Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:32:40.051Z DEBUG [http] GET /api/orders/4077 200 36ms
+2026-12-16T13:32:42.255Z DEBUG [worker] heartbeat ok
+2026-12-16T13:32:45.186Z WARN  [cache] slow query took 1200ms
+2026-12-16T13:32:46.528Z INFO  [http] GET /api/orders/4080 200 13ms
+2026-12-16T13:32:50.269Z INFO  [db] pool size 10, idle 3
+2026-12-16T13:32:51.206Z INFO  [worker] heartbeat ok
+2026-12-16T13:32:53.249Z INFO  [worker] heartbeat ok
+2026-12-16T13:32:55.743Z INFO  [db] pool size 10, idle 3
+2026-12-16T13:32:58.393Z DEBUG [orders] processed order 4085 in 3ms
+2026-12-16T13:33:00.805Z INFO  [worker] heartbeat ok
+2026-12-16T13:33:01.993Z DEBUG [worker] heartbeat ok
+2026-12-16T13:33:02.411Z DEBUG [http] GET /api/orders/4088 200 15ms
+2026-12-16T13:33:05.166Z DEBUG [http] GET /api/orders/4089 200 15ms
+2026-12-16T13:33:07.347Z INFO  [worker] heartbeat ok
+2026-12-16T13:33:07.614Z INFO  [worker] heartbeat ok
+2026-12-16T13:33:09.627Z INFO  [worker] heartbeat ok
+2026-12-16T13:33:12.645Z INFO  [orders] processed order 4093 in 17ms
+2026-12-16T13:33:15.705Z INFO  [worker] heartbeat ok
+2026-12-16T13:33:17.145Z INFO  [http] GET /api/orders/4095 200 15ms
+2026-12-16T13:33:19.233Z DEBUG [orders] processed order 4096 in 40ms
+2026-12-16T13:33:19.821Z INFO  [worker] heartbeat ok
+2026-12-16T13:33:22.343Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:33:22.509Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:33:24.002Z INFO  [http] GET /api/orders/4100 200 36ms
+2026-12-16T13:33:27.613Z WARN  [orders] slow query took 1200ms
+2026-12-16T13:33:28.115Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:33:29.636Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:33:30.332Z INFO  [http] GET /api/orders/4104 200 25ms
+2026-12-16T13:33:33.550Z INFO  [orders] processed order 4105 in 71ms
+2026-12-16T13:33:34.774Z DEBUG [http] GET /api/orders/4106 200 35ms
+2026-12-16T13:33:37.223Z DEBUG [orders] processed order 4107 in 60ms
+2026-12-16T13:33:38.513Z INFO  [worker] heartbeat ok
+2026-12-16T13:33:39.885Z WARN  [db] slow query took 1200ms
+2026-12-16T13:33:42.027Z INFO  [worker] heartbeat ok
+2026-12-16T13:33:45.656Z INFO  [db] pool size 10, idle 8
+2026-12-16T13:33:48.794Z INFO  [worker] heartbeat ok
+2026-12-16T13:33:49.775Z INFO  [worker] heartbeat ok
+2026-12-16T13:33:50.286Z WARN  [orders] slow query took 1200ms
+2026-12-16T13:33:51.444Z INFO  [orders] processed order 4115 in 54ms
+2026-12-16T13:33:51.747Z INFO  [orders] processed order 4116 in 0ms
+2026-12-16T13:33:52.640Z DEBUG [http] GET /api/orders/4117 200 1ms
+2026-12-16T13:33:54.949Z INFO  [worker] heartbeat ok
+2026-12-16T13:33:55.397Z INFO  [worker] heartbeat ok
+2026-12-16T13:33:58.746Z INFO  [worker] heartbeat ok
+2026-12-16T13:34:00.352Z INFO  [orders] processed order 4121 in 64ms
+2026-12-16T13:34:03.510Z DEBUG [cache] hit ratio 0.93
+2026-12-16T13:34:05.353Z INFO  [db] pool size 10, idle 4
+2026-12-16T13:34:08.979Z INFO  [http] GET /api/orders/4124 200 22ms
+2026-12-16T13:34:10.107Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:34:11.734Z INFO  [worker] heartbeat ok
+2026-12-16T13:34:14.665Z INFO  [db] pool size 10, idle 8
+2026-12-16T13:34:18.511Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:34:20.221Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:34:22.011Z DEBUG [cache] hit ratio 0.93
+2026-12-16T13:34:22.539Z INFO  [worker] heartbeat ok
+2026-12-16T13:34:23.169Z INFO  [db] pool size 10, idle 7
+2026-12-16T13:34:25.992Z INFO  [db] pool size 10, idle 3
+2026-12-16T13:34:26.618Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:34:30.138Z INFO  [orders] processed order 4135 in 1ms
+2026-12-16T13:34:31.056Z INFO  [orders] processed order 4136 in 32ms
+2026-12-16T13:34:34.124Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:34:34.701Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:34:38.396Z INFO  [db] pool size 10, idle 3
+2026-12-16T13:34:40.143Z INFO  [db] pool size 10, idle 1
+2026-12-16T13:34:41.366Z INFO  [db] pool size 10, idle 6
+2026-12-16T13:34:42.408Z INFO  [worker] heartbeat ok
+2026-12-16T13:34:42.652Z INFO  [worker] heartbeat ok
+2026-12-16T13:34:43.577Z INFO  [db] pool size 10, idle 9
+2026-12-16T13:34:45.611Z WARN  [cache] slow query took 1200ms
+2026-12-16T13:34:48.584Z INFO  [db] pool size 10, idle 0
+2026-12-16T13:34:50.493Z INFO  [orders] processed order 4147 in 43ms
+2026-12-16T13:34:50.854Z DEBUG [orders] processed order 4148 in 59ms
+2026-12-16T13:34:51.044Z DEBUG [cache] hit ratio 0.93
+2026-12-16T13:34:53.133Z INFO  [db] pool size 10, idle 6
+2026-12-16T13:34:55.419Z INFO  [orders] processed order 4151 in 61ms
+2026-12-16T13:34:57.516Z INFO  [worker] heartbeat ok
+2026-12-16T13:34:57.948Z INFO  [orders] processed order 4153 in 89ms
+2026-12-16T13:34:58.188Z INFO  [orders] processed order 4154 in 47ms
+2026-12-16T13:35:01.618Z INFO  [worker] heartbeat ok
+2026-12-16T13:35:02.744Z INFO  [orders] processed order 4156 in 69ms
+2026-12-16T13:35:04.609Z INFO  [http] GET /api/orders/4157 200 27ms
+2026-12-16T13:35:07.806Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:35:08.562Z DEBUG [worker] heartbeat ok
+2026-12-16T13:35:10.532Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:35:10.949Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:35:12.267Z WARN  [orders] slow query took 1200ms
+2026-12-16T13:35:13.200Z WARN  [orders] slow query took 1200ms
+2026-12-16T13:35:16.051Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:35:17.738Z INFO  [db] pool size 10, idle 7
+2026-12-16T13:35:19.270Z INFO  [orders] processed order 4166 in 65ms
+2026-12-16T13:35:23.258Z DEBUG [db] pool size 10, idle 1
+2026-12-16T13:35:26.449Z INFO  [http] GET /api/orders/4168 200 34ms
+2026-12-16T13:35:29.734Z DEBUG [http] GET /api/orders/4169 200 21ms
+2026-12-16T13:35:31.742Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:35:33.292Z INFO  [http] GET /api/orders/4171 200 17ms
+2026-12-16T13:35:34.214Z DEBUG [worker] heartbeat ok
+2026-12-16T13:35:35.156Z INFO  [db] pool size 10, idle 1
+2026-12-16T13:35:37.689Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:35:40.661Z DEBUG [worker] heartbeat ok
+2026-12-16T13:35:41.670Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:35:45.549Z INFO  [worker] heartbeat ok
+2026-12-16T13:35:49.220Z INFO  [http] GET /api/orders/4178 200 0ms
+2026-12-16T13:35:49.895Z INFO  [db] pool size 10, idle 3
+2026-12-16T13:35:52.715Z ERROR [payments] charge failed for order 4821: card_declined
+Error: card_declined
+    at PaymentClient.charge (/srv/app/src/payments/client.ts:88:13)
+    at async OrderService.checkout (/srv/app/src/orders/service.ts:142:7)
+    at async /srv/app/node_modules/express/lib/router/layer.js:95:5
+    at async /srv/app/node_modules/express/lib/router/route.js:137:13
+2026-12-16T13:35:55.838Z INFO  [http] GET /api/orders/4181 200 30ms
+2026-12-16T13:35:59.650Z WARN  [http] slow query took 1200ms
+2026-12-16T13:36:01.850Z INFO  [orders] processed order 4183 in 18ms
+2026-12-16T13:36:04.640Z WARN  [db] slow query took 1200ms
+2026-12-16T13:36:07.731Z INFO  [worker] heartbeat ok
+2026-12-16T13:36:10.727Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:36:13.406Z INFO  [orders] processed order 4187 in 51ms
+2026-12-16T13:36:14.742Z INFO  [orders] processed order 4188 in 31ms
+2026-12-16T13:36:15.660Z INFO  [orders] processed order 4189 in 28ms
+2026-12-16T13:36:17.285Z INFO  [orders] processed order 4190 in 85ms
+2026-12-16T13:36:17.422Z INFO  [worker] heartbeat ok
+2026-12-16T13:36:21.226Z INFO  [worker] heartbeat ok
+2026-12-16T13:36:24.248Z INFO  [db] pool size 10, idle 6
+2026-12-16T13:36:25.413Z INFO  [http] GET /api/orders/4194 200 24ms
+2026-12-16T13:36:26.120Z WARN  [db] slow query took 1200ms
+2026-12-16T13:36:29.369Z WARN  [orders] slow query took 1200ms
+2026-12-16T13:36:32.661Z INFO  [http] GET /api/orders/4197 200 23ms
+2026-12-16T13:36:35.467Z INFO  [worker] heartbeat ok
+2026-12-16T13:36:35.917Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:36:36.013Z DEBUG [cache] hit ratio 0.93
+2026-12-16T13:36:39.567Z INFO  [db] pool size 10, idle 4
+2026-12-16T13:36:39.707Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:36:42.589Z INFO  [worker] heartbeat ok
+2026-12-16T13:36:43.461Z DEBUG [orders] processed order 4204 in 34ms
+2026-12-16T13:36:43.486Z INFO  [http] GET /api/orders/4205 200 19ms
+2026-12-16T13:36:46.289Z INFO  [worker] heartbeat ok
+2026-12-16T13:36:46.627Z INFO  [http] GET /api/orders/4207 200 24ms
+2026-12-16T13:36:47.272Z INFO  [http] GET /api/orders/4208 200 27ms
+2026-12-16T13:36:49.004Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:36:51.641Z INFO  [orders] processed order 4210 in 86ms
+2026-12-16T13:36:55.308Z INFO  [http] GET /api/orders/4211 200 36ms
+2026-12-16T13:36:58.889Z WARN  [worker] slow query took 1200ms
+2026-12-16T13:36:59.813Z INFO  [worker] heartbeat ok
+2026-12-16T13:37:02.577Z INFO  [http] GET /api/orders/4214 200 12ms
+2026-12-16T13:37:06.314Z INFO  [db] pool size 10, idle 6
+2026-12-16T13:37:06.556Z INFO  [db] pool size 10, idle 5
+2026-12-16T13:37:09.768Z INFO  [db] pool size 10, idle 9
+2026-12-16T13:37:09.871Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:37:11.122Z INFO  [db] pool size 10, idle 1
+2026-12-16T13:37:11.579Z INFO  [worker] heartbeat ok
+2026-12-16T13:37:11.721Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:37:13.466Z DEBUG [orders] processed order 4222 in 20ms
+2026-12-16T13:37:16.369Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:37:17.774Z INFO  [http] GET /api/orders/4224 200 23ms
+2026-12-16T13:37:20.932Z INFO  [worker] heartbeat ok
+2026-12-16T13:37:23.652Z INFO  [orders] processed order 4226 in 16ms
+2026-12-16T13:37:26.586Z INFO  [http] GET /api/orders/4227 200 7ms
+2026-12-16T13:37:29.123Z WARN  [orders] slow query took 1200ms
+2026-12-16T13:37:31.250Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:37:34.687Z INFO  [worker] heartbeat ok
+2026-12-16T13:37:35.127Z DEBUG [cache] hit ratio 0.93
+2026-12-16T13:37:38.950Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:37:39.402Z INFO  [orders] processed order 4233 in 89ms
+2026-12-16T13:37:40.289Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:37:40.708Z DEBUG [orders] processed order 4235 in 8ms
+2026-12-16T13:37:42.467Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:37:43.277Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:37:44.401Z INFO  [worker] heartbeat ok
+2026-12-16T13:37:44.784Z INFO  [db] pool size 10, idle 8
+2026-12-16T13:37:47.625Z INFO  [orders] processed order 4240 in 23ms
+2026-12-16T13:37:48.250Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:37:51.518Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:37:52.622Z WARN  [db] slow query took 1200ms
+2026-12-16T13:37:54.060Z INFO  [worker] heartbeat ok
+2026-12-16T13:37:55.026Z INFO  [db] pool size 10, idle 5
+2026-12-16T13:37:58.636Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:37:59.774Z INFO  [db] pool size 10, idle 1
+2026-12-16T13:38:01.542Z INFO  [worker] heartbeat ok
+2026-12-16T13:38:03.720Z INFO  [db] pool size 10, idle 3
+2026-12-16T13:38:06.632Z WARN  [db] slow query took 1200ms
+2026-12-16T13:38:08.627Z INFO  [db] pool size 10, idle 0
+2026-12-16T13:38:09.563Z INFO  [db] pool size 10, idle 4
+2026-12-16T13:38:10.608Z INFO  [orders] processed order 4253 in 36ms
+2026-12-16T13:38:10.659Z WARN  [orders] slow query took 1200ms
+2026-12-16T13:38:11.705Z DEBUG [orders] processed order 4255 in 50ms
+2026-12-16T13:38:13.797Z INFO  [orders] processed order 4256 in 33ms
+2026-12-16T13:38:17.193Z DEBUG [orders] processed order 4257 in 31ms
+2026-12-16T13:38:17.294Z INFO  [db] pool size 10, idle 1
+2026-12-16T13:38:20.588Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:38:23.899Z INFO  [http] GET /api/orders/4260 200 19ms
+2026-12-16T13:38:27.622Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:38:31.507Z INFO  [worker] heartbeat ok
+2026-12-16T13:38:33.804Z INFO  [worker] heartbeat ok
+2026-12-16T13:38:35.239Z INFO  [worker] heartbeat ok
+2026-12-16T13:38:38.343Z INFO  [worker] heartbeat ok
+2026-12-16T13:38:40.422Z DEBUG [cache] hit ratio 0.93
+2026-12-16T13:38:43.802Z DEBUG [http] GET /api/orders/4267 200 33ms
+2026-12-16T13:38:44.613Z INFO  [orders] processed order 4268 in 48ms
+2026-12-16T13:38:47.021Z DEBUG [worker] heartbeat ok
+2026-12-16T13:38:47.620Z DEBUG [worker] heartbeat ok
+2026-12-16T13:38:50.395Z INFO  [worker] heartbeat ok
+2026-12-16T13:38:53.554Z DEBUG [worker] heartbeat ok
+2026-12-16T13:38:53.609Z INFO  [db] pool size 10, idle 2
+2026-12-16T13:38:56.865Z INFO  [db] pool size 10, idle 5
+2026-12-16T13:38:58.532Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:39:02.134Z WARN  [http] slow query took 1200ms
+2026-12-16T13:39:03.108Z INFO  [orders] processed order 4277 in 65ms
+2026-12-16T13:39:05.511Z INFO  [db] pool size 10, idle 2
+2026-12-16T13:39:07.020Z INFO  [orders] processed order 4279 in 64ms
+2026-12-16T13:39:07.761Z WARN  [http] slow query took 1200ms
+2026-12-16T13:39:11.736Z INFO  [db] pool size 10, idle 8
+2026-12-16T13:39:15.174Z INFO  [db] pool size 10, idle 0
+2026-12-16T13:39:15.870Z WARN  [orders] slow query took 1200ms
+2026-12-16T13:39:16.569Z INFO  [worker] heartbeat ok
+2026-12-16T13:39:17.446Z INFO  [worker] heartbeat ok
+2026-12-16T13:39:19.162Z INFO  [worker] heartbeat ok
+2026-12-16T13:39:19.506Z INFO  [worker] heartbeat ok
+2026-12-16T13:39:23.448Z INFO  [db] pool size 10, idle 9
+2026-12-16T13:39:25.856Z WARN  [http] slow query took 1200ms
+2026-12-16T13:39:28.284Z INFO  [http] GET /api/orders/4290 200 4ms
+2026-12-16T13:39:28.464Z INFO  [orders] processed order 4291 in 62ms
+2026-12-16T13:39:28.860Z INFO  [worker] heartbeat ok
+2026-12-16T13:39:31.106Z INFO  [http] GET /api/orders/4293 200 39ms
+2026-12-16T13:39:33.392Z INFO  [http] GET /api/orders/4294 200 1ms
+2026-12-16T13:39:35.923Z INFO  [worker] heartbeat ok
+2026-12-16T13:39:39.590Z INFO  [orders] processed order 4296 in 76ms
+2026-12-16T13:39:40.871Z INFO  [cache] hit ratio 0.93
+2026-12-16T13:39:41.727Z INFO  [worker] heartbeat ok
+2026-12-16T13:39:43.084Z INFO  [http] GET /api/orders/4299 200 29ms

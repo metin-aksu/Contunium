@@ -1,0 +1,221 @@
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/dev/shop[39m
+      [2mCoverage enabled with [22m[33mv8[39m
+
+ [32m✓[39m test/billing/m1.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/payments/m55.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/inventory/m27.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/inventory/m28.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m test/catalog/m20.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 32[2mms[22m[39m
+ [32m✓[39m test/notify/m38.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/reports/m68.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m test/catalog/m13.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/inventory/m21.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 24[2mms[22m[39m
+ [32m✓[39m test/payments/m52.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 47[2mms[22m[39m
+ [32m✓[39m test/notify/m35.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/shipping/m83.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/payments/m51.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/reports/m62.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/inventory/m24.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/inventory/m23.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/reports/m70.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 22[2mms[22m[39m
+ [32m✓[39m test/billing/m2.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/search/m72.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/users/m96.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m test/payments/m53.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m test/orders/m42.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/reports/m64.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/inventory/m22.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/inventory/m30.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/search/m76.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/notify/m40.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/orders/m45.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m test/shipping/m84.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/reports/m67.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m test/billing/m3.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m test/users/m100.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 99[2mms[22m[39m
+ [32m✓[39m test/notify/m32.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/catalog/m11.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/users/m92.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 26[2mms[22m[39m
+ [32m✓[39m test/reports/m63.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/orders/m44.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/search/m71.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m test/search/m80.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/users/m91.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m test/users/m94.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m test/billing/m4.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/notify/m34.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 44[2mms[22m[39m
+ [32m✓[39m test/orders/m43.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/search/m73.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/notify/m37.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/shipping/m82.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/payments/m54.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/search/m74.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/orders/m46.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/reports/m66.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/billing/m10.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/notify/m31.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m test/inventory/m25.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/users/m97.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 30[2mms[22m[39m
+ [32m✓[39m test/orders/m50.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/catalog/m14.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/users/m93.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/search/m75.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/reports/m61.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/catalog/m16.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 28[2mms[22m[39m
+ [32m✓[39m test/shipping/m90.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/catalog/m17.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/notify/m33.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m test/payments/m60.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m test/users/m95.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/billing/m5.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/catalog/m12.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/payments/m57.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/notify/m36.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/search/m77.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/reports/m65.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m test/inventory/m26.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m test/shipping/m81.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 91[2mms[22m[39m
+ [32m✓[39m test/orders/m41.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/shipping/m85.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m test/shipping/m87.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/catalog/m18.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m test/catalog/m15.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/payments/m56.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/billing/m6.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/billing/m7.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/shipping/m88.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 35[2mms[22m[39m
+ [32m✓[39m test/orders/m47.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/shipping/m86.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/payments/m58.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/search/m78.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m test/orders/m48.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m test/users/m98.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m test/billing/m8.test.ts [2m([22m[2m1 test[22m[2m)[22m[32m 5[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m90 passed[39m[22m[90m (90)[39m
+[2m      Tests [22m [1m[32m220 passed[39m[22m[90m (220)[39m
+[2m   Start at [22m 05:53:00
+[2m   Duration [22m 4.88s[2m (worker 52%, import 23%, transform 16%, tests 9%)[22m
+
+[2m    Isolate [22m [33m90 workers spawned[39m[2m · ~377ms startup each (spawn + environment, per file)[22m
+[2m            [22m [2mat least ~2.71s faster with [22m[33misolate: false[39m[2m — reuses workers across files instead of one per file[22m
+
+[34m % [39m[2mCoverage report from [22m[33mv8[39m
+-----------|---------|----------|---------|---------|-------------------
+File       | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-----------|---------|----------|---------|---------|-------------------
+All files  |   65.55 |    61.66 |   73.33 |   66.66 |                   
+ billing   |   65.55 |    61.66 |   73.33 |   66.66 |                   
+  m1.ts    |     100 |      100 |     100 |     100 |                   
+  m10.ts   |     100 |      100 |     100 |     100 |                   
+  m2.ts    |     100 |      100 |     100 |     100 |                   
+  m3.ts    |     100 |      100 |     100 |     100 |                   
+  m4.ts    |     100 |      100 |     100 |     100 |                   
+  m5.ts    |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m6.ts    |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m7.ts    |   55.55 |       50 |   66.66 |      50 | 8-13              
+  m8.ts    |   11.11 |        0 |   33.33 |   16.66 | 2-9               
+  m9.ts    |       0 |        0 |       0 |       0 | 2-13              
+ catalog   |   65.55 |    61.66 |   73.33 |   66.66 |                   
+  m11.ts   |     100 |      100 |     100 |     100 |                   
+  m12.ts   |     100 |      100 |     100 |     100 |                   
+  m13.ts   |     100 |      100 |     100 |     100 |                   
+  m14.ts   |     100 |      100 |     100 |     100 |                   
+  m15.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m16.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m17.ts   |   55.55 |       50 |   66.66 |      50 | 8-13              
+  m18.ts   |   11.11 |        0 |   33.33 |   16.66 | 2-9               
+  m19.ts   |       0 |        0 |       0 |       0 | 2-13              
+  m20.ts   |     100 |      100 |     100 |     100 |                   
+ inventory |   65.55 |    61.66 |   73.33 |   66.66 |                   
+  m21.ts   |     100 |      100 |     100 |     100 |                   
+  m22.ts   |     100 |      100 |     100 |     100 |                   
+  m23.ts   |     100 |      100 |     100 |     100 |                   
+  m24.ts   |     100 |      100 |     100 |     100 |                   
+  m25.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m26.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m27.ts   |   55.55 |       50 |   66.66 |      50 | 8-13              
+  m28.ts   |   11.11 |        0 |   33.33 |   16.66 | 2-9               
+  m29.ts   |       0 |        0 |       0 |       0 | 2-13              
+  m30.ts   |     100 |      100 |     100 |     100 |                   
+ notify    |   65.55 |    61.66 |   73.33 |   66.66 |                   
+  m31.ts   |     100 |      100 |     100 |     100 |                   
+  m32.ts   |     100 |      100 |     100 |     100 |                   
+  m33.ts   |     100 |      100 |     100 |     100 |                   
+  m34.ts   |     100 |      100 |     100 |     100 |                   
+  m35.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m36.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m37.ts   |   55.55 |       50 |   66.66 |      50 | 8-13              
+  m38.ts   |   11.11 |        0 |   33.33 |   16.66 | 2-9               
+  m39.ts   |       0 |        0 |       0 |       0 | 2-13              
+  m40.ts   |     100 |      100 |     100 |     100 |                   
+ orders    |   65.55 |    61.66 |   73.33 |   66.66 |                   
+  m41.ts   |     100 |      100 |     100 |     100 |                   
+  m42.ts   |     100 |      100 |     100 |     100 |                   
+  m43.ts   |     100 |      100 |     100 |     100 |                   
+  m44.ts   |     100 |      100 |     100 |     100 |                   
+  m45.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m46.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m47.ts   |   55.55 |       50 |   66.66 |      50 | 8-13              
+  m48.ts   |   11.11 |        0 |   33.33 |   16.66 | 2-9               
+  m49.ts   |       0 |        0 |       0 |       0 | 2-13              
+  m50.ts   |     100 |      100 |     100 |     100 |                   
+ payments  |   65.55 |    61.66 |   73.33 |   66.66 |                   
+  m51.ts   |     100 |      100 |     100 |     100 |                   
+  m52.ts   |     100 |      100 |     100 |     100 |                   
+  m53.ts   |     100 |      100 |     100 |     100 |                   
+  m54.ts   |     100 |      100 |     100 |     100 |                   
+  m55.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m56.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m57.ts   |   55.55 |       50 |   66.66 |      50 | 8-13              
+  m58.ts   |   11.11 |        0 |   33.33 |   16.66 | 2-9               
+  m59.ts   |       0 |        0 |       0 |       0 | 2-13              
+  m60.ts   |     100 |      100 |     100 |     100 |                   
+ reports   |   65.55 |    61.66 |   73.33 |   66.66 |                   
+  m61.ts   |     100 |      100 |     100 |     100 |                   
+  m62.ts   |     100 |      100 |     100 |     100 |                   
+  m63.ts   |     100 |      100 |     100 |     100 |                   
+  m64.ts   |     100 |      100 |     100 |     100 |                   
+  m65.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m66.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m67.ts   |   55.55 |       50 |   66.66 |      50 | 8-13              
+  m68.ts   |   11.11 |        0 |   33.33 |   16.66 | 2-9               
+  m69.ts   |       0 |        0 |       0 |       0 | 2-13              
+  m70.ts   |     100 |      100 |     100 |     100 |                   
+ search    |   65.55 |    61.66 |   73.33 |   66.66 |                   
+  m71.ts   |     100 |      100 |     100 |     100 |                   
+  m72.ts   |     100 |      100 |     100 |     100 |                   
+  m73.ts   |     100 |      100 |     100 |     100 |                   
+  m74.ts   |     100 |      100 |     100 |     100 |                   
+  m75.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m76.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m77.ts   |   55.55 |       50 |   66.66 |      50 | 8-13              
+  m78.ts   |   11.11 |        0 |   33.33 |   16.66 | 2-9               
+  m79.ts   |       0 |        0 |       0 |       0 | 2-13              
+  m80.ts   |     100 |      100 |     100 |     100 |                   
+ shipping  |   65.55 |    61.66 |   73.33 |   66.66 |                   
+  m81.ts   |     100 |      100 |     100 |     100 |                   
+  m82.ts   |     100 |      100 |     100 |     100 |                   
+  m83.ts   |     100 |      100 |     100 |     100 |                   
+  m84.ts   |     100 |      100 |     100 |     100 |                   
+  m85.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m86.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m87.ts   |   55.55 |       50 |   66.66 |      50 | 8-13              
+  m88.ts   |   11.11 |        0 |   33.33 |   16.66 | 2-9               
+  m89.ts   |       0 |        0 |       0 |       0 | 2-13              
+  m90.ts   |     100 |      100 |     100 |     100 |                   
+ users     |   65.55 |    61.66 |   73.33 |   66.66 |                   
+  m100.ts  |     100 |      100 |     100 |     100 |                   
+  m91.ts   |     100 |      100 |     100 |     100 |                   
+  m92.ts   |     100 |      100 |     100 |     100 |                   
+  m93.ts   |     100 |      100 |     100 |     100 |                   
+  m94.ts   |     100 |      100 |     100 |     100 |                   
+  m95.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m96.ts   |   44.44 |    33.33 |   66.66 |      50 | 7-9               
+  m97.ts   |   55.55 |       50 |   66.66 |      50 | 8-13              
+  m98.ts   |   11.11 |        0 |   33.33 |   16.66 | 2-9               
+  m99.ts   |       0 |        0 |       0 |       0 | 2-13              
+-----------|---------|----------|---------|---------|-------------------
+ERROR: Coverage for lines (66.66%) does not meet global threshold (90%)
+ERROR: Coverage for branches (61.66%) does not meet global threshold (85%)

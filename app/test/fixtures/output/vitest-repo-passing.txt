@@ -1,0 +1,48 @@
+$ vitest run
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/dev/contunium/app[39m
+
+ [32m✓[39m test/plugin.test.ts [2m([22m[2m50 tests[22m[2m)[22m[32m 77[2mms[22m[39m
+ [32m✓[39m test/guard.test.ts [2m([22m[2m33 tests[22m[2m)[22m[32m 124[2mms[22m[39m
+ [32m✓[39m test/cli.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 282[2mms[22m[39m
+ [32m✓[39m test/permissions.test.ts [2m([22m[2m41 tests[22m[2m)[22m[33m 542[2mms[22m[39m
+   [32m✓[39m loading permission rules [2m(17)[22m
+     [33m[2m✓[22m[39m asks git whether the local file is tracked[33m 398[2mms[22m[39m
+ [32m✓[39m test/fetch.test.ts [2m([22m[2m6 tests[22m[2m)[22m[33m 504[2mms[22m[39m
+   [32m✓[39m fetchPage [2m(6)[22m
+     [33m[2m✓[22m[39m refuses binary content, errors, oversized and slow pages[33m 308[2mms[22m[39m
+ [32m✓[39m test/store.test.ts [2m([22m[2m17 tests[22m[2m)[22m[33m 508[2mms[22m[39m
+ [32m✓[39m test/chunker.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 54[2mms[22m[39m
+ [32m✓[39m test/config.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m test/excerpt.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 103[2mms[22m[39m
+ [32m✓[39m test/redact.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 46[2mms[22m[39m
+ [32m✓[39m test/search.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 79[2mms[22m[39m
+ [32m✓[39m test/stdin.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m test/normalize.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m test/version.test.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m test/stdio.test.ts [2m([22m[2m1 test[22m[2m)[22m[33m 1398[2mms[22m[39m
+   [32m✓[39m MCP server over stdio [2m(1)[22m
+     [33m[2m✓[22m[39m starts, answers tool calls for the agent's project and shuts down[33m 1396[2mms[22m[39m
+ [32m✓[39m test/mcp.test.ts [2m([22m[2m13 tests[22m[2m)[22m[33m 1154[2mms[22m[39m
+ [32m✓[39m test/wrap.test.ts [2m([22m[2m79 tests[22m[2m)[22m[33m 1711[2mms[22m[39m
+   [32m✓[39m a wrapped command in a real shell [2m(4)[22m
+     [33m[2m✓[22m[39m keeps the exit status and prints the summary in bash[33m 604[2mms[22m[39m
+     [33m[2m✓[22m[39m keeps the exit status and prints the summary in zsh[33m 471[2mms[22m[39m
+     [33m[2m✓[22m[39m passes short output through with exit 0 in bash[33m 384[2mms[22m[39m
+ [32m✓[39m test/hook.test.ts [2m([22m[2m26 tests[22m[2m)[22m[33m 1862[2mms[22m[39m
+   [32m✓[39m hook process [2m(3)[22m
+     [33m[2m✓[22m[39m prints the replacement for long output[33m 339[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 0 with no output on bad input and logs the failure without the input[33m 405[2mms[22m[39m
+ [32m✓[39m test/runner.test.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 3807[2mms[22m[39m
+   [32m✓[39m runCode [2m(8)[22m
+     [33m[2m✓[22m[39m runs TypeScript[33m 310[2mms[22m[39m
+     [33m[2m✓[22m[39m stops the whole process group at the time limit[33m 3030[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m19 passed[39m[22m[90m (19)[39m
+[2m      Tests [22m [1m[32m340 passed[39m[22m[90m (340)[39m
+[2m   Start at [22m 23:40:17
+[2m   Duration [22m 4.41s[2m (tests 72%, transform 14%, import 12%, worker 1%)[22m
+
+[2m    Isolate [22m [33m19 workers spawned[39m[2m · ~419ms startup each (spawn + environment, per file)[22m
+[2m            [22m [2mat least ~305ms faster with [22m[33misolate: false[39m[2m — reuses workers across files instead of one per file[22m
+

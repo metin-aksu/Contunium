@@ -1,0 +1,747 @@
+PASS src/modules/module149.test.js
+PASS src/modules/module146.test.js
+FAIL src/catalog/import.test.js
+  ● Test suite failed to run
+
+    Cannot find module './csv' from 'src/catalog/import.test.js'
+
+    > 1 | const { parseCsv } = require("./csv");
+        |                      ^
+      2 | test("imports a csv", () => { expect(parseCsv("a,b")).toEqual([["a", "b"]]); });
+      3 |
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.require (src/catalog/import.test.js:1:22)
+
+PASS src/modules/module100.test.js
+  ● Console
+
+    console.log
+      module 100 step 0 done
+
+      at Object.log (src/modules/module100.test.js:8:71)
+
+    console.log
+      module 100 step 1 done
+
+      at Object.log (src/modules/module100.test.js:8:71)
+
+    console.log
+      module 100 step 2 done
+
+      at Object.log (src/modules/module100.test.js:8:71)
+
+    console.log
+      module 100 step 3 done
+
+      at Object.log (src/modules/module100.test.js:8:71)
+
+    console.log
+      module 100 step 4 done
+
+      at Object.log (src/modules/module100.test.js:8:71)
+
+PASS src/modules/module148.test.js
+PASS src/modules/module150.test.js
+  ● Console
+
+    console.log
+      module 150 step 0 done
+
+      at Object.log (src/modules/module150.test.js:8:71)
+
+    console.log
+      module 150 step 1 done
+
+      at Object.log (src/modules/module150.test.js:8:71)
+
+    console.log
+      module 150 step 2 done
+
+      at Object.log (src/modules/module150.test.js:8:71)
+
+    console.log
+      module 150 step 3 done
+
+      at Object.log (src/modules/module150.test.js:8:71)
+
+    console.log
+      module 150 step 4 done
+
+      at Object.log (src/modules/module150.test.js:8:71)
+
+PASS src/modules/module50.test.js
+  ● Console
+
+    console.log
+      module 50 step 0 done
+
+      at Object.log (src/modules/module50.test.js:8:71)
+
+    console.log
+      module 50 step 1 done
+
+      at Object.log (src/modules/module50.test.js:8:71)
+
+    console.log
+      module 50 step 2 done
+
+      at Object.log (src/modules/module50.test.js:8:71)
+
+    console.log
+      module 50 step 3 done
+
+      at Object.log (src/modules/module50.test.js:8:71)
+
+    console.log
+      module 50 step 4 done
+
+      at Object.log (src/modules/module50.test.js:8:71)
+
+FAIL src/orders/pricing.test.js
+  ● pricing › coupon takes its percent off
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 33.4
+    Received: 33.3
+
+      4 |   test("subtotal adds every line", () => { expect(subtotal(order)).toBe(37); });
+      5 |   test("coupon takes its percent off", () => {
+    > 6 |     expect(applyCoupon({ ...order, coupon: { code: "TEN", percent: 10 } })).toBe(33.4);
+        |                                                                             ^
+      7 |   });
+      8 |   test("no coupon means full price", () => { expect(applyCoupon(order)).toBe(37); });
+      9 |   test("tax uses the rate of the sku prefix", () => {
+
+      at Object.toBe (src/orders/pricing.test.js:6:77)
+
+  ● pricing › no coupon means full price
+
+    TypeError: Cannot read properties of undefined (reading 'percent')
+
+      4 | function applyCoupon(order) {
+      5 |   const base = subtotal(order);
+    > 6 |   return base - base * (order.coupon.percent / 100);
+        |                                      ^
+      7 | }
+      8 | function taxFor(order, rates) {
+      9 |   return order.lines.reduce((sum, line) => sum + line.price * line.qty * rates[line.sku.slice(0, 2)].rate, 0);
+
+      at percent (src/orders/pricing.js:6:38)
+      at Object.applyCoupon (src/orders/pricing.test.js:8:53)
+
+  ● pricing › tax uses the rate of the sku prefix
+
+    TypeError: Cannot read properties of undefined (reading 'rate')
+
+       7 | }
+       8 | function taxFor(order, rates) {
+    >  9 |   return order.lines.reduce((sum, line) => sum + line.price * line.qty * rates[line.sku.slice(0, 2)].rate, 0);
+         |                                                                                                      ^
+      10 | }
+      11 | module.exports = { subtotal, applyCoupon, taxFor };
+      12 |
+
+      at rate (src/orders/pricing.js:9:102)
+          at Array.reduce (<anonymous>)
+      at reduce (src/orders/pricing.js:9:22)
+      at Object.taxFor (src/orders/pricing.test.js:10:12)
+
+FAIL src/catalog/search.test.js
+  ● Console
+
+    console.log
+      [search] query #0 took 200ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+    console.log
+      [search] query #1 took 201ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+    console.log
+      [search] query #2 took 202ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+    console.log
+      [search] query #3 took 203ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+    console.log
+      [search] query #4 took 204ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+    console.log
+      [search] query #5 took 205ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+    console.log
+      [search] query #6 took 206ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+    console.log
+      [search] query #7 took 207ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+    console.log
+      [search] query #8 took 208ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+    console.log
+      [search] query #9 took 209ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+    console.log
+      [search] query #10 took 210ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+    console.log
+      [search] query #11 took 211ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+    console.warn
+      [search] index is stale, rebuilding in background
+
+       7 |   test("logs slow queries", () => {
+       8 |     for (let i = 0; i < 12; i++) console.log(`[search] query #${i} took ${200 + i}ms: SELECT * FROM items WHERE title LIKE '%red%'`);
+    >  9 |     console.warn("[search] index is stale, rebuilding in background");
+         |             ^
+      10 |     expect(find("red")).toHaveLength(2);
+      11 |   });
+      12 | });
+
+      at Object.warn (src/catalog/search.test.js:9:13)
+
+  ● catalog search › finds 3 items for "red"
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 3
+    Received length: 2
+    Received array:  ["red shoe", "red hat"]
+
+      3 | describe("catalog search", () => {
+      4 |   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]]) {
+    > 5 |     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHaveLength(n); });
+        |                                                                 ^
+      6 |   }
+      7 |   test("logs slow queries", () => {
+      8 |     for (let i = 0; i < 12; i++) console.log(`[search] query #${i} took ${200 + i}ms: SELECT * FROM items WHERE title LIKE '%red%'`);
+
+      at Object.toHaveLength (src/catalog/search.test.js:5:65)
+
+  ● catalog search › finds 3 items for "shoe"
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 3
+    Received length: 2
+    Received array:  ["red shoe", "blue shoe"]
+
+      3 | describe("catalog search", () => {
+      4 |   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]]) {
+    > 5 |     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHaveLength(n); });
+        |                                                                 ^
+      6 |   }
+      7 |   test("logs slow queries", () => {
+      8 |     for (let i = 0; i < 12; i++) console.log(`[search] query #${i} took ${200 + i}ms: SELECT * FROM items WHERE title LIKE '%red%'`);
+
+      at Object.toHaveLength (src/catalog/search.test.js:5:65)
+
+  ● catalog search › finds 2 items for "hat"
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 2
+    Received length: 1
+    Received array:  ["red hat"]
+
+      3 | describe("catalog search", () => {
+      4 |   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]]) {
+    > 5 |     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHaveLength(n); });
+        |                                                                 ^
+      6 |   }
+      7 |   test("logs slow queries", () => {
+      8 |     for (let i = 0; i < 12; i++) console.log(`[search] query #${i} took ${200 + i}ms: SELECT * FROM items WHERE title LIKE '%red%'`);
+
+      at Object.toHaveLength (src/catalog/search.test.js:5:65)
+
+PASS src/modules/module147.test.js
+PASS src/modules/module128.test.js
+PASS src/modules/module131.test.js
+FAIL src/modules/module77.test.js
+  ● module 77 › keeps the cache warm
+
+    expect(received).toBeDefined()
+
+    Received: undefined
+
+       6 |   test("handles case 5 with the default settings", () => { expect(5 * 77).toBe(385); });
+       7 |   test("handles case 6 with the default settings", () => { expect(6 * 77).toBe(462); });
+    >  8 |   test("keeps the cache warm", () => { expect(new Map([["a", 1]]).get("b")).toBeDefined(); });
+         |                                                                             ^
+       9 | });
+      10 |
+
+      at Object.toBeDefined (src/modules/module77.test.js:8:77)
+
+PASS src/modules/module36.test.js
+PASS src/modules/module96.test.js
+PASS src/modules/module55.test.js
+PASS src/modules/module28.test.js
+FAIL src/orders/invoice.test.js
+  ● invoice › is created open with totals
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+    @@ -4,11 +4,11 @@
+          Object {
+            "qty": 2,
+            "sku": "BK-1",
+          },
+        ],
+    -   "number": "INV-0007",
+    +   "number": "INV-7",
+        "status": "open",
+        "totals": Object {
+          "gross": 27.5,
+          "net": 25,
+          "tax": 2.5,
+
+      4 | describe("invoice", () => {
+      5 |   test("is created open with totals", () => {
+    > 6 |     expect(invoice(7)).toEqual({ id: 7, number: "INV-0007", status: "open", lines: [{ sku: "BK-1", qty: 2 }], totals: { net: 25, tax: 2.5, gross: 27.5 } });
+        |                        ^
+      7 |   });
+      8 |   test("sends the email in time", async () => {
+      9 |     await new Promise((resolve) => setTimeout(resolve, 400));
+
+      at Object.toEqual (src/orders/invoice.test.js:6:24)
+
+  ● invoice › sends the email in time
+
+    thrown: "Exceeded timeout of 100 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      at _getError (node_modules/jest-circus/build/jestAdapterInit.js:1985:12)
+          at Array.map (<anonymous>)
+
+    Cause:
+        thrown: "Exceeded timeout of 100 ms for a test.
+        Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+           6 |     expect(invoice(7)).toEqual({ id: 7, number: "INV-0007", status: "open", lines: [{ sku: "BK-1", qty: 2 }], totals: { net: 25, tax: 2.5, gross: 27.5 } });
+           7 |   });
+        >  8 |   test("sends the email in time", async () => {
+             |   ^
+           9 |     await new Promise((resolve) => setTimeout(resolve, 400));
+          10 |   }, 100);
+          11 |   test("renders the pdf header", () => {
+
+          at test (src/orders/invoice.test.js:8:3)
+          at Object.describe (src/orders/invoice.test.js:4:1)
+
+  ● invoice › renders the pdf header
+
+    expect(received).toMatchSnapshot()
+
+    Snapshot name: `invoice renders the pdf header 1`
+
+    - Snapshot  - 1
+    + Received  + 1
+
+      {
+    -   "issuer": "Store Inc",
+    +   "issuer": "Store Ltd",
+        "lines": 1,
+        "title": "Invoice INV-7",
+      }
+
+      10 |   }, 100);
+      11 |   test("renders the pdf header", () => {
+    > 12 |     expect({ title: "Invoice INV-7", issuer: "Store Ltd", lines: 1 }).toMatchSnapshot();
+         |                                                                       ^
+      13 |   });
+      14 | });
+      15 |
+
+      at Object.toMatchSnapshot (src/orders/invoice.test.js:12:71)
+
+ › 1 snapshot failed.
+PASS src/modules/module121.test.js
+PASS src/modules/module78.test.js
+PASS src/modules/module145.test.js
+PASS src/modules/module91.test.js
+PASS src/modules/module112.test.js
+PASS src/modules/module129.test.js
+PASS src/modules/module135.test.js
+PASS src/modules/module33.test.js
+PASS src/modules/module93.test.js
+PASS src/modules/module108.test.js
+PASS src/modules/module17.test.js
+PASS src/modules/module115.test.js
+PASS src/modules/module137.test.js
+PASS src/modules/module139.test.js
+PASS src/modules/module126.test.js
+PASS src/modules/module84.test.js
+PASS src/modules/module83.test.js
+PASS src/modules/module42.test.js
+PASS src/modules/module118.test.js
+PASS src/modules/module27.test.js
+PASS src/modules/module140.test.js
+PASS src/modules/module117.test.js
+PASS src/modules/module21.test.js
+PASS src/modules/module89.test.js
+PASS src/modules/module37.test.js
+PASS src/modules/module69.test.js
+PASS src/modules/module132.test.js
+PASS src/modules/module138.test.js
+PASS src/modules/module39.test.js
+PASS src/modules/module124.test.js
+PASS src/modules/module113.test.js
+PASS src/modules/module141.test.js
+PASS src/modules/module40.test.js
+PASS src/modules/module57.test.js
+PASS src/modules/module102.test.js
+PASS src/modules/module130.test.js
+PASS src/modules/module41.test.js
+PASS src/modules/module122.test.js
+PASS src/modules/module98.test.js
+PASS src/modules/module76.test.js
+PASS src/modules/module94.test.js
+PASS src/modules/module127.test.js
+PASS src/modules/module143.test.js
+PASS src/modules/module88.test.js
+PASS src/modules/module110.test.js
+PASS src/modules/module47.test.js
+PASS src/modules/module142.test.js
+PASS src/modules/module111.test.js
+PASS src/modules/module114.test.js
+PASS src/modules/module64.test.js
+PASS src/modules/module59.test.js
+PASS src/modules/module66.test.js
+PASS src/modules/module99.test.js
+PASS src/modules/module90.test.js
+PASS src/modules/module97.test.js
+PASS src/modules/module68.test.js
+PASS src/modules/module53.test.js
+PASS src/modules/module109.test.js
+PASS src/modules/module11.test.js
+PASS src/modules/module119.test.js
+PASS src/modules/module65.test.js
+PASS src/modules/module104.test.js
+PASS src/modules/module105.test.js
+PASS src/modules/module67.test.js
+PASS src/modules/module24.test.js
+PASS src/modules/module71.test.js
+PASS src/modules/module82.test.js
+PASS src/modules/module48.test.js
+PASS src/modules/module9.test.js
+PASS src/modules/module6.test.js
+PASS src/modules/module123.test.js
+PASS src/modules/module14.test.js
+PASS src/modules/module44.test.js
+PASS src/modules/module15.test.js
+PASS src/modules/module45.test.js
+PASS src/modules/module75.test.js
+PASS src/modules/module23.test.js
+PASS src/modules/module73.test.js
+PASS src/modules/module20.test.js
+PASS src/modules/module16.test.js
+PASS src/modules/module12.test.js
+PASS src/modules/module26.test.js
+PASS src/modules/module46.test.js
+PASS src/modules/module144.test.js
+PASS src/modules/module58.test.js
+PASS src/modules/module52.test.js
+PASS src/modules/module7.test.js
+PASS src/modules/module120.test.js
+PASS src/modules/module79.test.js
+PASS src/modules/module133.test.js
+PASS src/modules/module107.test.js
+PASS src/modules/module103.test.js
+PASS src/modules/module74.test.js
+PASS src/modules/module56.test.js
+PASS src/modules/module10.test.js
+PASS src/modules/module8.test.js
+PASS src/modules/module18.test.js
+PASS src/modules/module70.test.js
+PASS src/modules/module4.test.js
+PASS src/modules/module3.test.js
+PASS src/modules/module72.test.js
+PASS src/modules/module1.test.js
+PASS src/modules/module136.test.js
+PASS src/modules/module92.test.js
+PASS src/modules/module5.test.js
+PASS src/modules/module54.test.js
+PASS src/modules/module32.test.js
+PASS src/modules/module2.test.js
+PASS src/modules/module101.test.js
+PASS src/modules/module85.test.js
+PASS src/modules/module81.test.js
+PASS src/modules/module61.test.js
+PASS src/modules/module134.test.js
+PASS src/modules/module49.test.js
+PASS src/modules/module125.test.js
+PASS src/modules/module62.test.js
+PASS src/modules/module22.test.js
+PASS src/modules/module30.test.js
+PASS src/modules/module87.test.js
+PASS src/modules/module106.test.js
+PASS src/modules/module35.test.js
+PASS src/modules/module95.test.js
+PASS src/modules/module63.test.js
+PASS src/modules/module86.test.js
+PASS src/modules/module34.test.js
+PASS src/modules/module19.test.js
+PASS src/modules/module60.test.js
+PASS src/modules/module51.test.js
+PASS src/modules/module80.test.js
+PASS src/modules/module25.test.js
+PASS src/modules/module31.test.js
+PASS src/modules/module116.test.js
+PASS src/modules/module29.test.js
+PASS src/modules/module43.test.js
+PASS src/modules/module38.test.js
+PASS src/modules/module13.test.js
+
+Summary of all failing tests
+FAIL src/catalog/import.test.js
+  ● Test suite failed to run
+
+    Cannot find module './csv' from 'src/catalog/import.test.js'
+
+    > 1 | const { parseCsv } = require("./csv");
+        |                      ^
+      2 | test("imports a csv", () => { expect(parseCsv("a,b")).toEqual([["a", "b"]]); });
+      3 |
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.require (src/catalog/import.test.js:1:22)
+
+FAIL src/orders/pricing.test.js
+  ● pricing › coupon takes its percent off
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 33.4
+    Received: 33.3
+
+      4 |   test("subtotal adds every line", () => { expect(subtotal(order)).toBe(37); });
+      5 |   test("coupon takes its percent off", () => {
+    > 6 |     expect(applyCoupon({ ...order, coupon: { code: "TEN", percent: 10 } })).toBe(33.4);
+        |                                                                             ^
+      7 |   });
+      8 |   test("no coupon means full price", () => { expect(applyCoupon(order)).toBe(37); });
+      9 |   test("tax uses the rate of the sku prefix", () => {
+
+      at Object.toBe (src/orders/pricing.test.js:6:77)
+
+  ● pricing › no coupon means full price
+
+    TypeError: Cannot read properties of undefined (reading 'percent')
+
+      4 | function applyCoupon(order) {
+      5 |   const base = subtotal(order);
+    > 6 |   return base - base * (order.coupon.percent / 100);
+        |                                      ^
+      7 | }
+      8 | function taxFor(order, rates) {
+      9 |   return order.lines.reduce((sum, line) => sum + line.price * line.qty * rates[line.sku.slice(0, 2)].rate, 0);
+
+      at percent (src/orders/pricing.js:6:38)
+      at Object.applyCoupon (src/orders/pricing.test.js:8:53)
+
+  ● pricing › tax uses the rate of the sku prefix
+
+    TypeError: Cannot read properties of undefined (reading 'rate')
+
+       7 | }
+       8 | function taxFor(order, rates) {
+    >  9 |   return order.lines.reduce((sum, line) => sum + line.price * line.qty * rates[line.sku.slice(0, 2)].rate, 0);
+         |                                                                                                      ^
+      10 | }
+      11 | module.exports = { subtotal, applyCoupon, taxFor };
+      12 |
+
+      at rate (src/orders/pricing.js:9:102)
+          at Array.reduce (<anonymous>)
+      at reduce (src/orders/pricing.js:9:22)
+      at Object.taxFor (src/orders/pricing.test.js:10:12)
+
+FAIL src/catalog/search.test.js
+  ● catalog search › finds 3 items for "red"
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 3
+    Received length: 2
+    Received array:  ["red shoe", "red hat"]
+
+      3 | describe("catalog search", () => {
+      4 |   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]]) {
+    > 5 |     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHaveLength(n); });
+        |                                                                 ^
+      6 |   }
+      7 |   test("logs slow queries", () => {
+      8 |     for (let i = 0; i < 12; i++) console.log(`[search] query #${i} took ${200 + i}ms: SELECT * FROM items WHERE title LIKE '%red%'`);
+
+      at Object.toHaveLength (src/catalog/search.test.js:5:65)
+
+  ● catalog search › finds 3 items for "shoe"
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 3
+    Received length: 2
+    Received array:  ["red shoe", "blue shoe"]
+
+      3 | describe("catalog search", () => {
+      4 |   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]]) {
+    > 5 |     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHaveLength(n); });
+        |                                                                 ^
+      6 |   }
+      7 |   test("logs slow queries", () => {
+      8 |     for (let i = 0; i < 12; i++) console.log(`[search] query #${i} took ${200 + i}ms: SELECT * FROM items WHERE title LIKE '%red%'`);
+
+      at Object.toHaveLength (src/catalog/search.test.js:5:65)
+
+  ● catalog search › finds 2 items for "hat"
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 2
+    Received length: 1
+    Received array:  ["red hat"]
+
+      3 | describe("catalog search", () => {
+      4 |   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]]) {
+    > 5 |     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHaveLength(n); });
+        |                                                                 ^
+      6 |   }
+      7 |   test("logs slow queries", () => {
+      8 |     for (let i = 0; i < 12; i++) console.log(`[search] query #${i} took ${200 + i}ms: SELECT * FROM items WHERE title LIKE '%red%'`);
+
+      at Object.toHaveLength (src/catalog/search.test.js:5:65)
+
+FAIL src/modules/module77.test.js
+  ● module 77 › keeps the cache warm
+
+    expect(received).toBeDefined()
+
+    Received: undefined
+
+       6 |   test("handles case 5 with the default settings", () => { expect(5 * 77).toBe(385); });
+       7 |   test("handles case 6 with the default settings", () => { expect(6 * 77).toBe(462); });
+    >  8 |   test("keeps the cache warm", () => { expect(new Map([["a", 1]]).get("b")).toBeDefined(); });
+         |                                                                             ^
+       9 | });
+      10 |
+
+      at Object.toBeDefined (src/modules/module77.test.js:8:77)
+
+FAIL src/orders/invoice.test.js
+  ● invoice › is created open with totals
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+    @@ -4,11 +4,11 @@
+          Object {
+            "qty": 2,
+            "sku": "BK-1",
+          },
+        ],
+    -   "number": "INV-0007",
+    +   "number": "INV-7",
+        "status": "open",
+        "totals": Object {
+          "gross": 27.5,
+          "net": 25,
+          "tax": 2.5,
+
+      4 | describe("invoice", () => {
+      5 |   test("is created open with totals", () => {
+    > 6 |     expect(invoice(7)).toEqual({ id: 7, number: "INV-0007", status: "open", lines: [{ sku: "BK-1", qty: 2 }], totals: { net: 25, tax: 2.5, gross: 27.5 } });
+        |                        ^
+      7 |   });
+      8 |   test("sends the email in time", async () => {
+      9 |     await new Promise((resolve) => setTimeout(resolve, 400));
+
+      at Object.toEqual (src/orders/invoice.test.js:6:24)
+
+  ● invoice › sends the email in time
+
+    thrown: "Exceeded timeout of 100 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      at _getError (node_modules/jest-circus/build/jestAdapterInit.js:1985:12)
+          at Array.map (<anonymous>)
+
+    Cause:
+        thrown: "Exceeded timeout of 100 ms for a test.
+        Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+           6 |     expect(invoice(7)).toEqual({ id: 7, number: "INV-0007", status: "open", lines: [{ sku: "BK-1", qty: 2 }], totals: { net: 25, tax: 2.5, gross: 27.5 } });
+           7 |   });
+        >  8 |   test("sends the email in time", async () => {
+             |   ^
+           9 |     await new Promise((resolve) => setTimeout(resolve, 400));
+          10 |   }, 100);
+          11 |   test("renders the pdf header", () => {
+
+          at test (src/orders/invoice.test.js:8:3)
+          at Object.describe (src/orders/invoice.test.js:4:1)
+
+  ● invoice › renders the pdf header
+
+    expect(received).toMatchSnapshot()
+
+    Snapshot name: `invoice renders the pdf header 1`
+
+    - Snapshot  - 1
+    + Received  + 1
+
+      {
+    -   "issuer": "Store Inc",
+    +   "issuer": "Store Ltd",
+        "lines": 1,
+        "title": "Invoice INV-7",
+      }
+
+      10 |   }, 100);
+      11 |   test("renders the pdf header", () => {
+    > 12 |     expect({ title: "Invoice INV-7", issuer: "Store Ltd", lines: 1 }).toMatchSnapshot();
+         |                                                                       ^
+      13 |   });
+      14 | });
+      15 |
+
+      at Object.toMatchSnapshot (src/orders/invoice.test.js:12:71)
+
+
+Snapshot Summary
+ › 1 snapshot failed from 1 test suite. Inspect your code changes or run `npm run npx -- -u` to update them.
+
+Test Suites: 5 failed, 149 passed, 154 total
+Tests:       10 failed, 1 skipped, 1 todo, 905 passed, 917 total
+Snapshots:   1 failed, 1 total
+Time:        2.181 s, estimated 3 s
+Ran all test suites.

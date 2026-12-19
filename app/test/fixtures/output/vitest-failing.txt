@@ -1,0 +1,97 @@
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/dev/orders[39m
+
+ [32m✓[39m src/util6.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [31m❯[39m src/orders/shipping.test.ts [2m([22m[2m0 test[22m[2m)[22m
+ [31m❯[39m src/orders/refund.test.ts [2m([22m[2m5 tests[22m[2m | [22m[31m3 failed[39m[2m)[22m[32m 19[2mms[22m[39m
+   [31m❯[39m refund [2m(3)[22m
+[31m     [31m×[31m partial refund keeps the rest paid[39m[32m 12[2mms[22m[39m
+     [32m✓[39m refund larger than payment throws[32m 1[2mms[22m[39m
+     [32m✓[39m second refund adds up[32m 0[2mms[22m[39m
+   [31m❯[39m total [2m(2)[22m
+[31m     [31m×[31m rounds to cents[39m[32m 2[2mms[22m[39m
+[31m     [31m×[31m crashes on a missing line[39m[32m 1[2mms[22m[39m
+ [32m✓[39m src/util3.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/util1.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/util2.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m src/util4.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/util5.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Suites 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/orders/shipping.test.ts[2m [ src/orders/shipping.test.ts ][22m
+[31m[1mError[22m: Cannot find module './shipping.ts' imported from /home/dev/orders/src/orders/shipping.test.ts[39m
+[36m [2m❯[22m src/orders/shipping.test.ts:[2m2:1[22m[39m
+    [90m  1|[39m [35mimport[39m { expect[33m,[39m test } [35mfrom[39m [32m"vitest"[39m[33m;[39m
+    [90m  2|[39m [35mimport[39m { shipping } [35mfrom[39m [32m"./shipping.ts"[39m[33m;[39m
+    [90m   |[39m [31m^[39m
+    [90m  3|[39m [34mtest[39m([32m"free over 50"[39m[33m,[39m () [33m=>[39m { [34mexpect[39m([34mshipping[39m([34m60[39m))[33m.[39m[34mtoBe[39m([34m0[39m)[33m;[39m })[33m;[39m
+    [90m  4|[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯[22m[39m
+
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 3 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/orders/refund.test.ts[2m > [22mrefund[2m > [22mpartial refund keeps the rest paid
+[31m[1mAssertionError[22m: expected { id: 7, paid: 30, refunded: 20 } to deeply equal { id: 7, paid: 30, refunded: 20, …(1) }[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[2m  {[22m
+[2m    "id": 7,[22m
+[2m    "paid": 30,[22m
+[2m    "refunded": 20,[22m
+[32m-   "status": "partially_refunded",[39m
+[2m  }[22m
+
+[36m [2m❯[22m src/orders/refund.test.ts:[2m5:45[22m[39m
+    [90m  3|[39m [34mdescribe[39m([32m"refund"[39m[33m,[39m () [33m=>[39m {
+    [90m  4|[39m   [34mtest[39m([32m"partial refund keeps the rest paid"[39m[33m,[39m () [33m=>[39m {
+    [90m  5|[39m     expect(refund({ id: 7, paid: 50 }, 20)).toEqual({ id: 7, paid: 30,…
+    [90m   |[39m                                             [31m^[39m
+    [90m  6|[39m   })[33m;[39m
+    [90m  7|[39m   [34mtest[39m([32m"refund larger than payment throws"[39m[33m,[39m () [33m=>[39m {
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/orders/refund.test.ts[2m > [22mtotal[2m > [22mrounds to cents
+[31m[1mAssertionError[22m: expected 0.30000000000000004 to be 0.3 // Object.is equality[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 0.3[39m
+[31m+ 0.30000000000000004[39m
+
+[36m [2m❯[22m src/orders/refund.test.ts:[2m17:45[22m[39m
+    [90m 15|[39m [34mdescribe[39m([32m"total"[39m[33m,[39m () [33m=>[39m {
+    [90m 16|[39m   [34mtest[39m([32m"rounds to cents"[39m[33m,[39m () [33m=>[39m {
+    [90m 17|[39m     [34mexpect[39m([34mtotal[39m([{ price[33m:[39m [34m0.1[39m[33m,[39m qty[33m:[39m [34m3[39m }]))[33m.[39m[34mtoBe[39m([34m0.3[39m)[33m;[39m
+    [90m   |[39m                                             [31m^[39m
+    [90m 18|[39m   })[33m;[39m
+    [90m 19|[39m   [34mtest[39m([32m"crashes on a missing line"[39m[33m,[39m () [33m=>[39m {
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/orders/refund.test.ts[2m > [22mtotal[2m > [22mcrashes on a missing line
+[31m[1mTypeError[22m: Cannot read properties of undefined (reading 'price')[39m
+[36m [2m❯[22m src/orders/refund.ts:[2m7:49[22m[39m
+    [90m  5|[39m }
+    [90m  6|[39m export function total(lines: { price: number; qty: number }[]): number…
+    [90m  7|[39m   [35mreturn[39m lines[33m.[39m[34mreduce[39m((sum[33m,[39m line) [33m=>[39m sum [33m+[39m line[33m.[39mprice [33m*[39m line[33m.[39mqty[33m,[39m [34m0[39m)[33m;[39m
+    [90m   |[39m                                                 [31m^[39m
+    [90m  8|[39m }
+    [90m  9|[39m
+[90m [2m❯[22m total src/orders/refund.ts:[2m7:16[22m[39m
+[90m [2m❯[22m src/orders/refund.test.ts:[2m21:12[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m2 failed[39m[22m[2m | [22m[1m[32m6 passed[39m[22m[90m (8)[39m
+[2m      Tests [22m [1m[31m3 failed[39m[22m[2m | [22m[1m[32m50 passed[39m[22m[90m (53)[39m
+[2m   Start at [22m 23:38:42
+[2m   Duration [22m 450ms[2m (import 44%, transform 27%, tests 15%, worker 13%, environment 1%)[22m
+

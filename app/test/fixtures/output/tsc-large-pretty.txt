@@ -1,0 +1,611 @@
+[96msrc/orders/order1.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order1.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order10.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order10.ts[0m:[93m4[0m:[93m22[0m - [91merror[0m[90m TS18048: [0m'order.customer' is possibly 'undefined'.
+
+[7m4[0m   console.log(`for ${order.customer.name}`);
+[7m [0m [91m                     ~~~~~~~~~~~~~~[0m
+
+[96msrc/orders/order10.ts[0m:[93m5[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m5[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order11.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order11.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order12.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order12.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order13.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order13.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order14.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order14.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order15.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order15.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order16.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order16.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order17.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order17.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order18.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order18.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order19.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order19.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order2.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order2.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order20.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order20.ts[0m:[93m4[0m:[93m22[0m - [91merror[0m[90m TS18048: [0m'order.customer' is possibly 'undefined'.
+
+[7m4[0m   console.log(`for ${order.customer.name}`);
+[7m [0m [91m                     ~~~~~~~~~~~~~~[0m
+
+[96msrc/orders/order20.ts[0m:[93m5[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m5[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order21.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order21.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order22.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order22.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order23.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order23.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order24.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order24.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order25.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order26.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order27.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order28.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order29.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order3.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order3.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order30.ts[0m:[93m4[0m:[93m22[0m - [91merror[0m[90m TS18048: [0m'order.customer' is possibly 'undefined'.
+
+[7m4[0m   console.log(`for ${order.customer.name}`);
+[7m [0m [91m                     ~~~~~~~~~~~~~~[0m
+
+[96msrc/orders/order30.ts[0m:[93m5[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m5[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order31.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order32.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order33.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order34.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order35.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order36.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order37.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order38.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order39.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order4.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order4.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order40.ts[0m:[93m4[0m:[93m22[0m - [91merror[0m[90m TS18048: [0m'order.customer' is possibly 'undefined'.
+
+[7m4[0m   console.log(`for ${order.customer.name}`);
+[7m [0m [91m                     ~~~~~~~~~~~~~~[0m
+
+[96msrc/orders/order40.ts[0m:[93m5[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m5[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order41.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order42.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order43.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order44.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order45.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order46.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order47.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order48.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order49.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order5.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order5.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order50.ts[0m:[93m4[0m:[93m22[0m - [91merror[0m[90m TS18048: [0m'order.customer' is possibly 'undefined'.
+
+[7m4[0m   console.log(`for ${order.customer.name}`);
+[7m [0m [91m                     ~~~~~~~~~~~~~~[0m
+
+[96msrc/orders/order50.ts[0m:[93m5[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m5[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order51.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order52.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order53.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order54.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order55.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order56.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order57.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order58.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order59.ts[0m:[93m4[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order6.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order6.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order60.ts[0m:[93m4[0m:[93m22[0m - [91merror[0m[90m TS18048: [0m'order.customer' is possibly 'undefined'.
+
+[7m4[0m   console.log(`for ${order.customer.name}`);
+[7m [0m [91m                     ~~~~~~~~~~~~~~[0m
+
+[96msrc/orders/order60.ts[0m:[93m5[0m:[93m69[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m5[0m   return `#${order.id}: ${order.lines.length} lines, ${format(order.total)}`;
+[7m [0m [91m                                                                    ~~~~~[0m
+
+[96msrc/orders/order7.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order7.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order8.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order8.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/orders/order9.ts[0m:[93m2[0m:[93m10[0m - [91merror[0m[90m TS2305: [0mModule '"../money.ts"' has no exported member 'formatMoney'.
+
+[7m2[0m import { formatMoney } from "../money.ts";
+[7m [0m [91m         ~~~~~~~~~~~[0m
+
+[96msrc/orders/order9.ts[0m:[93m4[0m:[93m74[0m - [91merror[0m[90m TS2339: [0mProperty 'total' does not exist on type 'Order'.
+
+[7m4[0m   return `#${order.id}: ${order.lines.length} lines, ${formatMoney(order.total)}`;
+[7m [0m [91m                                                                         ~~~~~[0m
+
+[96msrc/reports/report1.ts[0m:[93m4[0m:[93m15[0m - [91merror[0m[90m TS2741: [0mProperty 'subject' is missing in type 'Order' but required in type 'Ticket'.
+
+[7m4[0m   return open(order);
+[7m [0m [91m              ~~~~~[0m
+
+  [96msrc/types.ts[0m:[93m5[0m:[93m39[0m - 'subject' is declared here.
+    [7m5[0m export interface Ticket { id: string; subject: string }
+    [7m [0m [96m                                      ~~~~~~~[0m
+
+[96msrc/reports/report10.ts[0m:[93m2[0m:[93m14[0m - [91merror[0m[90m TS2322: [0mType 'Map<string, { id: number; lines: never[]; grandTotal: { amount: number; currency: string; }; status: "pending"; }[]>' is not assignable to type 'Map<string, Order[]>'.
+  Type '{ id: number; lines: never[]; grandTotal: { amount: number; currency: string; }; status: "pending"; }[]' is not assignable to type 'Order[]'.
+    Type '{ id: number; lines: never[]; grandTotal: { amount: number; currency: string; }; status: "pending"; }' is not assignable to type 'Order'.
+      Types of property 'status' are incompatible.
+        Type '"pending"' is not assignable to type '"open" | "paid" | "refunded"'.
+
+[7m2[0m export const pending: Map<string, Order[]> = new Map([["a", [{ id: 1, lines: [], grandTotal: { amount: 1, currency: "EUR" }, status: "pending" }]]]);
+[7m [0m [91m             ~~~~~~~[0m
+
+[96msrc/reports/report2.ts[0m:[93m2[0m:[93m47[0m - [91merror[0m[90m TS2322: [0mType 'string' is not assignable to type 'number'.
+
+[7m2[0m export const sample: Line[] = [{ sku: "BK-1", qty: "2", price: { amount: 10, currency: "EUR" } }];
+[7m [0m [91m                                              ~~~[0m
+
+  [96msrc/types.ts[0m:[93m2[0m:[93m38[0m - The expected type comes from property 'qty' which is declared here on type 'Line'
+    [7m2[0m export interface Line { sku: string; qty: number; price: Money }
+    [7m [0m [96m                                     ~~~[0m
+
+[96msrc/reports/report3.ts[0m:[93m2[0m:[93m14[0m - [91merror[0m[90m TS2741: [0mProperty 'currency' is missing in type '{ amount: number; }' but required in type 'Money'.
+
+[7m2[0m export const fee: Money = { amount: 2 };
+[7m [0m [91m             ~~~[0m
+
+  [96msrc/types.ts[0m:[93m1[0m:[93m42[0m - 'currency' is declared here.
+    [7m1[0m export interface Money { amount: number; currency: string }
+    [7m [0m [96m                                         ~~~~~~~~[0m
+
+[96msrc/reports/report4.ts[0m:[93m1[0m:[93m32[0m - [91merror[0m[90m TS2769: [0mNo overload matches this call.
+  The last overload gave the following error.
+    Argument of type 'number' is not assignable to parameter of type 'ArrayLike<unknown>'.
+
+[7m1[0m export const days = Array.from(7);
+[7m [0m [91m                               ~[0m
+
+  [96mnode_modules/.pnpm/@typescript+typescript-darwin-x64@7.0.2/node_modules/@typescript/typescript-darwin-x64/lib/lib.es2015.core.d.ts[0m:[93m70[0m:[93m5[0m - The last overload is declared here.
+    [7m70[0m     from<T>(arrayLike: ArrayLike<T>): T[];
+    [7m  [0m [96m    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/reports/report5.ts[0m:[93m2[0m:[93m22[0m - [91merror[0m[90m TS2554: [0mExpected 2 arguments, but got 1.
+
+[7m2[0m export const total = add({ amount: 1, currency: "EUR" });
+[7m [0m [91m                     ~~~[0m
+
+  [96msrc/money.ts[0m:[93m5[0m:[93m31[0m - An argument for 'b' was not provided.
+    [7m5[0m export function add(a: Money, b: Money): Money {
+    [7m [0m [96m                              ~~~~~~~~[0m
+
+[96msrc/reports/report6.ts[0m:[93m1[0m:[93m26[0m - [91merror[0m[90m TS7006: [0mParameter 'orders' implicitly has an 'any' type.
+
+[7m1[0m export function byStatus(orders, status) {
+[7m [0m [91m                         ~~~~~~[0m
+
+[96msrc/reports/report6.ts[0m:[93m1[0m:[93m34[0m - [91merror[0m[90m TS7006: [0mParameter 'status' implicitly has an 'any' type.
+
+[7m1[0m export function byStatus(orders, status) {
+[7m [0m [91m                                 ~~~~~~[0m
+
+[96msrc/reports/report6.ts[0m:[93m2[0m:[93m25[0m - [91merror[0m[90m TS7006: [0mParameter 'order' implicitly has an 'any' type.
+
+[7m2[0m   return orders.filter((order) => order.status === status);
+[7m [0m [91m                        ~~~~~[0m
+
+[96msrc/reports/report7.ts[0m:[93m1[0m:[93m27[0m - [91merror[0m[90m TS2307: [0mCannot find module '../legacy/export.ts' or its corresponding type declarations.
+
+[7m1[0m import { exportCsv } from "../legacy/export.ts";
+[7m [0m [91m                          ~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96msrc/reports/report8.ts[0m:[93m2[0m:[93m14[0m - [91merror[0m[90m TS2322: [0mType '"pending"' is not assignable to type '"open" | "paid" | "refunded"'.
+
+[7m2[0m export const initial: Order["status"] = "pending";
+[7m [0m [91m             ~~~~~~~[0m
+
+[96msrc/reports/report9.ts[0m:[93m1[0m:[93m1[0m - [91merror[0m[90m TS2578: [0mUnused '@ts-expect-error' directive.
+
+[7m1[0m // @ts-expect-error
+[7m [0m [91m~~~~~~~~~~~~~~~~~~~[0m
+
+
+Found 102 errors in 70 files.
+
+Errors  Files
+     2  src/orders/order1.ts[90m:2[0m
+     3  src/orders/order10.ts[90m:2[0m
+     2  src/orders/order11.ts[90m:2[0m
+     2  src/orders/order12.ts[90m:2[0m
+     2  src/orders/order13.ts[90m:2[0m
+     2  src/orders/order14.ts[90m:2[0m
+     2  src/orders/order15.ts[90m:2[0m
+     2  src/orders/order16.ts[90m:2[0m
+     2  src/orders/order17.ts[90m:2[0m
+     2  src/orders/order18.ts[90m:2[0m
+     2  src/orders/order19.ts[90m:2[0m
+     2  src/orders/order2.ts[90m:2[0m
+     3  src/orders/order20.ts[90m:2[0m
+     2  src/orders/order21.ts[90m:2[0m
+     2  src/orders/order22.ts[90m:2[0m
+     2  src/orders/order23.ts[90m:2[0m
+     2  src/orders/order24.ts[90m:2[0m
+     1  src/orders/order25.ts[90m:4[0m
+     1  src/orders/order26.ts[90m:4[0m
+     1  src/orders/order27.ts[90m:4[0m
+     1  src/orders/order28.ts[90m:4[0m
+     1  src/orders/order29.ts[90m:4[0m
+     2  src/orders/order3.ts[90m:2[0m
+     2  src/orders/order30.ts[90m:4[0m
+     1  src/orders/order31.ts[90m:4[0m
+     1  src/orders/order32.ts[90m:4[0m
+     1  src/orders/order33.ts[90m:4[0m
+     1  src/orders/order34.ts[90m:4[0m
+     1  src/orders/order35.ts[90m:4[0m
+     1  src/orders/order36.ts[90m:4[0m
+     1  src/orders/order37.ts[90m:4[0m
+     1  src/orders/order38.ts[90m:4[0m
+     1  src/orders/order39.ts[90m:4[0m
+     2  src/orders/order4.ts[90m:2[0m
+     2  src/orders/order40.ts[90m:4[0m
+     1  src/orders/order41.ts[90m:4[0m
+     1  src/orders/order42.ts[90m:4[0m
+     1  src/orders/order43.ts[90m:4[0m
+     1  src/orders/order44.ts[90m:4[0m
+     1  src/orders/order45.ts[90m:4[0m
+     1  src/orders/order46.ts[90m:4[0m
+     1  src/orders/order47.ts[90m:4[0m
+     1  src/orders/order48.ts[90m:4[0m
+     1  src/orders/order49.ts[90m:4[0m
+     2  src/orders/order5.ts[90m:2[0m
+     2  src/orders/order50.ts[90m:4[0m
+     1  src/orders/order51.ts[90m:4[0m
+     1  src/orders/order52.ts[90m:4[0m
+     1  src/orders/order53.ts[90m:4[0m
+     1  src/orders/order54.ts[90m:4[0m
+     1  src/orders/order55.ts[90m:4[0m
+     1  src/orders/order56.ts[90m:4[0m
+     1  src/orders/order57.ts[90m:4[0m
+     1  src/orders/order58.ts[90m:4[0m
+     1  src/orders/order59.ts[90m:4[0m
+     2  src/orders/order6.ts[90m:2[0m
+     2  src/orders/order60.ts[90m:4[0m
+     2  src/orders/order7.ts[90m:2[0m
+     2  src/orders/order8.ts[90m:2[0m
+     2  src/orders/order9.ts[90m:2[0m
+     1  src/reports/report1.ts[90m:4[0m
+     1  src/reports/report10.ts[90m:2[0m
+     1  src/reports/report2.ts[90m:2[0m
+     1  src/reports/report3.ts[90m:2[0m
+     1  src/reports/report4.ts[90m:1[0m
+     1  src/reports/report5.ts[90m:2[0m
+     3  src/reports/report6.ts[90m:1[0m
+     1  src/reports/report7.ts[90m:1[0m
+     1  src/reports/report8.ts[90m:2[0m
+     1  src/reports/report9.ts[90m:1[0m
+

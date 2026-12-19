@@ -1,0 +1,48 @@
+{
+  "name": "contunium",
+  "version": "1.0.0",
+  "description": "Local-first context saver for AI coding agents: keeps large tool output out of the context window and lets the agent search it.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Metin Aksu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/metin-aksu/Contunium.git",
+    "directory": "app"
+  },
+  "homepage": "https://github.com/metin-aksu/Contunium#readme",
+  "bugs": "https://github.com/metin-aksu/Contunium/issues",
+  "private": true,
+  "bin": {
+    "contunium": "./dist/cli.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "packageManager": "pnpm@12.29.0",
+  "scripts": {
+    "dev": "node src/cli/main.ts",
+    "build": "node scripts/build.mjs",
+    "hooks": "node scripts/hooks.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "pnpm typecheck && pnpm test && pnpm build",
+    "bench": "pnpm build && node scripts/bench.ts",
+    "security": "pnpm build && node scripts/security.ts",
+    "package": "pnpm build && node scripts/package.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "node-html-markdown": "^2.0.0",
+    "zod": "^4.6.7"
+  }
+}

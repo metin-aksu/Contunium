@@ -1,0 +1,14 @@
+{
+  "name": "contunium-dev",
+  "description": "Contunium from this working copy: reads plugin/ in place, for development.",
+  "owner": {
+    "name": "Contunium"
+  },
+  "plugins": [
+    {
+      "name": "contunium",
+      "source": "./plugin",
+      "description": "Long command output and big log or data file reads are indexed locally; the agent gets a short summary and searches for the rest."
+    }
+  ]
+}

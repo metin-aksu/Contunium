@@ -1,0 +1,6 @@
+src/orders/report.ts(2,29): error TS2307: Cannot find module './money.ts' or its corresponding type declarations.
+src/orders/report.ts(4,9): error TS2322: Type 'number' is not assignable to type 'string'.
+src/orders/report.ts(6,34): error TS2345: Argument of type 'string' is not assignable to parameter of type 'number'.
+src/orders/report.ts(7,89): error TS2551: Property 'statuss' does not exist on type 'Order'. Did you mean 'status'?
+src/orders/report.ts(10,16): error TS2339: Property 'createdAt' does not exist on type 'Order'.
+src/orders/shipping.test.ts(2,26): error TS2307: Cannot find module './shipping.ts' or its corresponding type declarations.

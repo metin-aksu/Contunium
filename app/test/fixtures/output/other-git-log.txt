@@ -1,0 +1,16 @@
+1d19b8a 2026-12-16 23:29:48 +0300 Kayıt kontrolü: hafıza notları, deneme izin modu, eklenti dizini koşulları
+c5a79ec 2026-12-16 04:54:52 +0300 v0.3 bitti: bitiş ölçütü gerçek oturumlarda denendi
+788f5fd 2026-12-16 04:44:27 +0300 websitesi için assetler eklendi
+a287fba 2026-12-16 04:32:40 +0300 v0.3: PreToolUse yalnızca sarılabilecek komutlarda çalışır (hook if alanı)
+ed97df4 2026-12-16 04:20:50 +0300 v0.3: Claude Code izin kurallarını okuyan modül
+93af6a8 2026-12-16 02:34:08 +0300 v0.3: hata ile biten komutlar için komut sarma (contunium capture)
+89de88b 2026-12-16 01:59:46 +0300 Kural: her iş doğrudan main'de yapılır, ayrı dal açılmaz
+ae8a12a 2026-12-16 01:57:55 +0300 Kayıt kontrolü: hafıza notu ve iki açık madde
+2d5a0ae 2026-12-16 01:51:36 +0300 Eklenti bu repoda kuruldu; kurulum notları belgelere eklendi
+e492a9a 2026-12-16 01:50:36 +0300 v0.3 (ilk yarı): Claude Code eklentisi ve PostToolUse hook'u
+4ff3c68 2026-12-16 00:49:23 +0300 v0.2 bitti: gerçek oturumda deneme ve gözlemler
+3398907 2026-12-15 23:48:58 +0300 Konumlandırma ve yol haritası güncellemesi
+eba6a0e 2026-12-15 08:05:49 +0300 Contunium v0.2: MCP sunucusu
+e2b7cb9 2026-12-15 06:42:14 +0300 Contunium v0.1: yerel depo ve CLI
+51ff4f1 2026-12-15 06:42:14 +0300 Proje rehberi (CLAUDE.md) ve Claude Code ayarları eklendi
+3e550f1 2026-12-15 05:46:30 +0300 Yeni hafıza klasörü denetimi ve ayarları için betikler eklendi; check-memory-dir.mjs ve check-memory-dir.sh dosyaları oluşturuldu. Ayrıca, hafıza dizini için MEMORY.md dosyası ve gerekli ayarlar settings.json dosyasına eklendi. .gitignore dosyası güncellendi.

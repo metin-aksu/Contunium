@@ -1,0 +1,523 @@
+
+/home/dev/shop/src/handlers/handler1.js
+  4:50  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler10.js
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:28  error    Expected '===' and instead saw '=='                eqeqeq
+  6:38  warning  Expected { after 'if' condition                    curly
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler11.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler12.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:27  warning  Expected { after 'if' condition                    curly
+  7:3   warning  Unexpected console statement                       no-console
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler13.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler14.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   error    Unexpected var, use let or const instead           no-var
+  7:20  warning  Expected { after 'if' condition                    curly
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler15.js
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:28  error    Expected '===' and instead saw '=='                eqeqeq
+  6:38  warning  Expected { after 'if' condition                    curly
+  7:3   warning  Unexpected console statement                       no-console
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler16.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:27  warning  Expected { after 'if' condition                    curly
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler17.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler18.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   warning  Unexpected console statement                       no-console
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler19.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler2.js
+  4:50  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler20.js
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:28  error    Expected '===' and instead saw '=='                eqeqeq
+  6:38  warning  Expected { after 'if' condition                    curly
+  7:27  warning  Expected { after 'if' condition                    curly
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler21.js
+   4:51  error    'next' is defined but never used                   no-unused-vars
+   5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+   6:3   error    Unexpected var, use let or const instead           no-var
+   7:20  warning  Expected { after 'if' condition                    curly
+   8:3   warning  Unexpected console statement                       no-console
+  10:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler22.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler23.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler24.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:27  warning  Expected { after 'if' condition                    curly
+  7:3   warning  Unexpected console statement                       no-console
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler25.js
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:28  error    Expected '===' and instead saw '=='                eqeqeq
+  6:38  warning  Expected { after 'if' condition                    curly
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler26.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler27.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   warning  Unexpected console statement                       no-console
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler28.js
+   4:51  error    'next' is defined but never used                   no-unused-vars
+   5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+   6:3   error    Unexpected var, use let or const instead           no-var
+   7:20  warning  Expected { after 'if' condition                    curly
+   8:27  warning  Expected { after 'if' condition                    curly
+  10:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler29.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler3.js
+  4:50  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   warning  Unexpected console statement                       no-console
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler30.js
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:28  error    Expected '===' and instead saw '=='                eqeqeq
+  6:38  warning  Expected { after 'if' condition                    curly
+  7:3   warning  Unexpected console statement                       no-console
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler31.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler32.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:27  warning  Expected { after 'if' condition                    curly
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler33.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   warning  Unexpected console statement                       no-console
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler34.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler35.js
+   5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+   6:3   error    Unexpected var, use let or const instead           no-var
+   7:20  warning  Expected { after 'if' condition                    curly
+   8:28  error    Expected '===' and instead saw '=='                eqeqeq
+   8:38  warning  Expected { after 'if' condition                    curly
+  10:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler36.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:27  warning  Expected { after 'if' condition                    curly
+  7:3   warning  Unexpected console statement                       no-console
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler37.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler38.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler39.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   warning  Unexpected console statement                       no-console
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler4.js
+  4:50  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:27  warning  Expected { after 'if' condition                    curly
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler40.js
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:28  error    Expected '===' and instead saw '=='                eqeqeq
+  6:38  warning  Expected { after 'if' condition                    curly
+  7:27  warning  Expected { after 'if' condition                    curly
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler41.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler42.js
+   4:51  error    'next' is defined but never used                   no-unused-vars
+   5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+   6:3   error    Unexpected var, use let or const instead           no-var
+   7:20  warning  Expected { after 'if' condition                    curly
+   8:3   warning  Unexpected console statement                       no-console
+  10:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler43.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler44.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:27  warning  Expected { after 'if' condition                    curly
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler45.js
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:28  error    Expected '===' and instead saw '=='                eqeqeq
+  6:38  warning  Expected { after 'if' condition                    curly
+  7:3   warning  Unexpected console statement                       no-console
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler46.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler47.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler48.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:27  warning  Expected { after 'if' condition                    curly
+  7:3   warning  Unexpected console statement                       no-console
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler49.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   error    Unexpected var, use let or const instead           no-var
+  7:20  warning  Expected { after 'if' condition                    curly
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler5.js
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:28  error    Expected '===' and instead saw '=='                eqeqeq
+  6:38  warning  Expected { after 'if' condition                    curly
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler50.js
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:28  error    Expected '===' and instead saw '=='                eqeqeq
+  6:38  warning  Expected { after 'if' condition                    curly
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler51.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   warning  Unexpected console statement                       no-console
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler52.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:27  warning  Expected { after 'if' condition                    curly
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler53.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler54.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   warning  Unexpected console statement                       no-console
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler55.js
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:28  error    Expected '===' and instead saw '=='                eqeqeq
+  6:38  warning  Expected { after 'if' condition                    curly
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler56.js
+   4:51  error    'next' is defined but never used                   no-unused-vars
+   5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+   6:3   error    Unexpected var, use let or const instead           no-var
+   7:20  warning  Expected { after 'if' condition                    curly
+   8:27  warning  Expected { after 'if' condition                    curly
+  10:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler57.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   warning  Unexpected console statement                       no-console
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler58.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler59.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler6.js
+  4:50  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   warning  Unexpected console statement                       no-console
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler60.js
+   5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+   6:28  error    Expected '===' and instead saw '=='                eqeqeq
+   6:38  warning  Expected { after 'if' condition                    curly
+   7:27  warning  Expected { after 'if' condition                    curly
+   8:3   warning  Unexpected console statement                       no-console
+  10:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler61.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler62.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler63.js
+   4:51  error    'next' is defined but never used                   no-unused-vars
+   5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+   6:3   error    Unexpected var, use let or const instead           no-var
+   7:20  warning  Expected { after 'if' condition                    curly
+   8:3   warning  Unexpected console statement                       no-console
+  10:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler64.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:27  warning  Expected { after 'if' condition                    curly
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler65.js
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:28  error    Expected '===' and instead saw '=='                eqeqeq
+  6:38  warning  Expected { after 'if' condition                    curly
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler66.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   warning  Unexpected console statement                       no-console
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler67.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler68.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:27  warning  Expected { after 'if' condition                    curly
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler69.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   warning  Unexpected console statement                       no-console
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler7.js
+  4:50  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   error    Unexpected var, use let or const instead           no-var
+  7:20  warning  Expected { after 'if' condition                    curly
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler70.js
+   5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+   6:3   error    Unexpected var, use let or const instead           no-var
+   7:20  warning  Expected { after 'if' condition                    curly
+   8:28  error    Expected '===' and instead saw '=='                eqeqeq
+   8:38  warning  Expected { after 'if' condition                    curly
+  10:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler71.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler72.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:27  warning  Expected { after 'if' condition                    curly
+  7:3   warning  Unexpected console statement                       no-console
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler73.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler74.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler75.js
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:28  error    Expected '===' and instead saw '=='                eqeqeq
+  6:38  warning  Expected { after 'if' condition                    curly
+  7:3   warning  Unexpected console statement                       no-console
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler76.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:27  warning  Expected { after 'if' condition                    curly
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler77.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   error    Unexpected var, use let or const instead           no-var
+  7:20  warning  Expected { after 'if' condition                    curly
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler78.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   warning  Unexpected console statement                       no-console
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler79.js
+  4:51  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  7:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler8.js
+  4:50  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:27  warning  Expected { after 'if' condition                    curly
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler80.js
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:28  error    Expected '===' and instead saw '=='                eqeqeq
+  6:38  warning  Expected { after 'if' condition                    curly
+  7:27  warning  Expected { after 'if' condition                    curly
+  9:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/handlers/handler9.js
+  4:50  error    'next' is defined but never used                   no-unused-vars
+  5:7   warning  'path' is never reassigned. Use 'const' instead    prefer-const
+  6:3   warning  Unexpected console statement                       no-console
+  8:7   warning  'parsed' is never reassigned. Use 'const' instead  prefer-const
+
+/home/dev/shop/src/legacy/audit.js
+  3:10  error    Expected a conditional expression and instead saw an assignment  no-cond-assign
+  4:9   error    Unexpected constant condition                                    no-constant-condition
+  4:15  warning  Expected { after 'if' condition                                  curly
+  4:15  warning  Unexpected console statement                                     no-console
+
+/home/dev/shop/src/legacy/broken.js
+  2:40  error  Parsing error: Unexpected token )
+
+/home/dev/shop/src/legacy/cache.js
+  2:7   error    Expected a conditional expression and instead saw an assignment  no-cond-assign
+  2:7   error    Unexpected constant condition                                    no-constant-condition
+  2:17  warning  Expected { after 'if' condition                                  curly
+
+/home/dev/shop/src/legacy/config.js
+  1:56  error  Duplicate key 'port'  no-dupe-keys
+
+/home/dev/shop/src/legacy/export.js
+  3:9  error  Parsing error: Identifier 'header' has already been declared
+
+/home/dev/shop/src/legacy/owners.js
+  2:14  error  Do not access Object.prototype method 'hasOwnProperty' from target object  no-prototype-builtins
+
+/home/dev/shop/src/legacy/report.js
+  3:3  error    Unreachable code              no-unreachable
+  3:3  warning  Unexpected console statement  no-console
+
+/home/dev/shop/src/legacy/retry.js
+  4:12  error  'error' is defined but never used  no-unused-vars
+  4:19  error  Empty block statement              no-empty
+
+/home/dev/shop/src/legacy/session.js
+  2:10  error  'currentUser' is not defined  no-undef
+  2:34  error  'anonymous' is not defined    no-undef
+
+✖ 341 problems (104 errors, 237 warnings)
+  11 errors and 209 warnings potentially fixable with the `--fix` option.
+

@@ -1,0 +1,191 @@
+
+ RUN  v5.1.2 /home/dev/store
+
+ ❯ src/orders/pricing.test.ts (6 tests | 2 failed | 1 skipped | 1 todo) 11ms
+   ❯ pricing (6)
+     × no coupon means full price 4ms
+     × tax uses the rate of the sku prefix 1ms
+ ❯ src/catalog/search.test.ts (4 tests | 3 failed) 81ms
+   ❯ catalog search (4)
+     × finds 3 items for "red" 28ms
+     × finds 3 items for "shoe" 49ms
+     × finds 2 items for "hat" 1ms
+ ❯ src/orders/invoice.test.ts (3 tests | 2 failed) 166ms
+   ❯ invoice (3)
+     × is created open with totals 60ms
+     × sends the email in time 103ms
+ ❯ src/catalog/import.test.ts (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/catalog/import.test.ts [ src/catalog/import.test.ts ]
+Error: Cannot find module './csv.ts' imported from /home/dev/store/src/catalog/import.test.ts
+ ❯ src/catalog/import.test.ts:2:1
+      1| import { expect, test } from "vitest";
+      2| import { parseCsv } from "./csv.ts";
+       | ^
+      3| test("imports a csv", () => { expect(parseCsv("a,b")).toEqual([["a", "…
+      4|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/8]⎯
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 7 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/catalog/search.test.ts > catalog search > finds 3 items for "red"
+AssertionError: expected [ 'red shoe', 'red hat' ] to have a length of 3 but got 2
+
+- Expected
++ Received
+
+- 3
++ 2
+
+ ❯ src/catalog/search.test.ts:6:65
+      4| describe("catalog search", () => {
+      5|   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]] as const)…
+      6|     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHave…
+       |                                                                 ^
+      7|   }
+      8|   test("logs slow queries", () => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/8]⎯
+
+ FAIL  src/catalog/search.test.ts > catalog search > finds 3 items for "shoe"
+AssertionError: expected [ 'red shoe', 'blue shoe' ] to have a length of 3 but got 2
+
+- Expected
++ Received
+
+- 3
++ 2
+
+ ❯ src/catalog/search.test.ts:6:65
+      4| describe("catalog search", () => {
+      5|   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]] as const)…
+      6|     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHave…
+       |                                                                 ^
+      7|   }
+      8|   test("logs slow queries", () => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/8]⎯
+
+ FAIL  src/catalog/search.test.ts > catalog search > finds 2 items for "hat"
+AssertionError: expected [ 'red hat' ] to have a length of 2 but got 1
+
+- Expected
++ Received
+
+- 2
++ 1
+
+ ❯ src/catalog/search.test.ts:6:65
+      4| describe("catalog search", () => {
+      5|   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]] as const)…
+      6|     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHave…
+       |                                                                 ^
+      7|   }
+      8|   test("logs slow queries", () => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/8]⎯
+
+ FAIL  src/orders/invoice.test.ts > invoice > is created open with totals
+AssertionError: expected { id: 7, number: 'INV-7', …(3) } to deeply equal { id: 7, number: 'INV-0007', …(3) }
+
+- Expected
++ Received
+
+@@ -4,11 +4,11 @@
+      {
+        "qty": 2,
+        "sku": "BK-1",
+      },
+    ],
+-   "number": "INV-0007",
++   "number": "INV-7",
+    "status": "open",
+    "totals": {
+      "gross": 27.5,
+      "net": 25,
+      "tax": 2.5,
+
+ ❯ src/orders/invoice.test.ts:7:24
+      5| describe("invoice", () => {
+      6|   test("is created open with totals", () => {
+      7|     expect(invoice(7)).toEqual({ id: 7, number: "INV-0007", status: "o…
+       |                        ^
+      8|   });
+      9|   test("sends the email in time", async () => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/8]⎯
+
+ FAIL  src/orders/invoice.test.ts > invoice > sends the email in time
+TestTimeoutError: Test timed out in 100ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ src/orders/invoice.test.ts:9:3
+      7|     expect(invoice(7)).toEqual({ id: 7, number: "INV-0007", status: "o…
+      8|   });
+      9|   test("sends the email in time", async () => {
+       |   ^
+     10|     await new Promise((resolve) => setTimeout(resolve, 400));
+     11|   }, 100);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/8]⎯
+
+ FAIL  src/orders/pricing.test.ts > pricing > no coupon means full price
+TypeError: Cannot read properties of undefined (reading 'percent')
+ ❯ applyCoupon src/orders/pricing.ts:8:39
+      6| export function applyCoupon(order: Order): number {
+      7|   const base = subtotal(order);
+      8|   return base - base * (order.coupon!.percent / 100);
+       |                                       ^
+      9| }
+     10| export function taxFor(order: Order, rates: Record<string, number>): n…
+ ❯ src/orders/pricing.test.ts:9:53
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/8]⎯
+
+ FAIL  src/orders/pricing.test.ts > pricing > tax uses the rate of the sku prefix
+TypeError: Cannot read properties of undefined (reading 'rate')
+ ❯ src/orders/pricing.ts:11:102
+      9| }
+     10| export function taxFor(order: Order, rates: Record<string, number>): n…
+     11|   return order.lines.reduce((sum, line) => sum + line.price * line.qty…
+       |                                                                                                      ^
+     12| }
+     13|
+ ❯ taxFor src/orders/pricing.ts:11:22
+ ❯ src/orders/pricing.test.ts:11:12
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/8]⎯
+
+⎯⎯⎯⎯⎯⎯ Unhandled Errors ⎯⎯⎯⎯⎯⎯
+
+Vitest caught 1 unhandled error during the test run.
+This might cause false positive tests. Resolve unhandled errors to make sure your tests are not affected.
+
+⎯⎯⎯⎯⎯ Uncaught Exception ⎯⎯⎯⎯⎯
+Error: sync worker crashed: connection refused 127.0.0.1:5432
+ ❯ Timeout._onTimeout src/orders/invoice.test.ts:13:30
+     11|   }, 100);
+     12|   test("background sync does not throw", () => {
+     13|     setTimeout(() => { throw new Error("sync worker crashed: connectio…
+       |                              ^
+     14|   });
+     15| });
+ ❯ listOnTimeout node:internal/timers:685:17
+ ❯ process.processTimers node:internal/timers:618:7
+
+This error originated in "src/orders/invoice.test.ts" test file. It doesn't mean the error was thrown inside the file itself, but while it was running.
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+
+
+ Test Files  4 failed | 150 passed (154)
+      Tests  7 failed | 907 passed | 1 skipped | 1 todo (916)
+     Errors  1 error
+   Start at  01:30:25
+   Duration  7.39s (import 36%, tests 28%, worker 19%, transform 16%, environment 1%)
+
+    Isolate  154 workers spawned · ~436ms startup each (spawn + environment, per file)
+             at least ~5.67s faster with isolate: false — reuses workers across files instead of one per file
+

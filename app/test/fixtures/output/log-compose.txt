@@ -1,0 +1,200 @@
+api-1  | {"level":30,"time":1797428383747,"pid":1,"hostname":"api","reqId":"req-0","msg":"request completed","responseTime":1.94}
+api-1  | {"level":30,"time":1797428385787,"pid":1,"hostname":"api","reqId":"req-1","msg":"request completed","responseTime":10.41}
+api-1  | {"level":30,"time":1797428387533,"pid":1,"hostname":"api","reqId":"req-2","msg":"request completed","responseTime":9.63}
+api-1  | {"level":30,"time":1797428388044,"pid":1,"hostname":"api","reqId":"req-3","msg":"request completed","responseTime":39.82}
+api-1  | {"level":30,"time":1797428390907,"pid":1,"hostname":"api","reqId":"req-4","msg":"request completed","responseTime":22.45}
+api-1  | {"level":30,"time":1797428391832,"pid":1,"hostname":"api","reqId":"req-5","msg":"request completed","responseTime":49.60}
+api-1  | {"level":30,"time":1797428393196,"pid":1,"hostname":"api","reqId":"req-6","msg":"request completed","responseTime":40.84}
+db-1   | 2026-12-16 13:39:53.660 UTC [62] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+api-1  | {"level":30,"time":1797428394320,"pid":1,"hostname":"api","reqId":"req-8","msg":"request completed","responseTime":26.31}
+api-1  | {"level":30,"time":1797428396953,"pid":1,"hostname":"api","reqId":"req-9","msg":"request completed","responseTime":22.03}
+api-1  | {"level":30,"time":1797428397192,"pid":1,"hostname":"api","reqId":"req-10","msg":"request completed","responseTime":26.71}
+api-1  | {"level":30,"time":1797428397194,"pid":1,"hostname":"api","reqId":"req-11","msg":"request completed","responseTime":8.51}
+db-1   | 2026-12-16 13:39:59.723 UTC [62] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+db-1   | 2026-12-16 13:40:02.462 UTC [63] LOG:  checkpoint starting: time
+api-1  | {"level":30,"time":1797428402787,"pid":1,"hostname":"api","reqId":"req-14","msg":"request completed","responseTime":49.02}
+db-1   | 2026-12-16 13:40:03.506 UTC [60] LOG:  checkpoint starting: time
+api-1  | {"level":30,"time":1797428405954,"pid":1,"hostname":"api","reqId":"req-16","msg":"request completed","responseTime":38.93}
+db-1   | 2026-12-16 13:40:06.255 UTC [62] LOG:  checkpoint complete: wrote 12 buffers
+api-1  | {"level":30,"time":1797428406887,"pid":1,"hostname":"api","reqId":"req-18","msg":"request completed","responseTime":18.28}
+api-1  | {"level":30,"time":1797428409462,"pid":1,"hostname":"api","reqId":"req-19","msg":"request completed","responseTime":1.79}
+api-1  | {"level":30,"time":1797428411725,"pid":1,"hostname":"api","reqId":"req-20","msg":"request completed","responseTime":9.96}
+api-1  | {"level":30,"time":1797428412695,"pid":1,"hostname":"api","reqId":"req-21","msg":"request completed","responseTime":49.26}
+api-1  | {"level":30,"time":1797428415147,"pid":1,"hostname":"api","reqId":"req-22","msg":"request completed","responseTime":22.94}
+api-1  | {"level":30,"time":1797428415922,"pid":1,"hostname":"api","reqId":"req-23","msg":"request completed","responseTime":26.53}
+api-1  | {"level":30,"time":1797428418878,"pid":1,"hostname":"api","reqId":"req-24","msg":"request completed","responseTime":32.71}
+api-1  | {"level":30,"time":1797428420277,"pid":1,"hostname":"api","reqId":"req-25","msg":"request completed","responseTime":17.00}
+api-1  | {"level":30,"time":1797428422852,"pid":1,"hostname":"api","reqId":"req-26","msg":"request completed","responseTime":33.84}
+api-1  | {"level":30,"time":1797428424044,"pid":1,"hostname":"api","reqId":"req-27","msg":"request completed","responseTime":21.22}
+db-1   | 2026-12-16 13:40:26.735 UTC [63] LOG:  checkpoint complete: wrote 12 buffers
+db-1   | 2026-12-16 13:40:29.393 UTC [64] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+db-1   | 2026-12-16 13:40:30.315 UTC [60] LOG:  checkpoint starting: time
+api-1  | {"level":30,"time":1797428432424,"pid":1,"hostname":"api","reqId":"req-31","msg":"request completed","responseTime":20.51}
+db-1   | 2026-12-16 13:40:33.390 UTC [62] LOG:  checkpoint complete: wrote 12 buffers
+db-1   | 2026-12-16 13:40:35.240 UTC [63] LOG:  checkpoint complete: wrote 12 buffers
+api-1  | {"level":30,"time":1797428438239,"pid":1,"hostname":"api","reqId":"req-34","msg":"request completed","responseTime":6.34}
+db-1   | 2026-12-16 13:40:41.135 UTC [60] LOG:  checkpoint complete: wrote 12 buffers
+api-1  | {"level":30,"time":1797428444117,"pid":1,"hostname":"api","reqId":"req-36","msg":"request completed","responseTime":10.15}
+api-1  | {"level":30,"time":1797428446877,"pid":1,"hostname":"api","reqId":"req-37","msg":"request completed","responseTime":43.44}
+api-1  | {"level":30,"time":1797428448514,"pid":1,"hostname":"api","reqId":"req-38","msg":"request completed","responseTime":44.94}
+api-1  | {"level":30,"time":1797428451508,"pid":1,"hostname":"api","reqId":"req-39","msg":"request completed","responseTime":25.22}
+db-1   | 2026-12-16 13:40:53.648 UTC [60] LOG:  checkpoint starting: time
+api-1  | {"level":30,"time":1797428455619,"pid":1,"hostname":"api","reqId":"req-41","msg":"request completed","responseTime":22.76}
+db-1   | 2026-12-16 13:40:56.906 UTC [62] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+db-1   | 2026-12-16 13:40:56.988 UTC [63] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+api-1  | {"level":30,"time":1797428458314,"pid":1,"hostname":"api","reqId":"req-44","msg":"request completed","responseTime":23.11}
+api-1  | {"level":30,"time":1797428461147,"pid":1,"hostname":"api","reqId":"req-45","msg":"request completed","responseTime":32.78}
+db-1   | 2026-12-16 13:41:02.979 UTC [61] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+api-1  | {"level":30,"time":1797428465233,"pid":1,"hostname":"api","reqId":"req-47","msg":"request completed","responseTime":17.68}
+db-1   | 2026-12-16 13:41:05.940 UTC [63] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+db-1   | 2026-12-16 13:41:07.523 UTC [64] LOG:  checkpoint starting: time
+db-1   | 2026-12-16 13:41:09.666 UTC [60] LOG:  checkpoint complete: wrote 12 buffers
+api-1  | {"level":30,"time":1797428470374,"pid":1,"hostname":"api","reqId":"req-51","msg":"request completed","responseTime":27.75}
+db-1   | 2026-12-16 13:41:13.127 UTC [62] LOG:  checkpoint starting: time
+api-1  | {"level":30,"time":1797428473166,"pid":1,"hostname":"api","reqId":"req-53","msg":"request completed","responseTime":44.21}
+db-1   | 2026-12-16 13:41:15.408 UTC [64] LOG:  checkpoint starting: time
+api-1  | {"level":30,"time":1797428477525,"pid":1,"hostname":"api","reqId":"req-55","msg":"request completed","responseTime":27.34}
+db-1   | 2026-12-16 13:41:18.492 UTC [61] LOG:  checkpoint starting: time
+db-1   | 2026-12-16 13:41:19.267 UTC [62] LOG:  checkpoint complete: wrote 12 buffers
+db-1   | 2026-12-16 13:41:21.046 UTC [63] LOG:  checkpoint starting: time
+api-1  | {"level":30,"time":1797428481993,"pid":1,"hostname":"api","reqId":"req-59","msg":"request completed","responseTime":12.27}
+db-1   | 2026-12-16 13:41:23.216 UTC [60] LOG:  checkpoint complete: wrote 12 buffers
+api-1  | {"level":30,"time":1797428484146,"pid":1,"hostname":"api","reqId":"req-61","msg":"request completed","responseTime":22.88}
+db-1   | 2026-12-16 13:41:26.930 UTC [62] LOG:  checkpoint complete: wrote 12 buffers
+api-1  | {"level":30,"time":1797428489771,"pid":1,"hostname":"api","reqId":"req-63","msg":"request completed","responseTime":11.25}
+api-1  | {"level":30,"time":1797428490727,"pid":1,"hostname":"api","reqId":"req-64","msg":"request completed","responseTime":18.18}
+api-1  | {"level":30,"time":1797428492485,"pid":1,"hostname":"api","reqId":"req-65","msg":"request completed","responseTime":16.61}
+db-1   | 2026-12-16 13:41:35.157 UTC [61] LOG:  checkpoint complete: wrote 12 buffers
+api-1  | {"level":30,"time":1797428497374,"pid":1,"hostname":"api","reqId":"req-67","msg":"request completed","responseTime":20.86}
+api-1  | {"level":30,"time":1797428498635,"pid":1,"hostname":"api","reqId":"req-68","msg":"request completed","responseTime":20.72}
+db-1   | 2026-12-16 13:41:40.154 UTC [64] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+api-1  | {"level":30,"time":1797428502234,"pid":1,"hostname":"api","reqId":"req-70","msg":"request completed","responseTime":14.86}
+api-1  | {"level":30,"time":1797428504202,"pid":1,"hostname":"api","reqId":"req-71","msg":"request completed","responseTime":5.88}
+api-1  | {"level":30,"time":1797428504399,"pid":1,"hostname":"api","reqId":"req-72","msg":"request completed","responseTime":31.60}
+api-1  | {"level":50,"time":1797428505080,"pid":1,"hostname":"api","reqId":"req-73","msg":"request errored","responseTime":27.26}
+api-1  | {"level":30,"time":1797428507776,"pid":1,"hostname":"api","reqId":"req-74","msg":"request completed","responseTime":11.99}
+api-1  | {"level":30,"time":1797428507976,"pid":1,"hostname":"api","reqId":"req-75","msg":"request completed","responseTime":13.18}
+api-1  | {"level":30,"time":1797428508838,"pid":1,"hostname":"api","reqId":"req-76","msg":"request completed","responseTime":6.46}
+api-1  | {"level":30,"time":1797428511039,"pid":1,"hostname":"api","reqId":"req-77","msg":"request completed","responseTime":48.34}
+api-1  | {"level":30,"time":1797428512808,"pid":1,"hostname":"api","reqId":"req-78","msg":"request completed","responseTime":1.60}
+api-1  | {"level":50,"time":1797428514888,"pid":1,"hostname":"api","reqId":"req-79","msg":"request errored","responseTime":29.52}
+api-1  | {"level":30,"time":1797428517467,"pid":1,"hostname":"api","reqId":"req-80","msg":"request completed","responseTime":6.30}
+db-1   | 2026-12-16 13:41:59.466 UTC [61] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+api-1  | {"level":30,"time":1797428522329,"pid":1,"hostname":"api","reqId":"req-82","msg":"request completed","responseTime":24.98}
+api-1  | {"level":30,"time":1797428523930,"pid":1,"hostname":"api","reqId":"req-83","msg":"request completed","responseTime":44.99}
+api-1  | {"level":30,"time":1797428525673,"pid":1,"hostname":"api","reqId":"req-84","msg":"request completed","responseTime":38.06}
+api-1  | {"level":50,"time":1797428527990,"pid":1,"hostname":"api","reqId":"req-85","msg":"request errored","responseTime":20.01}
+db-1   | 2026-12-16 13:42:09.438 UTC [61] LOG:  checkpoint starting: time
+api-1  | {"level":30,"time":1797428531987,"pid":1,"hostname":"api","reqId":"req-87","msg":"request completed","responseTime":33.65}
+api-1  | {"level":30,"time":1797428532750,"pid":1,"hostname":"api","reqId":"req-88","msg":"request completed","responseTime":4.78}
+db-1   | 2026-12-16 13:42:14.176 UTC [64] LOG:  checkpoint starting: time
+db-1   | 2026-12-16 13:42:15.344 UTC [60] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+api-1  | {"level":30,"time":1797428536190,"pid":1,"hostname":"api","reqId":"req-91","msg":"request completed","responseTime":33.49}
+api-1  | {"level":30,"time":1797428537591,"pid":1,"hostname":"api","reqId":"req-92","msg":"request completed","responseTime":16.41}
+api-1  | {"level":30,"time":1797428538875,"pid":1,"hostname":"api","reqId":"req-93","msg":"request completed","responseTime":11.47}
+db-1   | 2026-12-16 13:42:18.999 UTC [64] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+db-1   | 2026-12-16 13:42:20.656 UTC [60] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+api-1  | {"level":30,"time":1797428541788,"pid":1,"hostname":"api","reqId":"req-96","msg":"request completed","responseTime":29.77}
+api-1  | {"level":30,"time":1797428543173,"pid":1,"hostname":"api","reqId":"req-97","msg":"request completed","responseTime":49.67}
+api-1  | {"level":30,"time":1797428544959,"pid":1,"hostname":"api","reqId":"req-98","msg":"request completed","responseTime":19.88}
+api-1  | {"level":30,"time":1797428547660,"pid":1,"hostname":"api","reqId":"req-99","msg":"request completed","responseTime":13.02}
+api-1  | {"level":30,"time":1797428548513,"pid":1,"hostname":"api","reqId":"req-100","msg":"request completed","responseTime":16.87}
+api-1  | {"level":30,"time":1797428550715,"pid":1,"hostname":"api","reqId":"req-101","msg":"request completed","responseTime":7.72}
+api-1  | {"level":30,"time":1797428552265,"pid":1,"hostname":"api","reqId":"req-102","msg":"request completed","responseTime":3.55}
+api-1  | {"level":30,"time":1797428553611,"pid":1,"hostname":"api","reqId":"req-103","msg":"request completed","responseTime":37.13}
+api-1  | {"level":30,"time":1797428555237,"pid":1,"hostname":"api","reqId":"req-104","msg":"request completed","responseTime":9.98}
+api-1  | {"level":30,"time":1797428555441,"pid":1,"hostname":"api","reqId":"req-105","msg":"request completed","responseTime":39.46}
+api-1  | {"level":30,"time":1797428556954,"pid":1,"hostname":"api","reqId":"req-106","msg":"request completed","responseTime":12.52}
+api-1  | {"level":50,"time":1797428559276,"pid":1,"hostname":"api","reqId":"req-107","msg":"request errored","responseTime":34.06}
+api-1  | {"level":30,"time":1797428560013,"pid":1,"hostname":"api","reqId":"req-108","msg":"request completed","responseTime":31.12}
+api-1  | {"level":30,"time":1797428562765,"pid":1,"hostname":"api","reqId":"req-109","msg":"request completed","responseTime":33.30}
+db-1   | 2026-12-16 13:42:45.655 UTC [60] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+api-1  | {"level":30,"time":1797428566053,"pid":1,"hostname":"api","reqId":"req-111","msg":"request completed","responseTime":36.14}
+api-1  | {"level":30,"time":1797428568304,"pid":1,"hostname":"api","reqId":"req-112","msg":"request completed","responseTime":34.36}
+db-1   | 2026-12-16 13:42:49.090 UTC [63] LOG:  checkpoint complete: wrote 12 buffers
+api-1  | {"level":30,"time":1797428569985,"pid":1,"hostname":"api","reqId":"req-114","msg":"request completed","responseTime":2.84}
+db-1   | 2026-12-16 13:42:50.180 UTC [60] LOG:  checkpoint complete: wrote 12 buffers
+api-1  | {"level":30,"time":1797428570879,"pid":1,"hostname":"api","reqId":"req-116","msg":"request completed","responseTime":23.42}
+api-1  | {"level":30,"time":1797428571425,"pid":1,"hostname":"api","reqId":"req-117","msg":"request completed","responseTime":46.20}
+api-1  | {"level":30,"time":1797428571706,"pid":1,"hostname":"api","reqId":"req-118","msg":"request completed","responseTime":40.28}
+api-1  | {"level":30,"time":1797428573111,"pid":1,"hostname":"api","reqId":"req-119","msg":"request completed","responseTime":38.44}
+api-1  | {"level":50,"time":1797428575087,"pid":1,"hostname":"api","reqId":"req-120","msg":"request errored","responseTime":33.54}
+db-1   | 2026-12-16 13:42:57.060 UTC [61] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+db-1   | 2026-12-16 13:42:59.635 UTC [62] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+api-1  | {"level":30,"time":1797428581727,"pid":1,"hostname":"api","reqId":"req-123","msg":"request completed","responseTime":4.87}
+api-1  | {"level":30,"time":1797428584293,"pid":1,"hostname":"api","reqId":"req-124","msg":"request completed","responseTime":4.49}
+db-1   | 2026-12-16 13:43:06.748 UTC [60] LOG:  checkpoint starting: time
+api-1  | {"level":30,"time":1797428587121,"pid":1,"hostname":"api","reqId":"req-126","msg":"request completed","responseTime":44.21}
+api-1  | {"level":30,"time":1797428587422,"pid":1,"hostname":"api","reqId":"req-127","msg":"request completed","responseTime":15.28}
+api-1  | {"level":30,"time":1797428588349,"pid":1,"hostname":"api","reqId":"req-128","msg":"request completed","responseTime":36.86}
+api-1  | {"level":30,"time":1797428588787,"pid":1,"hostname":"api","reqId":"req-129","msg":"request completed","responseTime":40.87}
+api-1  | {"level":30,"time":1797428590480,"pid":1,"hostname":"api","reqId":"req-130","msg":"request completed","responseTime":49.03}
+api-1  | {"level":30,"time":1797428592517,"pid":1,"hostname":"api","reqId":"req-131","msg":"request completed","responseTime":49.06}
+api-1  | {"level":30,"time":1797428593477,"pid":1,"hostname":"api","reqId":"req-132","msg":"request completed","responseTime":42.13}
+api-1  | {"level":30,"time":1797428593606,"pid":1,"hostname":"api","reqId":"req-133","msg":"request completed","responseTime":19.68}
+db-1   | 2026-12-16 13:43:13.883 UTC [64] LOG:  checkpoint complete: wrote 12 buffers
+db-1   | 2026-12-16 13:43:14.495 UTC [60] LOG:  checkpoint complete: wrote 12 buffers
+api-1  | {"level":30,"time":1797428595535,"pid":1,"hostname":"api","reqId":"req-136","msg":"request completed","responseTime":17.73}
+api-1  | {"level":30,"time":1797428597101,"pid":1,"hostname":"api","reqId":"req-137","msg":"request completed","responseTime":39.78}
+db-1   | 2026-12-16 13:43:18.301 UTC [63] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+api-1  | {"level":30,"time":1797428598762,"pid":1,"hostname":"api","reqId":"req-139","msg":"request completed","responseTime":41.47}
+db-1   | 2026-12-16 13:43:19.340 UTC [60] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+db-1   | 2026-12-16 13:43:21.205 UTC [61] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+db-1   | 2026-12-16 13:43:22.035 UTC [62] LOG:  checkpoint starting: time
+api-1  | {"level":50,"time":1797428603288,"pid":1,"hostname":"api","reqId":"req-143","msg":"request errored","responseTime":43.91}
+api-1  | {"level":30,"time":1797428605880,"pid":1,"hostname":"api","reqId":"req-144","msg":"request completed","responseTime":29.02}
+api-1  | {"level":30,"time":1797428605932,"pid":1,"hostname":"api","reqId":"req-145","msg":"request completed","responseTime":13.50}
+db-1   | 2026-12-16 13:43:27.938 UTC [61] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+api-1  | {"level":30,"time":1797428608765,"pid":1,"hostname":"api","reqId":"req-147","msg":"request completed","responseTime":33.22}
+db-1   | 2026-12-16 13:43:29.852 UTC [63] LOG:  checkpoint starting: time
+api-1  | {"level":30,"time":1797428611802,"pid":1,"hostname":"api","reqId":"req-149","msg":"request completed","responseTime":18.77}
+db-1   | 2026-12-16 13:43:34.476 UTC [60] LOG:  checkpoint starting: time
+api-1  | {"level":30,"time":1797428617077,"pid":1,"hostname":"api","reqId":"req-151","msg":"request completed","responseTime":11.96}
+api-1  | {"level":30,"time":1797428618739,"pid":1,"hostname":"api","reqId":"req-152","msg":"request completed","responseTime":41.05}
+api-1  | {"level":30,"time":1797428619160,"pid":1,"hostname":"api","reqId":"req-153","msg":"request completed","responseTime":3.84}
+api-1  | {"level":30,"time":1797428621813,"pid":1,"hostname":"api","reqId":"req-154","msg":"request completed","responseTime":46.40}
+api-1  | {"level":30,"time":1797428624327,"pid":1,"hostname":"api","reqId":"req-155","msg":"request completed","responseTime":34.72}
+api-1  | {"level":30,"time":1797428626478,"pid":1,"hostname":"api","reqId":"req-156","msg":"request completed","responseTime":31.68}
+db-1   | 2026-12-16 13:43:47.260 UTC [62] LOG:  checkpoint complete: wrote 12 buffers
+api-1  | {"level":30,"time":1797428627836,"pid":1,"hostname":"api","reqId":"req-158","msg":"request completed","responseTime":21.75}
+api-1  | {"level":30,"time":1797428629940,"pid":1,"hostname":"api","reqId":"req-159","msg":"request completed","responseTime":33.54}
+db-1   | 2026-12-16 13:43:51.671 UTC [60] LOG:  checkpoint complete: wrote 12 buffers
+db-1   | 2026-12-16 13:43:53.715 UTC [61] LOG:  checkpoint complete: wrote 12 buffers
+db-1   | 2026-12-16 13:43:54.649 UTC [62] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+api-1  | {"level":50,"time":1797428636258,"pid":1,"hostname":"api","reqId":"req-163","msg":"request errored","responseTime":45.09}
+api-1  | {"level":30,"time":1797428639160,"pid":1,"hostname":"api","reqId":"req-164","msg":"request completed","responseTime":19.16}
+api-1  | {"level":30,"time":1797428640839,"pid":1,"hostname":"api","reqId":"req-165","msg":"request completed","responseTime":2.05}
+api-1  | {"level":30,"time":1797428642098,"pid":1,"hostname":"api","reqId":"req-166","msg":"request completed","responseTime":13.21}
+api-1  | {"level":30,"time":1797428642560,"pid":1,"hostname":"api","reqId":"req-167","msg":"request completed","responseTime":19.23}
+db-1   | 2026-12-16 13:44:05.547 UTC [63] LOG:  checkpoint starting: time
+api-1  | {"level":30,"time":1797428648374,"pid":1,"hostname":"api","reqId":"req-169","msg":"request completed","responseTime":23.45}
+api-1  | {"level":30,"time":1797428650558,"pid":1,"hostname":"api","reqId":"req-170","msg":"request completed","responseTime":42.96}
+api-1  | {"level":30,"time":1797428653365,"pid":1,"hostname":"api","reqId":"req-171","msg":"request completed","responseTime":33.14}
+api-1  | {"level":30,"time":1797428654411,"pid":1,"hostname":"api","reqId":"req-172","msg":"request completed","responseTime":40.14}
+api-1  | {"level":30,"time":1797428656165,"pid":1,"hostname":"api","reqId":"req-173","msg":"request completed","responseTime":18.06}
+api-1  | {"level":30,"time":1797428656375,"pid":1,"hostname":"api","reqId":"req-174","msg":"request completed","responseTime":5.28}
+api-1  | {"level":30,"time":1797428656485,"pid":1,"hostname":"api","reqId":"req-175","msg":"request completed","responseTime":46.09}
+api-1  | {"level":30,"time":1797428657586,"pid":1,"hostname":"api","reqId":"req-176","msg":"request completed","responseTime":14.24}
+api-1  | {"level":30,"time":1797428659883,"pid":1,"hostname":"api","reqId":"req-177","msg":"request completed","responseTime":39.81}
+api-1  | {"level":30,"time":1797428662266,"pid":1,"hostname":"api","reqId":"req-178","msg":"request completed","responseTime":40.10}
+api-1  | {"level":30,"time":1797428662673,"pid":1,"hostname":"api","reqId":"req-179","msg":"request completed","responseTime":5.46}
+api-1  | {"level":30,"time":1797428665087,"pid":1,"hostname":"api","reqId":"req-180","msg":"request completed","responseTime":18.94}
+api-1  | {"level":30,"time":1797428666445,"pid":1,"hostname":"api","reqId":"req-181","msg":"request completed","responseTime":47.57}
+api-1  | {"level":30,"time":1797428666857,"pid":1,"hostname":"api","reqId":"req-182","msg":"request completed","responseTime":19.02}
+api-1  | {"level":30,"time":1797428669365,"pid":1,"hostname":"api","reqId":"req-183","msg":"request completed","responseTime":35.47}
+db-1   | 2026-12-16 13:44:30.351 UTC [64] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+api-1  | {"level":30,"time":1797428670983,"pid":1,"hostname":"api","reqId":"req-185","msg":"request completed","responseTime":0.81}
+db-1   | 2026-12-16 13:44:32.189 UTC [61] LOG:  checkpoint complete: wrote 12 buffers
+db-1   | 2026-12-16 13:44:33.081 UTC [62] LOG:  checkpoint complete: wrote 12 buffers
+api-1  | {"level":30,"time":1797428673901,"pid":1,"hostname":"api","reqId":"req-188","msg":"request completed","responseTime":40.94}
+api-1  | {"level":30,"time":1797428676474,"pid":1,"hostname":"api","reqId":"req-189","msg":"request completed","responseTime":45.84}
+api-1  | {"level":30,"time":1797428677566,"pid":1,"hostname":"api","reqId":"req-190","msg":"request completed","responseTime":20.01}
+db-1   | 2026-12-16 13:44:39.215 UTC [61] LOG:  duration: 1204.331 ms  statement: SELECT * FROM orders WHERE status = 'open'
+api-1  | {"level":30,"time":1797428681409,"pid":1,"hostname":"api","reqId":"req-192","msg":"request completed","responseTime":35.87}
+db-1   | 2026-12-16 13:44:42.797 UTC [63] LOG:  checkpoint complete: wrote 12 buffers
+api-1  | {"level":30,"time":1797428685271,"pid":1,"hostname":"api","reqId":"req-194","msg":"request completed","responseTime":37.52}
+api-1  | {"level":30,"time":1797428686407,"pid":1,"hostname":"api","reqId":"req-195","msg":"request completed","responseTime":16.30}
+api-1  | {"level":30,"time":1797428687090,"pid":1,"hostname":"api","reqId":"req-196","msg":"request completed","responseTime":32.51}
+api-1  | {"level":30,"time":1797428688766,"pid":1,"hostname":"api","reqId":"req-197","msg":"request completed","responseTime":46.81}
+api-1  | {"level":30,"time":1797428689102,"pid":1,"hostname":"api","reqId":"req-198","msg":"request completed","responseTime":8.84}
+db-1   | 2026-12-16 13:44:50.465 UTC [64] LOG:  checkpoint starting: time

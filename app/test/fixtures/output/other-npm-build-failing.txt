@@ -1,0 +1,12 @@
+
+> shop@1.0.0 build
+> node build.js
+
+building 42 modules...
+✘ [ERROR] Could not resolve "./money"
+
+    src/orders/report.ts:2:28:
+      2 │ import { formatMoney } from "./money";
+        ╵                             ~~~~~~~~~
+
+1 error

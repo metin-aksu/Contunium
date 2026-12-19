@@ -1,0 +1,270 @@
+time=2026-12-17T02:07:08.528Z level=INFO msg="processed order" order=4000 ms=96
+time=2026-12-17T02:07:08.528Z level=INFO msg="queue depth" jobs=28
+time=2026-12-17T02:07:08.534Z level=INFO msg="processed order" order=4001 ms=51
+time=2026-12-17T02:07:08.539Z level=INFO msg="processed order" order=4002 ms=94
+time=2026-12-17T02:07:08.545Z level=INFO msg="processed order" order=4003 ms=75
+time=2026-12-17T02:07:08.551Z level=INFO msg="processed order" order=4004 ms=63
+time=2026-12-17T02:07:08.551Z level=WARN msg="slow query" ms=1163
+time=2026-12-17T02:07:08.556Z level=INFO msg="processed order" order=4005 ms=54
+time=2026-12-17T02:07:08.561Z level=INFO msg="processed order" order=4006 ms=62
+time=2026-12-17T02:07:08.567Z level=INFO msg="processed order" order=4007 ms=84
+time=2026-12-17T02:07:08.572Z level=INFO msg="processed order" order=4008 ms=90
+time=2026-12-17T02:07:08.577Z level=INFO msg="processed order" order=4009 ms=27
+time=2026-12-17T02:07:08.583Z level=INFO msg="processed order" order=4010 ms=58
+time=2026-12-17T02:07:08.588Z level=INFO msg="processed order" order=4011 ms=54
+time=2026-12-17T02:07:08.594Z level=INFO msg="processed order" order=4012 ms=13
+time=2026-12-17T02:07:08.599Z level=INFO msg="processed order" order=4013 ms=90
+time=2026-12-17T02:07:08.605Z level=INFO msg="processed order" order=4014 ms=50
+time=2026-12-17T02:07:08.610Z level=INFO msg="processed order" order=4015 ms=90
+time=2026-12-17T02:07:08.610Z level=WARN msg="slow query" ms=1348
+time=2026-12-17T02:07:08.610Z level=INFO msg="queue depth" jobs=27
+time=2026-12-17T02:07:08.615Z level=INFO msg="processed order" order=4016 ms=22
+time=2026-12-17T02:07:08.621Z level=INFO msg="processed order" order=4017 ms=38
+time=2026-12-17T02:07:08.626Z level=INFO msg="processed order" order=4018 ms=18
+time=2026-12-17T02:07:08.632Z level=INFO msg="processed order" order=4019 ms=65
+time=2026-12-17T02:07:08.637Z level=INFO msg="processed order" order=4020 ms=76
+time=2026-12-17T02:07:08.643Z level=DEBUG msg="cache hit" ratio=0.8400000000000001
+time=2026-12-17T02:07:08.643Z level=INFO msg="processed order" order=4021 ms=60
+time=2026-12-17T02:07:08.648Z level=INFO msg="processed order" order=4022 ms=77
+time=2026-12-17T02:07:08.653Z level=INFO msg="processed order" order=4023 ms=43
+time=2026-12-17T02:07:08.653Z level=WARN msg="slow query" ms=1359
+time=2026-12-17T02:07:08.659Z level=INFO msg="processed order" order=4024 ms=34
+time=2026-12-17T02:07:08.665Z level=INFO msg="processed order" order=4025 ms=45
+time=2026-12-17T02:07:08.670Z level=INFO msg="processed order" order=4026 ms=98
+time=2026-12-17T02:07:08.670Z level=WARN msg="slow query" ms=1777
+time=2026-12-17T02:07:08.676Z level=INFO msg="processed order" order=4027 ms=91
+time=2026-12-17T02:07:08.681Z level=DEBUG msg="cache hit" ratio=0.8400000000000001
+time=2026-12-17T02:07:08.681Z level=INFO msg="processed order" order=4028 ms=87
+time=2026-12-17T02:07:08.686Z level=INFO msg="processed order" order=4029 ms=56
+time=2026-12-17T02:07:08.686Z level=WARN msg="slow query" ms=1818
+time=2026-12-17T02:07:08.691Z level=DEBUG msg="cache hit" ratio=0.8400000000000001
+time=2026-12-17T02:07:08.691Z level=INFO msg="processed order" order=4030 ms=47
+time=2026-12-17T02:07:08.691Z level=INFO msg="queue depth" jobs=0
+time=2026-12-17T02:07:08.696Z level=INFO msg="processed order" order=4031 ms=54
+time=2026-12-17T02:07:08.702Z level=INFO msg="processed order" order=4032 ms=20
+time=2026-12-17T02:07:08.707Z level=ERROR msg="charge failed" order=4033 err="charge order 4033: card_declined"
+time=2026-12-17T02:07:08.707Z level=INFO msg="processed order" order=4034 ms=87
+time=2026-12-17T02:07:08.713Z level=INFO msg="processed order" order=4035 ms=75
+time=2026-12-17T02:07:08.718Z level=INFO msg="processed order" order=4036 ms=85
+time=2026-12-17T02:07:08.724Z level=INFO msg="processed order" order=4037 ms=54
+time=2026-12-17T02:07:08.729Z level=INFO msg="processed order" order=4038 ms=66
+time=2026-12-17T02:07:08.735Z level=INFO msg="processed order" order=4039 ms=49
+time=2026-12-17T02:07:08.741Z level=INFO msg="processed order" order=4040 ms=81
+time=2026-12-17T02:07:08.746Z level=INFO msg="processed order" order=4041 ms=21
+time=2026-12-17T02:07:08.752Z level=DEBUG msg="cache hit" ratio=0.8700000000000001
+time=2026-12-17T02:07:08.752Z level=INFO msg="processed order" order=4042 ms=63
+time=2026-12-17T02:07:08.758Z level=INFO msg="processed order" order=4043 ms=44
+time=2026-12-17T02:07:08.763Z level=INFO msg="processed order" order=4044 ms=68
+time=2026-12-17T02:07:08.769Z level=INFO msg="processed order" order=4045 ms=80
+time=2026-12-17T02:07:08.769Z level=INFO msg="queue depth" jobs=39
+time=2026-12-17T02:07:08.774Z level=INFO msg="processed order" order=4046 ms=39
+time=2026-12-17T02:07:08.779Z level=INFO msg="processed order" order=4047 ms=33
+time=2026-12-17T02:07:08.785Z level=INFO msg="processed order" order=4048 ms=80
+time=2026-12-17T02:07:08.790Z level=INFO msg="processed order" order=4049 ms=88
+time=2026-12-17T02:07:08.796Z level=INFO msg="processed order" order=4050 ms=87
+time=2026-12-17T02:07:08.802Z level=INFO msg="processed order" order=4051 ms=35
+time=2026-12-17T02:07:08.807Z level=INFO msg="processed order" order=4052 ms=24
+time=2026-12-17T02:07:08.813Z level=INFO msg="processed order" order=4053 ms=37
+time=2026-12-17T02:07:08.813Z level=WARN msg="slow query" ms=1468
+time=2026-12-17T02:07:08.818Z level=INFO msg="processed order" order=4054 ms=22
+time=2026-12-17T02:07:08.824Z level=INFO msg="processed order" order=4055 ms=69
+time=2026-12-17T02:07:08.829Z level=INFO msg="processed order" order=4056 ms=18
+time=2026-12-17T02:07:08.834Z level=INFO msg="processed order" order=4057 ms=89
+time=2026-12-17T02:07:08.840Z level=INFO msg="processed order" order=4058 ms=84
+time=2026-12-17T02:07:08.840Z level=WARN msg="slow query" ms=1895
+time=2026-12-17T02:07:08.845Z level=INFO msg="processed order" order=4059 ms=81
+time=2026-12-17T02:07:08.845Z level=WARN msg="slow query" ms=1579
+time=2026-12-17T02:07:08.851Z level=INFO msg="processed order" order=4060 ms=50
+time=2026-12-17T02:07:08.851Z level=INFO msg="queue depth" jobs=15
+time=2026-12-17T02:07:08.856Z level=INFO msg="processed order" order=4061 ms=88
+time=2026-12-17T02:07:08.862Z level=INFO msg="processed order" order=4062 ms=24
+time=2026-12-17T02:07:08.867Z level=INFO msg="processed order" order=4063 ms=44
+time=2026-12-17T02:07:08.873Z level=INFO msg="processed order" order=4064 ms=20
+time=2026-12-17T02:07:08.873Z level=WARN msg="slow query" ms=1637
+time=2026-12-17T02:07:08.879Z level=DEBUG msg="cache hit" ratio=0.99
+time=2026-12-17T02:07:08.879Z level=INFO msg="processed order" order=4065 ms=41
+time=2026-12-17T02:07:08.884Z level=INFO msg="processed order" order=4066 ms=31
+time=2026-12-17T02:07:08.889Z level=INFO msg="processed order" order=4067 ms=56
+time=2026-12-17T02:07:08.895Z level=INFO msg="processed order" order=4068 ms=43
+time=2026-12-17T02:07:08.900Z level=INFO msg="processed order" order=4069 ms=16
+time=2026-12-17T02:07:08.905Z level=ERROR msg="charge failed" order=4070 err="charge order 4070: card_declined"
+time=2026-12-17T02:07:08.905Z level=INFO msg="processed order" order=4071 ms=69
+time=2026-12-17T02:07:08.911Z level=INFO msg="processed order" order=4072 ms=43
+time=2026-12-17T02:07:08.916Z level=INFO msg="processed order" order=4073 ms=41
+time=2026-12-17T02:07:08.921Z level=INFO msg="processed order" order=4074 ms=80
+time=2026-12-17T02:07:08.921Z level=WARN msg="slow query" ms=1016
+time=2026-12-17T02:07:08.926Z level=INFO msg="processed order" order=4075 ms=36
+time=2026-12-17T02:07:08.927Z level=INFO msg="queue depth" jobs=19
+time=2026-12-17T02:07:08.932Z level=INFO msg="processed order" order=4076 ms=44
+time=2026-12-17T02:07:08.932Z level=WARN msg="slow query" ms=1809
+time=2026-12-17T02:07:08.937Z level=INFO msg="processed order" order=4077 ms=19
+time=2026-12-17T02:07:08.943Z level=INFO msg="processed order" order=4078 ms=56
+time=2026-12-17T02:07:08.948Z level=INFO msg="processed order" order=4079 ms=57
+time=2026-12-17T02:07:08.954Z level=INFO msg="processed order" order=4080 ms=95
+time=2026-12-17T02:07:08.959Z level=INFO msg="processed order" order=4081 ms=45
+time=2026-12-17T02:07:08.964Z level=INFO msg="processed order" order=4082 ms=18
+time=2026-12-17T02:07:08.970Z level=DEBUG msg="cache hit" ratio=0.89
+time=2026-12-17T02:07:08.970Z level=INFO msg="processed order" order=4083 ms=98
+time=2026-12-17T02:07:08.975Z level=DEBUG msg="cache hit" ratio=0.8
+time=2026-12-17T02:07:08.975Z level=INFO msg="processed order" order=4084 ms=80
+time=2026-12-17T02:07:08.980Z level=INFO msg="processed order" order=4085 ms=32
+time=2026-12-17T02:07:08.986Z level=INFO msg="processed order" order=4086 ms=80
+time=2026-12-17T02:07:08.991Z level=INFO msg="processed order" order=4087 ms=93
+time=2026-12-17T02:07:08.996Z level=INFO msg="processed order" order=4088 ms=86
+time=2026-12-17T02:07:09.002Z level=INFO msg="processed order" order=4089 ms=60
+time=2026-12-17T02:07:09.007Z level=INFO msg="processed order" order=4090 ms=22
+time=2026-12-17T02:07:09.008Z level=INFO msg="queue depth" jobs=35
+time=2026-12-17T02:07:09.013Z level=INFO msg="processed order" order=4091 ms=15
+time=2026-12-17T02:07:09.018Z level=DEBUG msg="cache hit" ratio=0.98
+time=2026-12-17T02:07:09.018Z level=INFO msg="processed order" order=4092 ms=56
+time=2026-12-17T02:07:09.024Z level=DEBUG msg="cache hit" ratio=0.9400000000000001
+time=2026-12-17T02:07:09.024Z level=INFO msg="processed order" order=4093 ms=28
+time=2026-12-17T02:07:09.029Z level=INFO msg="processed order" order=4094 ms=60
+time=2026-12-17T02:07:09.035Z level=INFO msg="processed order" order=4095 ms=13
+time=2026-12-17T02:07:09.035Z level=WARN msg="slow query" ms=1331
+time=2026-12-17T02:07:09.041Z level=INFO msg="processed order" order=4096 ms=17
+time=2026-12-17T02:07:09.041Z level=WARN msg="slow query" ms=1323
+time=2026-12-17T02:07:09.046Z level=INFO msg="processed order" order=4097 ms=13
+time=2026-12-17T02:07:09.051Z level=INFO msg="processed order" order=4098 ms=60
+time=2026-12-17T02:07:09.057Z level=INFO msg="processed order" order=4099 ms=97
+time=2026-12-17T02:07:09.062Z level=INFO msg="processed order" order=4100 ms=16
+time=2026-12-17T02:07:09.068Z level=INFO msg="processed order" order=4101 ms=63
+time=2026-12-17T02:07:09.073Z level=INFO msg="processed order" order=4102 ms=82
+time=2026-12-17T02:07:09.078Z level=INFO msg="processed order" order=4103 ms=42
+time=2026-12-17T02:07:09.083Z level=INFO msg="processed order" order=4104 ms=43
+time=2026-12-17T02:07:09.089Z level=INFO msg="processed order" order=4105 ms=71
+time=2026-12-17T02:07:09.089Z level=INFO msg="queue depth" jobs=33
+time=2026-12-17T02:07:09.094Z level=INFO msg="processed order" order=4106 ms=30
+time=2026-12-17T02:07:09.099Z level=ERROR msg="charge failed" order=4107 err="charge order 4107: card_declined"
+time=2026-12-17T02:07:09.099Z level=INFO msg="processed order" order=4108 ms=49
+time=2026-12-17T02:07:09.105Z level=INFO msg="processed order" order=4109 ms=53
+time=2026-12-17T02:07:09.110Z level=INFO msg="processed order" order=4110 ms=31
+time=2026-12-17T02:07:09.115Z level=INFO msg="processed order" order=4111 ms=66
+time=2026-12-17T02:07:09.121Z level=INFO msg="processed order" order=4112 ms=72
+time=2026-12-17T02:07:09.121Z level=WARN msg="slow query" ms=1885
+time=2026-12-17T02:07:09.127Z level=DEBUG msg="cache hit" ratio=0.92
+time=2026-12-17T02:07:09.127Z level=INFO msg="processed order" order=4113 ms=92
+time=2026-12-17T02:07:09.132Z level=INFO msg="processed order" order=4114 ms=96
+time=2026-12-17T02:07:09.138Z level=INFO msg="processed order" order=4115 ms=65
+time=2026-12-17T02:07:09.143Z level=INFO msg="processed order" order=4116 ms=93
+time=2026-12-17T02:07:09.148Z level=INFO msg="processed order" order=4117 ms=82
+time=2026-12-17T02:07:09.154Z level=INFO msg="processed order" order=4118 ms=19
+time=2026-12-17T02:07:09.159Z level=INFO msg="processed order" order=4119 ms=47
+time=2026-12-17T02:07:09.165Z level=INFO msg="processed order" order=4120 ms=94
+time=2026-12-17T02:07:09.165Z level=INFO msg="queue depth" jobs=25
+time=2026-12-17T02:07:09.170Z level=INFO msg="processed order" order=4121 ms=56
+time=2026-12-17T02:07:09.176Z level=INFO msg="processed order" order=4122 ms=48
+time=2026-12-17T02:07:09.181Z level=INFO msg="processed order" order=4123 ms=26
+time=2026-12-17T02:07:09.186Z level=INFO msg="processed order" order=4124 ms=13
+time=2026-12-17T02:07:09.191Z level=DEBUG msg="cache hit" ratio=0.8700000000000001
+time=2026-12-17T02:07:09.191Z level=INFO msg="processed order" order=4125 ms=36
+time=2026-12-17T02:07:09.197Z level=INFO msg="processed order" order=4126 ms=70
+time=2026-12-17T02:07:09.197Z level=WARN msg="slow query" ms=1425
+time=2026-12-17T02:07:09.202Z level=INFO msg="processed order" order=4127 ms=44
+time=2026-12-17T02:07:09.208Z level=INFO msg="processed order" order=4128 ms=82
+time=2026-12-17T02:07:09.213Z level=INFO msg="processed order" order=4129 ms=55
+time=2026-12-17T02:07:09.213Z level=WARN msg="slow query" ms=1375
+time=2026-12-17T02:07:09.219Z level=INFO msg="processed order" order=4130 ms=58
+time=2026-12-17T02:07:09.225Z level=INFO msg="processed order" order=4131 ms=97
+time=2026-12-17T02:07:09.230Z level=INFO msg="processed order" order=4132 ms=11
+time=2026-12-17T02:07:09.235Z level=INFO msg="processed order" order=4133 ms=69
+time=2026-12-17T02:07:09.241Z level=INFO msg="processed order" order=4134 ms=25
+time=2026-12-17T02:07:09.241Z level=WARN msg="slow query" ms=1438
+time=2026-12-17T02:07:09.247Z level=INFO msg="processed order" order=4135 ms=76
+time=2026-12-17T02:07:09.247Z level=INFO msg="queue depth" jobs=19
+time=2026-12-17T02:07:09.252Z level=INFO msg="processed order" order=4136 ms=46
+time=2026-12-17T02:07:09.257Z level=INFO msg="processed order" order=4137 ms=43
+time=2026-12-17T02:07:09.263Z level=INFO msg="processed order" order=4138 ms=56
+time=2026-12-17T02:07:09.269Z level=INFO msg="processed order" order=4139 ms=34
+time=2026-12-17T02:07:09.274Z level=INFO msg="processed order" order=4140 ms=93
+time=2026-12-17T02:07:09.274Z level=WARN msg="slow query" ms=1249
+time=2026-12-17T02:07:09.279Z level=INFO msg="processed order" order=4141 ms=30
+time=2026-12-17T02:07:09.285Z level=INFO msg="processed order" order=4142 ms=77
+time=2026-12-17T02:07:09.291Z level=INFO msg="processed order" order=4143 ms=65
+time=2026-12-17T02:07:09.296Z level=ERROR msg="charge failed" order=4144 err="charge order 4144: card_declined"
+time=2026-12-17T02:07:09.296Z level=INFO msg="processed order" order=4145 ms=26
+time=2026-12-17T02:07:09.301Z level=INFO msg="processed order" order=4146 ms=67
+time=2026-12-17T02:07:09.307Z level=INFO msg="processed order" order=4147 ms=75
+time=2026-12-17T02:07:09.312Z level=INFO msg="processed order" order=4148 ms=25
+time=2026-12-17T02:07:09.318Z level=INFO msg="processed order" order=4149 ms=43
+time=2026-12-17T02:07:09.323Z level=INFO msg="processed order" order=4150 ms=63
+time=2026-12-17T02:07:09.323Z level=INFO msg="queue depth" jobs=26
+time=2026-12-17T02:07:09.329Z level=DEBUG msg="cache hit" ratio=0.88
+time=2026-12-17T02:07:09.329Z level=INFO msg="processed order" order=4151 ms=53
+time=2026-12-17T02:07:09.334Z level=INFO msg="processed order" order=4152 ms=83
+time=2026-12-17T02:07:09.339Z level=INFO msg="processed order" order=4153 ms=94
+time=2026-12-17T02:07:09.345Z level=DEBUG msg="cache hit" ratio=0.93
+time=2026-12-17T02:07:09.345Z level=INFO msg="processed order" order=4154 ms=74
+time=2026-12-17T02:07:09.350Z level=INFO msg="processed order" order=4155 ms=47
+time=2026-12-17T02:07:09.356Z level=INFO msg="processed order" order=4156 ms=88
+time=2026-12-17T02:07:09.361Z level=INFO msg="processed order" order=4157 ms=21
+time=2026-12-17T02:07:09.361Z level=WARN msg="slow query" ms=1167
+time=2026-12-17T02:07:09.367Z level=DEBUG msg="cache hit" ratio=0.98
+time=2026-12-17T02:07:09.367Z level=INFO msg="processed order" order=4158 ms=29
+time=2026-12-17T02:07:09.372Z level=INFO msg="processed order" order=4159 ms=76
+time=2026-12-17T02:07:09.377Z level=INFO msg="processed order" order=4160 ms=10
+time=2026-12-17T02:07:09.383Z level=INFO msg="processed order" order=4161 ms=47
+time=2026-12-17T02:07:09.389Z level=INFO msg="processed order" order=4162 ms=71
+time=2026-12-17T02:07:09.394Z level=INFO msg="processed order" order=4163 ms=43
+time=2026-12-17T02:07:09.400Z level=INFO msg="processed order" order=4164 ms=43
+time=2026-12-17T02:07:09.405Z level=INFO msg="processed order" order=4165 ms=28
+time=2026-12-17T02:07:09.405Z level=INFO msg="queue depth" jobs=31
+time=2026-12-17T02:07:09.411Z level=INFO msg="processed order" order=4166 ms=27
+time=2026-12-17T02:07:09.416Z level=DEBUG msg="cache hit" ratio=0.9
+time=2026-12-17T02:07:09.416Z level=INFO msg="processed order" order=4167 ms=32
+time=2026-12-17T02:07:09.421Z level=INFO msg="processed order" order=4168 ms=80
+time=2026-12-17T02:07:09.427Z level=DEBUG msg="cache hit" ratio=0.89
+time=2026-12-17T02:07:09.427Z level=INFO msg="processed order" order=4169 ms=14
+time=2026-12-17T02:07:09.432Z level=INFO msg="processed order" order=4170 ms=59
+time=2026-12-17T02:07:09.437Z level=DEBUG msg="cache hit" ratio=0.9
+time=2026-12-17T02:07:09.437Z level=INFO msg="processed order" order=4171 ms=92
+time=2026-12-17T02:07:09.442Z level=INFO msg="processed order" order=4172 ms=22
+time=2026-12-17T02:07:09.443Z level=WARN msg="slow query" ms=1097
+time=2026-12-17T02:07:09.448Z level=INFO msg="processed order" order=4173 ms=98
+time=2026-12-17T02:07:09.454Z level=INFO msg="processed order" order=4174 ms=17
+time=2026-12-17T02:07:09.454Z level=WARN msg="slow query" ms=1537
+time=2026-12-17T02:07:09.459Z level=INFO msg="processed order" order=4175 ms=19
+time=2026-12-17T02:07:09.465Z level=INFO msg="processed order" order=4176 ms=53
+time=2026-12-17T02:07:09.471Z level=INFO msg="processed order" order=4177 ms=85
+time=2026-12-17T02:07:09.477Z level=INFO msg="processed order" order=4178 ms=66
+time=2026-12-17T02:07:09.482Z level=INFO msg="processed order" order=4179 ms=44
+time=2026-12-17T02:07:09.488Z level=INFO msg="processed order" order=4180 ms=32
+time=2026-12-17T02:07:09.488Z level=INFO msg="queue depth" jobs=37
+time=2026-12-17T02:07:09.493Z level=ERROR msg="charge failed" order=4181 err="charge order 4181: card_declined"
+time=2026-12-17T02:07:09.493Z level=DEBUG msg="cache hit" ratio=0.93
+time=2026-12-17T02:07:09.493Z level=INFO msg="processed order" order=4182 ms=14
+time=2026-12-17T02:07:09.499Z level=INFO msg="processed order" order=4183 ms=23
+time=2026-12-17T02:07:09.504Z level=INFO msg="processed order" order=4184 ms=36
+time=2026-12-17T02:07:09.510Z level=INFO msg="processed order" order=4185 ms=50
+time=2026-12-17T02:07:09.515Z level=INFO msg="processed order" order=4186 ms=99
+time=2026-12-17T02:07:09.521Z level=INFO msg="processed order" order=4187 ms=41
+time=2026-12-17T02:07:09.526Z level=INFO msg="processed order" order=4188 ms=81
+time=2026-12-17T02:07:09.531Z level=INFO msg="processed order" order=4189 ms=10
+time=2026-12-17T02:07:09.537Z level=INFO msg="processed order" order=4190 ms=84
+time=2026-12-17T02:07:09.542Z level=INFO msg="processed order" order=4191 ms=21
+time=2026-12-17T02:07:09.542Z level=WARN msg="slow query" ms=1665
+time=2026-12-17T02:07:09.547Z level=INFO msg="processed order" order=4192 ms=97
+time=2026-12-17T02:07:09.547Z level=WARN msg="slow query" ms=1320
+time=2026-12-17T02:07:09.552Z level=INFO msg="processed order" order=4193 ms=92
+time=2026-12-17T02:07:09.558Z level=INFO msg="processed order" order=4194 ms=53
+time=2026-12-17T02:07:09.563Z level=INFO msg="processed order" order=4195 ms=42
+time=2026-12-17T02:07:09.563Z level=INFO msg="queue depth" jobs=37
+time=2026-12-17T02:07:09.568Z level=INFO msg="processed order" order=4196 ms=12
+time=2026-12-17T02:07:09.573Z level=INFO msg="processed order" order=4197 ms=64
+time=2026-12-17T02:07:09.578Z level=INFO msg="processed order" order=4198 ms=36
+time=2026-12-17T02:07:09.584Z level=INFO msg="processed order" order=4199 ms=34
+time=2026-12-17T02:07:09.584Z level=WARN msg="slow query" ms=1334
+panic: runtime error: index out of range [0] with length 0
+
+goroutine 1 [running]:
+main.main.func1(0x90?, 0x60?)
+	/home/dev/app/main.go:63 +0x74
+sort.partialInsertionSort_func({0x19c92618de78?, 0x19c926126030?}, 0x0, 0xc3)
+	/usr/local/Cellar/go/1.27.3/libexec/src/sort/zsortfunc.go:202 +0x83
+sort.pdqsort_func({0x19c92618de78?, 0x19c926126030?}, 0x18?, 0x9849768?, 0x0?)
+	/usr/local/Cellar/go/1.27.3/libexec/src/sort/zsortfunc.go:101 +0x185
+sort.Slice({0x983b820?, 0x19c926122030?}, 0x19c92618de78)
+	/usr/local/Cellar/go/1.27.3/libexec/src/sort/slice.go:29 +0xc5
+main.main()
+	/home/dev/app/main.go:63 +0x8b5
+exit status 2

@@ -1,0 +1,66 @@
+
+> shop@1.0.0 test
+> jest
+
+FAIL src/cart.test.js
+  ● total › rounds to cents
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 0.3
+    Received: 0.30000000000000004
+
+      3 |   test("sums prices", () => { expect(total([{ price: 2, qty: 3 }, { price: 1, qty: 1 }])).toBe(7); });
+      4 |   test("empty cart is zero", () => { expect(total([])).toBe(0); });
+    > 5 |   test("rounds to cents", () => { expect(total([{ price: 0.1, qty: 3 }])).toBe(0.3); });
+        |                                                                           ^
+      6 | });
+      7 | describe("discount", () => {
+      8 |   test("TEN takes ten percent", () => { expect(discount(100, "TEN")).toBe(90); });
+
+      at Object.toBe (src/cart.test.js:5:75)
+
+FAIL src/refund.test.js
+  ● refund › partial refund keeps the rest paid
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 0
+
+      Object {
+        "id": 7,
+        "paid": 30,
+        "refunded": 20,
+    -   "status": "partially_refunded",
+      }
+
+      3 |   test("partial refund keeps the rest paid", () => {
+      4 |     const order = { id: 7, paid: 50 };
+    > 5 |     expect(refund(order, 20)).toEqual({ id: 7, paid: 30, refunded: 20, status: "partially_refunded" });
+        |                               ^
+      6 |   });
+      7 |   test("refund larger than payment throws", () => {
+      8 |     expect(() => refund({ id: 8, paid: 10 }, 20)).toThrow("refund exceeds payment");
+
+      at Object.toEqual (src/refund.test.js:5:31)
+
+FAIL src/broken.test.js
+  ● Test suite failed to run
+
+    Cannot find module './shipping' from 'src/broken.test.js'
+
+    > 1 | const { shipping } = require("./shipping");
+        |                      ^
+      2 | test("free over 50", () => { expect(shipping(60)).toBe(0); });
+      3 |
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.require (src/broken.test.js:1:22)
+
+
+Test Suites: 3 failed, 6 passed, 9 total
+Tests:       2 failed, 53 passed, 55 total
+Snapshots:   0 total
+Time:        0.623 s, estimated 1 s
+Ran all test suites.

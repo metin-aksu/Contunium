@@ -1,0 +1,16 @@
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Progress: resolved 0, reused 27, downloaded 1, added 0
+Packages are cloned from the content-addressable store to the virtual store.
+  Content-addressable store is at: /home/dev/Library/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Downloading @rolldown/binding-darwin-x64@1.5.0: 10.15 MB/10.15 MB, done
+Progress: resolved 40, reused 35, downloaded 5, added 40, done
+Packages: +40 (87% reused)
+↓↓↓↓↓+++++++++++++++++++++++++++++++++++
+
+devDependencies:
++ @types/node 26.6.12
++ typescript 7.0.2
++ vitest 5.1.2
+
+Done in 4.4s using pnpm v12.29.0

@@ -1,0 +1,1961 @@
+FAIL src/modules/module77.test.js
+  module 77
+    ✓ handles case 1 with the default settings (19 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+    ✕ keeps the cache warm (1 ms)
+
+  ● module 77 › keeps the cache warm
+
+    expect(received).toBeDefined()
+
+    Received: undefined
+
+       6 |   test("handles case 5 with the default settings", () => { expect(5 * 77).toBe(385); });
+       7 |   test("handles case 6 with the default settings", () => { expect(6 * 77).toBe(462); });
+    >  8 |   test("keeps the cache warm", () => { expect(new Map([["a", 1]]).get("b")).toBeDefined(); });
+         |                                                                             ^
+       9 | });
+      10 |
+
+      at Object.toBeDefined (src/modules/module77.test.js:8:77)
+
+  console.log
+    module 50 step 0 done
+
+      at Object.log (src/modules/module50.test.js:8:71)
+
+  console.log
+    module 50 step 1 done
+
+      at Object.log (src/modules/module50.test.js:8:71)
+
+  console.log
+    module 50 step 2 done
+
+      at Object.log (src/modules/module50.test.js:8:71)
+
+  console.log
+    module 50 step 3 done
+
+      at Object.log (src/modules/module50.test.js:8:71)
+
+  console.log
+    module 50 step 4 done
+
+      at Object.log (src/modules/module50.test.js:8:71)
+
+PASS src/modules/module50.test.js
+  module 50
+    ✓ handles case 1 with the default settings (5 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+    ✓ prints progress (171 ms)
+
+PASS src/modules/module41.test.js
+  module 41
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module67.test.js
+  module 67
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module148.test.js
+  module 148
+    ✓ handles case 1 with the default settings (10 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module92.test.js
+  module 92
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+FAIL src/catalog/import.test.js
+  ● Test suite failed to run
+
+    Cannot find module './csv' from 'src/catalog/import.test.js'
+
+    > 1 | const { parseCsv } = require("./csv");
+        |                      ^
+      2 | test("imports a csv", () => { expect(parseCsv("a,b")).toEqual([["a", "b"]]); });
+      3 |
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.require (src/catalog/import.test.js:1:22)
+
+PASS src/modules/module146.test.js
+  module 146
+    ✓ handles case 1 with the default settings (5 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module104.test.js
+  module 104
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module65.test.js
+  module 65
+    ✓ handles case 1 with the default settings (4 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+  console.log
+    [search] query #0 took 200ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+  console.log
+    [search] query #1 took 201ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+  console.log
+    [search] query #2 took 202ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+  console.log
+    [search] query #3 took 203ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+  console.log
+    [search] query #4 took 204ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+  console.log
+    [search] query #5 took 205ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+PASS src/modules/module149.test.js
+  module 149
+    ✓ handles case 1 with the default settings (7 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings (19 ms)
+
+  console.log
+    [search] query #6 took 206ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+PASS src/modules/module49.test.js
+  module 49
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (12 ms)
+    ✓ handles case 6 with the default settings
+
+  console.log
+    [search] query #7 took 207ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+  console.log
+    module 100 step 0 done
+
+      at Object.log (src/modules/module100.test.js:8:71)
+
+  console.log
+    module 100 step 1 done
+
+      at Object.log (src/modules/module100.test.js:8:71)
+
+  console.log
+    [search] query #8 took 208ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+  console.log
+    [search] query #9 took 209ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+  console.log
+    module 100 step 2 done
+
+      at Object.log (src/modules/module100.test.js:8:71)
+
+  console.log
+    [search] query #10 took 210ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+  console.log
+    module 100 step 3 done
+
+      at Object.log (src/modules/module100.test.js:8:71)
+
+  console.log
+    [search] query #11 took 211ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+      at Object.log (src/catalog/search.test.js:8:42)
+
+  console.log
+    module 100 step 4 done
+
+      at Object.log (src/modules/module100.test.js:8:71)
+
+  console.log
+    module 150 step 0 done
+
+      at Object.log (src/modules/module150.test.js:8:71)
+
+  console.warn
+    [search] index is stale, rebuilding in background
+
+       7 |   test("logs slow queries", () => {
+       8 |     for (let i = 0; i < 12; i++) console.log(`[search] query #${i} took ${200 + i}ms: SELECT * FROM items WHERE title LIKE '%red%'`);
+    >  9 |     console.warn("[search] index is stale, rebuilding in background");
+         |             ^
+      10 |     expect(find("red")).toHaveLength(2);
+      11 |   });
+      12 | });
+
+      at Object.warn (src/catalog/search.test.js:9:13)
+
+PASS src/modules/module100.test.js
+  module 100
+    ✓ handles case 1 with the default settings (15 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+    ✓ prints progress (73 ms)
+
+  console.log
+    module 150 step 1 done
+
+      at Object.log (src/modules/module150.test.js:8:71)
+
+  console.log
+    module 150 step 2 done
+
+      at Object.log (src/modules/module150.test.js:8:71)
+
+  console.log
+    module 150 step 3 done
+
+      at Object.log (src/modules/module150.test.js:8:71)
+
+PASS src/modules/module147.test.js
+  module 147
+    ✓ handles case 1 with the default settings (12 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+  console.log
+    module 150 step 4 done
+
+      at Object.log (src/modules/module150.test.js:8:71)
+
+FAIL src/orders/pricing.test.js
+  pricing
+    ✓ subtotal adds every line (5 ms)
+    ✕ coupon takes its percent off (3 ms)
+    ✕ no coupon means full price
+    ✕ tax uses the rate of the sku prefix
+    ○ skipped multi-currency orders
+    ✎ todo rounding per line
+
+  ● pricing › coupon takes its percent off
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 33.4
+    Received: 33.3
+
+      4 |   test("subtotal adds every line", () => { expect(subtotal(order)).toBe(37); });
+      5 |   test("coupon takes its percent off", () => {
+    > 6 |     expect(applyCoupon({ ...order, coupon: { code: "TEN", percent: 10 } })).toBe(33.4);
+        |                                                                             ^
+      7 |   });
+      8 |   test("no coupon means full price", () => { expect(applyCoupon(order)).toBe(37); });
+      9 |   test("tax uses the rate of the sku prefix", () => {
+
+      at Object.toBe (src/orders/pricing.test.js:6:77)
+
+  ● pricing › no coupon means full price
+
+    TypeError: Cannot read properties of undefined (reading 'percent')
+
+      4 | function applyCoupon(order) {
+      5 |   const base = subtotal(order);
+    > 6 |   return base - base * (order.coupon.percent / 100);
+        |                                      ^
+      7 | }
+      8 | function taxFor(order, rates) {
+      9 |   return order.lines.reduce((sum, line) => sum + line.price * line.qty * rates[line.sku.slice(0, 2)].rate, 0);
+
+      at percent (src/orders/pricing.js:6:38)
+      at Object.applyCoupon (src/orders/pricing.test.js:8:53)
+
+  ● pricing › tax uses the rate of the sku prefix
+
+    TypeError: Cannot read properties of undefined (reading 'rate')
+
+       7 | }
+       8 | function taxFor(order, rates) {
+    >  9 |   return order.lines.reduce((sum, line) => sum + line.price * line.qty * rates[line.sku.slice(0, 2)].rate, 0);
+         |                                                                                                      ^
+      10 | }
+      11 | module.exports = { subtotal, applyCoupon, taxFor };
+      12 |
+
+      at rate (src/orders/pricing.js:9:102)
+          at Array.reduce (<anonymous>)
+      at reduce (src/orders/pricing.js:9:22)
+      at Object.taxFor (src/orders/pricing.test.js:10:12)
+
+PASS src/modules/module142.test.js
+  module 142
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module150.test.js
+  module 150
+    ✓ handles case 1 with the default settings (6 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (2 ms)
+    ✓ prints progress (69 ms)
+
+PASS src/modules/module44.test.js
+  module 44
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings (2 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+FAIL src/catalog/search.test.js
+  catalog search
+    ✕ finds 3 items for "red" (22 ms)
+    ✕ finds 3 items for "shoe"
+    ✕ finds 2 items for "hat"
+    ✓ logs slow queries (139 ms)
+
+  ● catalog search › finds 3 items for "red"
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 3
+    Received length: 2
+    Received array:  ["red shoe", "red hat"]
+
+      3 | describe("catalog search", () => {
+      4 |   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]]) {
+    > 5 |     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHaveLength(n); });
+        |                                                                 ^
+      6 |   }
+      7 |   test("logs slow queries", () => {
+      8 |     for (let i = 0; i < 12; i++) console.log(`[search] query #${i} took ${200 + i}ms: SELECT * FROM items WHERE title LIKE '%red%'`);
+
+      at Object.toHaveLength (src/catalog/search.test.js:5:65)
+
+  ● catalog search › finds 3 items for "shoe"
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 3
+    Received length: 2
+    Received array:  ["red shoe", "blue shoe"]
+
+      3 | describe("catalog search", () => {
+      4 |   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]]) {
+    > 5 |     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHaveLength(n); });
+        |                                                                 ^
+      6 |   }
+      7 |   test("logs slow queries", () => {
+      8 |     for (let i = 0; i < 12; i++) console.log(`[search] query #${i} took ${200 + i}ms: SELECT * FROM items WHERE title LIKE '%red%'`);
+
+      at Object.toHaveLength (src/catalog/search.test.js:5:65)
+
+  ● catalog search › finds 2 items for "hat"
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 2
+    Received length: 1
+    Received array:  ["red hat"]
+
+      3 | describe("catalog search", () => {
+      4 |   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]]) {
+    > 5 |     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHaveLength(n); });
+        |                                                                 ^
+      6 |   }
+      7 |   test("logs slow queries", () => {
+      8 |     for (let i = 0; i < 12; i++) console.log(`[search] query #${i} took ${200 + i}ms: SELECT * FROM items WHERE title LIKE '%red%'`);
+
+      at Object.toHaveLength (src/catalog/search.test.js:5:65)
+
+PASS src/modules/module91.test.js
+  module 91
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+FAIL src/orders/invoice.test.js
+  invoice
+    ✕ is created open with totals (23 ms)
+    ✕ sends the email in time (102 ms)
+    ✕ renders the pdf header (3 ms)
+
+  ● invoice › is created open with totals
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+    @@ -4,11 +4,11 @@
+          Object {
+            "qty": 2,
+            "sku": "BK-1",
+          },
+        ],
+    -   "number": "INV-0007",
+    +   "number": "INV-7",
+        "status": "open",
+        "totals": Object {
+          "gross": 27.5,
+          "net": 25,
+          "tax": 2.5,
+
+      4 | describe("invoice", () => {
+      5 |   test("is created open with totals", () => {
+    > 6 |     expect(invoice(7)).toEqual({ id: 7, number: "INV-0007", status: "open", lines: [{ sku: "BK-1", qty: 2 }], totals: { net: 25, tax: 2.5, gross: 27.5 } });
+        |                        ^
+      7 |   });
+      8 |   test("sends the email in time", async () => {
+      9 |     await new Promise((resolve) => setTimeout(resolve, 400));
+
+      at Object.toEqual (src/orders/invoice.test.js:6:24)
+
+  ● invoice › sends the email in time
+
+    thrown: "Exceeded timeout of 100 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      at _getError (node_modules/jest-circus/build/jestAdapterInit.js:1985:12)
+          at Array.map (<anonymous>)
+
+    Cause:
+        thrown: "Exceeded timeout of 100 ms for a test.
+        Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+           6 |     expect(invoice(7)).toEqual({ id: 7, number: "INV-0007", status: "open", lines: [{ sku: "BK-1", qty: 2 }], totals: { net: 25, tax: 2.5, gross: 27.5 } });
+           7 |   });
+        >  8 |   test("sends the email in time", async () => {
+             |   ^
+           9 |     await new Promise((resolve) => setTimeout(resolve, 400));
+          10 |   }, 100);
+          11 |   test("renders the pdf header", () => {
+
+          at test (src/orders/invoice.test.js:8:3)
+          at Object.describe (src/orders/invoice.test.js:4:1)
+
+  ● invoice › renders the pdf header
+
+    expect(received).toMatchSnapshot()
+
+    Snapshot name: `invoice renders the pdf header 1`
+
+    - Snapshot  - 1
+    + Received  + 1
+
+      {
+    -   "issuer": "Store Inc",
+    +   "issuer": "Store Ltd",
+        "lines": 1,
+        "title": "Invoice INV-7",
+      }
+
+      10 |   }, 100);
+      11 |   test("renders the pdf header", () => {
+    > 12 |     expect({ title: "Invoice INV-7", issuer: "Store Ltd", lines: 1 }).toMatchSnapshot();
+         |                                                                       ^
+      13 |   });
+      14 | });
+      15 |
+
+      at Object.toMatchSnapshot (src/orders/invoice.test.js:12:71)
+
+ › 1 snapshot failed.
+PASS src/modules/module53.test.js
+  module 53
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module121.test.js
+  module 121
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module76.test.js
+  module 76
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings (3 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module140.test.js
+  module 140
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (4 ms)
+
+PASS src/modules/module19.test.js
+  module 19
+    ✓ handles case 1 with the default settings (3 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module87.test.js
+  module 87
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module61.test.js
+  module 61
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module36.test.js
+  module 36
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module39.test.js
+  module 39
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module106.test.js
+  module 106
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module2.test.js
+  module 2
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module68.test.js
+  module 68
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module124.test.js
+  module 124
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module55.test.js
+  module 55
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module128.test.js
+  module 128
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings (6 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module40.test.js
+  module 40
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module83.test.js
+  module 83
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module8.test.js
+  module 8
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (2 ms)
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module28.test.js
+  module 28
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module126.test.js
+  module 126
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module125.test.js
+  module 125
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module18.test.js
+  module 18
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module141.test.js
+  module 141
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module93.test.js
+  module 93
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module102.test.js
+  module 102
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module131.test.js
+  module 131
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module111.test.js
+  module 111
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module9.test.js
+  module 9
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module32.test.js
+  module 32
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module84.test.js
+  module 84
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module3.test.js
+  module 3
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module15.test.js
+  module 15
+    ✓ handles case 1 with the default settings (14 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module107.test.js
+  module 107
+    ✓ handles case 1 with the default settings (39 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module129.test.js
+  module 129
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module37.test.js
+  module 37
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module85.test.js
+  module 85
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module11.test.js
+  module 11
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module95.test.js
+  module 95
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module112.test.js
+  module 112
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (4 ms)
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module20.test.js
+  module 20
+    ✓ handles case 1 with the default settings (9 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module78.test.js
+  module 78
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module56.test.js
+  module 56
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module5.test.js
+  module 5
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module98.test.js
+  module 98
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module31.test.js
+  module 31
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module108.test.js
+  module 108
+    ✓ handles case 1 with the default settings (19 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module109.test.js
+  module 109
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (10 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module86.test.js
+  module 86
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module16.test.js
+  module 16
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module143.test.js
+  module 143
+    ✓ handles case 1 with the default settings (4 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module72.test.js
+  module 72
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (8 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module12.test.js
+  module 12
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module30.test.js
+  module 30
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module24.test.js
+  module 24
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module103.test.js
+  module 103
+    ✓ handles case 1 with the default settings (4 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module139.test.js
+  module 139
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module145.test.js
+  module 145
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module118.test.js
+  module 118
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module22.test.js
+  module 22
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module47.test.js
+  module 47
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module70.test.js
+  module 70
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module1.test.js
+  module 1
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module35.test.js
+  module 35
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module45.test.js
+  module 45
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module135.test.js
+  module 135
+    ✓ handles case 1 with the default settings (2 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (2 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module7.test.js
+  module 7
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module52.test.js
+  module 52
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module54.test.js
+  module 54
+    ✓ handles case 1 with the default settings (10 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module73.test.js
+  module 73
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module110.test.js
+  module 110
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (12 ms)
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (2 ms)
+
+PASS src/modules/module94.test.js
+  module 94
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module101.test.js
+  module 101
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module10.test.js
+  module 10
+    ✓ handles case 1 with the default settings (4 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module59.test.js
+  module 59
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module130.test.js
+  module 130
+    ✓ handles case 1 with the default settings (4 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module6.test.js
+  module 6
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings (6 ms)
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module46.test.js
+  module 46
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module58.test.js
+  module 58
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module127.test.js
+  module 127
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module63.test.js
+  module 63
+    ✓ handles case 1 with the default settings (12 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (2 ms)
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings (3 ms)
+
+PASS src/modules/module43.test.js
+  module 43
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module27.test.js
+  module 27
+    ✓ handles case 1 with the default settings (2 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module96.test.js
+  module 96
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module17.test.js
+  module 17
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module48.test.js
+  module 48
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module105.test.js
+  module 105
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module137.test.js
+  module 137
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (12 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module42.test.js
+  module 42
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module120.test.js
+  module 120
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module60.test.js
+  module 60
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module34.test.js
+  module 34
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module26.test.js
+  module 26
+    ✓ handles case 1 with the default settings (20 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module29.test.js
+  module 29
+    ✓ handles case 1 with the default settings (13 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module23.test.js
+  module 23
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module136.test.js
+  module 136
+    ✓ handles case 1 with the default settings (2 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module33.test.js
+  module 33
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (34 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module144.test.js
+  module 144
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module113.test.js
+  module 113
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module4.test.js
+  module 4
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module66.test.js
+  module 66
+    ✓ handles case 1 with the default settings (2 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (6 ms)
+
+PASS src/modules/module25.test.js
+  module 25
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module90.test.js
+  module 90
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module14.test.js
+  module 14
+    ✓ handles case 1 with the default settings (2 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module116.test.js
+  module 116
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module21.test.js
+  module 21
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (9 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module117.test.js
+  module 117
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module89.test.js
+  module 89
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module74.test.js
+  module 74
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module79.test.js
+  module 79
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module80.test.js
+  module 80
+    ✓ handles case 1 with the default settings (2 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module119.test.js
+  module 119
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module75.test.js
+  module 75
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module51.test.js
+  module 51
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module132.test.js
+  module 132
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module97.test.js
+  module 97
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module62.test.js
+  module 62
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+PASS src/modules/module64.test.js
+  module 64
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module88.test.js
+  module 88
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module123.test.js
+  module 123
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module138.test.js
+  module 138
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings (2 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module99.test.js
+  module 99
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module122.test.js
+  module 122
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module133.test.js
+  module 133
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module81.test.js
+  module 81
+    ✓ handles case 1 with the default settings
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module114.test.js
+  module 114
+    ✓ handles case 1 with the default settings (2 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module82.test.js
+  module 82
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (3 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module71.test.js
+  module 71
+    ✓ handles case 1 with the default settings (4 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module134.test.js
+  module 134
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (2 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module115.test.js
+  module 115
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings (1 ms)
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module57.test.js
+  module 57
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings (1 ms)
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module69.test.js
+  module 69
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings (1 ms)
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module38.test.js
+  module 38
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings
+
+PASS src/modules/module13.test.js
+  module 13
+    ✓ handles case 1 with the default settings (1 ms)
+    ✓ handles case 2 with the default settings
+    ✓ handles case 3 with the default settings (1 ms)
+    ✓ handles case 4 with the default settings
+    ✓ handles case 5 with the default settings
+    ✓ handles case 6 with the default settings (1 ms)
+
+Summary of all failing tests
+FAIL src/modules/module77.test.js
+  ● module 77 › keeps the cache warm
+
+    expect(received).toBeDefined()
+
+    Received: undefined
+
+       6 |   test("handles case 5 with the default settings", () => { expect(5 * 77).toBe(385); });
+       7 |   test("handles case 6 with the default settings", () => { expect(6 * 77).toBe(462); });
+    >  8 |   test("keeps the cache warm", () => { expect(new Map([["a", 1]]).get("b")).toBeDefined(); });
+         |                                                                             ^
+       9 | });
+      10 |
+
+      at Object.toBeDefined (src/modules/module77.test.js:8:77)
+
+FAIL src/catalog/import.test.js
+  ● Test suite failed to run
+
+    Cannot find module './csv' from 'src/catalog/import.test.js'
+
+    > 1 | const { parseCsv } = require("./csv");
+        |                      ^
+      2 | test("imports a csv", () => { expect(parseCsv("a,b")).toEqual([["a", "b"]]); });
+      3 |
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.require (src/catalog/import.test.js:1:22)
+
+FAIL src/orders/pricing.test.js
+  ● pricing › coupon takes its percent off
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 33.4
+    Received: 33.3
+
+      4 |   test("subtotal adds every line", () => { expect(subtotal(order)).toBe(37); });
+      5 |   test("coupon takes its percent off", () => {
+    > 6 |     expect(applyCoupon({ ...order, coupon: { code: "TEN", percent: 10 } })).toBe(33.4);
+        |                                                                             ^
+      7 |   });
+      8 |   test("no coupon means full price", () => { expect(applyCoupon(order)).toBe(37); });
+      9 |   test("tax uses the rate of the sku prefix", () => {
+
+      at Object.toBe (src/orders/pricing.test.js:6:77)
+
+  ● pricing › no coupon means full price
+
+    TypeError: Cannot read properties of undefined (reading 'percent')
+
+      4 | function applyCoupon(order) {
+      5 |   const base = subtotal(order);
+    > 6 |   return base - base * (order.coupon.percent / 100);
+        |                                      ^
+      7 | }
+      8 | function taxFor(order, rates) {
+      9 |   return order.lines.reduce((sum, line) => sum + line.price * line.qty * rates[line.sku.slice(0, 2)].rate, 0);
+
+      at percent (src/orders/pricing.js:6:38)
+      at Object.applyCoupon (src/orders/pricing.test.js:8:53)
+
+  ● pricing › tax uses the rate of the sku prefix
+
+    TypeError: Cannot read properties of undefined (reading 'rate')
+
+       7 | }
+       8 | function taxFor(order, rates) {
+    >  9 |   return order.lines.reduce((sum, line) => sum + line.price * line.qty * rates[line.sku.slice(0, 2)].rate, 0);
+         |                                                                                                      ^
+      10 | }
+      11 | module.exports = { subtotal, applyCoupon, taxFor };
+      12 |
+
+      at rate (src/orders/pricing.js:9:102)
+          at Array.reduce (<anonymous>)
+      at reduce (src/orders/pricing.js:9:22)
+      at Object.taxFor (src/orders/pricing.test.js:10:12)
+
+FAIL src/catalog/search.test.js
+  ● catalog search › finds 3 items for "red"
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 3
+    Received length: 2
+    Received array:  ["red shoe", "red hat"]
+
+      3 | describe("catalog search", () => {
+      4 |   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]]) {
+    > 5 |     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHaveLength(n); });
+        |                                                                 ^
+      6 |   }
+      7 |   test("logs slow queries", () => {
+      8 |     for (let i = 0; i < 12; i++) console.log(`[search] query #${i} took ${200 + i}ms: SELECT * FROM items WHERE title LIKE '%red%'`);
+
+      at Object.toHaveLength (src/catalog/search.test.js:5:65)
+
+  ● catalog search › finds 3 items for "shoe"
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 3
+    Received length: 2
+    Received array:  ["red shoe", "blue shoe"]
+
+      3 | describe("catalog search", () => {
+      4 |   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]]) {
+    > 5 |     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHaveLength(n); });
+        |                                                                 ^
+      6 |   }
+      7 |   test("logs slow queries", () => {
+      8 |     for (let i = 0; i < 12; i++) console.log(`[search] query #${i} took ${200 + i}ms: SELECT * FROM items WHERE title LIKE '%red%'`);
+
+      at Object.toHaveLength (src/catalog/search.test.js:5:65)
+
+  ● catalog search › finds 2 items for "hat"
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 2
+    Received length: 1
+    Received array:  ["red hat"]
+
+      3 | describe("catalog search", () => {
+      4 |   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]]) {
+    > 5 |     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHaveLength(n); });
+        |                                                                 ^
+      6 |   }
+      7 |   test("logs slow queries", () => {
+      8 |     for (let i = 0; i < 12; i++) console.log(`[search] query #${i} took ${200 + i}ms: SELECT * FROM items WHERE title LIKE '%red%'`);
+
+      at Object.toHaveLength (src/catalog/search.test.js:5:65)
+
+FAIL src/orders/invoice.test.js
+  ● invoice › is created open with totals
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 1
+
+    @@ -4,11 +4,11 @@
+          Object {
+            "qty": 2,
+            "sku": "BK-1",
+          },
+        ],
+    -   "number": "INV-0007",
+    +   "number": "INV-7",
+        "status": "open",
+        "totals": Object {
+          "gross": 27.5,
+          "net": 25,
+          "tax": 2.5,
+
+      4 | describe("invoice", () => {
+      5 |   test("is created open with totals", () => {
+    > 6 |     expect(invoice(7)).toEqual({ id: 7, number: "INV-0007", status: "open", lines: [{ sku: "BK-1", qty: 2 }], totals: { net: 25, tax: 2.5, gross: 27.5 } });
+        |                        ^
+      7 |   });
+      8 |   test("sends the email in time", async () => {
+      9 |     await new Promise((resolve) => setTimeout(resolve, 400));
+
+      at Object.toEqual (src/orders/invoice.test.js:6:24)
+
+  ● invoice › sends the email in time
+
+    thrown: "Exceeded timeout of 100 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      at _getError (node_modules/jest-circus/build/jestAdapterInit.js:1985:12)
+          at Array.map (<anonymous>)
+
+    Cause:
+        thrown: "Exceeded timeout of 100 ms for a test.
+        Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+           6 |     expect(invoice(7)).toEqual({ id: 7, number: "INV-0007", status: "open", lines: [{ sku: "BK-1", qty: 2 }], totals: { net: 25, tax: 2.5, gross: 27.5 } });
+           7 |   });
+        >  8 |   test("sends the email in time", async () => {
+             |   ^
+           9 |     await new Promise((resolve) => setTimeout(resolve, 400));
+          10 |   }, 100);
+          11 |   test("renders the pdf header", () => {
+
+          at test (src/orders/invoice.test.js:8:3)
+          at Object.describe (src/orders/invoice.test.js:4:1)
+
+  ● invoice › renders the pdf header
+
+    expect(received).toMatchSnapshot()
+
+    Snapshot name: `invoice renders the pdf header 1`
+
+    - Snapshot  - 1
+    + Received  + 1
+
+      {
+    -   "issuer": "Store Inc",
+    +   "issuer": "Store Ltd",
+        "lines": 1,
+        "title": "Invoice INV-7",
+      }
+
+      10 |   }, 100);
+      11 |   test("renders the pdf header", () => {
+    > 12 |     expect({ title: "Invoice INV-7", issuer: "Store Ltd", lines: 1 }).toMatchSnapshot();
+         |                                                                       ^
+      13 |   });
+      14 | });
+      15 |
+
+      at Object.toMatchSnapshot (src/orders/invoice.test.js:12:71)
+
+
+Snapshot Summary
+ › 1 snapshot failed from 1 test suite. Inspect your code changes or run `npm run npx -- -u` to update them.
+
+Test Suites: 5 failed, 149 passed, 154 total
+Tests:       10 failed, 1 skipped, 1 todo, 905 passed, 917 total
+Snapshots:   1 failed, 1 total
+Time:        2.703 s
+Ran all test suites.

@@ -1,0 +1,91 @@
+$ vitest run
+
+ RUN  v5.1.2 /home/dev/orders
+
+ ❯ src/orders/shipping.test.ts (0 test)
+ ❯ src/orders/refund.test.ts (5 tests | 3 failed) 32ms
+   ❯ refund (3)
+     × partial refund keeps the rest paid 23ms
+   ❯ total (2)
+     × rounds to cents 2ms
+     × crashes on a missing line 1ms
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/orders/shipping.test.ts [ src/orders/shipping.test.ts ]
+Error: Cannot find module './shipping.ts' imported from /home/dev/orders/src/orders/shipping.test.ts
+ ❯ src/orders/shipping.test.ts:2:1
+      1| import { expect, test } from "vitest";
+      2| import { shipping } from "./shipping.ts";
+       | ^
+      3| test("free over 50", () => { expect(shipping(60)).toBe(0); });
+      4|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/orders/refund.test.ts > refund > partial refund keeps the rest paid
+AssertionError: expected { id: 7, paid: 30, refunded: 20 } to deeply equal { id: 7, paid: 30, refunded: 20, …(1) }
+
+- Expected
++ Received
+
+  {
+    "id": 7,
+    "paid": 30,
+    "refunded": 20,
+-   "status": "partially_refunded",
+  }
+
+ ❯ src/orders/refund.test.ts:5:45
+      3| describe("refund", () => {
+      4|   test("partial refund keeps the rest paid", () => {
+      5|     expect(refund({ id: 7, paid: 50 }, 20)).toEqual({ id: 7, paid: 30,…
+       |                                             ^
+      6|   });
+      7|   test("refund larger than payment throws", () => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  src/orders/refund.test.ts > total > rounds to cents
+AssertionError: expected 0.30000000000000004 to be 0.3 // Object.is equality
+
+- Expected
++ Received
+
+- 0.3
++ 0.30000000000000004
+
+ ❯ src/orders/refund.test.ts:17:45
+     15| describe("total", () => {
+     16|   test("rounds to cents", () => {
+     17|     expect(total([{ price: 0.1, qty: 3 }])).toBe(0.3);
+       |                                             ^
+     18|   });
+     19|   test("crashes on a missing line", () => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+ FAIL  src/orders/refund.test.ts > total > crashes on a missing line
+TypeError: Cannot read properties of undefined (reading 'price')
+ ❯ src/orders/refund.ts:7:49
+      5| }
+      6| export function total(lines: { price: number; qty: number }[]): number…
+      7|   return lines.reduce((sum, line) => sum + line.price * line.qty, 0);
+       |                                                 ^
+      8| }
+      9|
+ ❯ total src/orders/refund.ts:7:16
+ ❯ src/orders/refund.test.ts:21:12
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯
+
+
+ Test Files  2 failed | 6 passed (8)
+      Tests  3 failed | 50 passed (53)
+   Start at  23:40:02
+   Duration  379ms (import 41%, tests 25%, worker 21%, transform 12%, environment 1%)
+
+[ELIFECYCLE] Test failed. See above for more details.

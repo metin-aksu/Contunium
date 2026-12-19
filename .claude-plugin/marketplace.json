@@ -1,0 +1,17 @@
+{
+  "name": "contunium",
+  "description": "Contunium: keeps large tool output out of your coding agent's context window.",
+  "owner": {
+    "name": "Contunium"
+  },
+  "plugins": [
+    {
+      "name": "contunium",
+      "source": {
+        "source": "npm",
+        "package": "contunium"
+      },
+      "description": "Long command output and big log or data file reads are indexed locally; the agent gets a short summary and searches for the rest."
+    }
+  ]
+}

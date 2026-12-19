@@ -1,0 +1,139 @@
+FAIL src/cart.test.js
+  total
+    ✓ sums prices (2 ms)
+    ✓ empty cart is zero
+    ✕ rounds to cents (2 ms)
+  discount
+    ✓ TEN takes ten percent (1 ms)
+    ✓ unknown code changes nothing
+
+  ● total › rounds to cents
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 0.3
+    Received: 0.30000000000000004
+
+      3 |   test("sums prices", () => { expect(total([{ price: 2, qty: 3 }, { price: 1, qty: 1 }])).toBe(7); });
+      4 |   test("empty cart is zero", () => { expect(total([])).toBe(0); });
+    > 5 |   test("rounds to cents", () => { expect(total([{ price: 0.1, qty: 3 }])).toBe(0.3); });
+        |                                                                           ^
+      6 | });
+      7 | describe("discount", () => {
+      8 |   test("TEN takes ten percent", () => { expect(discount(100, "TEN")).toBe(90); });
+
+      at Object.toBe (src/cart.test.js:5:75)
+
+FAIL src/refund.test.js
+  refund
+    ✕ partial refund keeps the rest paid (3 ms)
+    ✓ refund larger than payment throws (4 ms)
+
+  ● refund › partial refund keeps the rest paid
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 0
+
+      Object {
+        "id": 7,
+        "paid": 30,
+        "refunded": 20,
+    -   "status": "partially_refunded",
+      }
+
+      3 |   test("partial refund keeps the rest paid", () => {
+      4 |     const order = { id: 7, paid: 50 };
+    > 5 |     expect(refund(order, 20)).toEqual({ id: 7, paid: 30, refunded: 20, status: "partially_refunded" });
+        |                               ^
+      6 |   });
+      7 |   test("refund larger than payment throws", () => {
+      8 |     expect(() => refund({ id: 8, paid: 10 }, 20)).toThrow("refund exceeds payment");
+
+      at Object.toEqual (src/refund.test.js:5:31)
+
+FAIL src/broken.test.js
+  ● Test suite failed to run
+
+    Cannot find module './shipping' from 'src/broken.test.js'
+
+    > 1 | const { shipping } = require("./shipping");
+        |                      ^
+      2 | test("free over 50", () => { expect(shipping(60)).toBe(0); });
+      3 |
+
+      at Resolver._throwModNotFoundError (node_modules/jest-resolve/build/index.js:1031:11)
+      at Object.require (src/broken.test.js:1:22)
+
+PASS src/util6.test.js
+  util 6
+    ✓ case 1 of util 6
+    ✓ case 2 of util 6
+    ✓ case 3 of util 6
+    ✓ case 4 of util 6 (1 ms)
+    ✓ case 5 of util 6
+    ✓ case 6 of util 6
+    ✓ case 7 of util 6
+    ✓ case 8 of util 6
+
+PASS src/util2.test.js
+  util 2
+    ✓ case 1 of util 2
+    ✓ case 2 of util 2 (1 ms)
+    ✓ case 3 of util 2
+    ✓ case 4 of util 2
+    ✓ case 5 of util 2 (1 ms)
+    ✓ case 6 of util 2
+    ✓ case 7 of util 2
+    ✓ case 8 of util 2
+
+PASS src/util5.test.js
+  util 5
+    ✓ case 1 of util 5
+    ✓ case 2 of util 5
+    ✓ case 3 of util 5
+    ✓ case 4 of util 5
+    ✓ case 5 of util 5
+    ✓ case 6 of util 5
+    ✓ case 7 of util 5
+    ✓ case 8 of util 5
+
+PASS src/util4.test.js
+  util 4
+    ✓ case 1 of util 4 (1 ms)
+    ✓ case 2 of util 4
+    ✓ case 3 of util 4 (1 ms)
+    ✓ case 4 of util 4
+    ✓ case 5 of util 4
+    ✓ case 6 of util 4 (1 ms)
+    ✓ case 7 of util 4
+    ✓ case 8 of util 4
+
+PASS src/util3.test.js
+  util 3
+    ✓ case 1 of util 3
+    ✓ case 2 of util 3
+    ✓ case 3 of util 3
+    ✓ case 4 of util 3 (1 ms)
+    ✓ case 5 of util 3
+    ✓ case 6 of util 3
+    ✓ case 7 of util 3 (1 ms)
+    ✓ case 8 of util 3
+
+PASS src/util1.test.js
+  util 1
+    ✓ case 1 of util 1
+    ✓ case 2 of util 1
+    ✓ case 3 of util 1
+    ✓ case 4 of util 1
+    ✓ case 5 of util 1
+    ✓ case 6 of util 1
+    ✓ case 7 of util 1
+    ✓ case 8 of util 1 (1 ms)
+
+Test Suites: 3 failed, 6 passed, 9 total
+Tests:       2 failed, 53 passed, 55 total
+Snapshots:   0 total
+Time:        0.434 s, estimated 1 s
+Ran all test suites.

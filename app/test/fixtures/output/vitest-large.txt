@@ -1,0 +1,385 @@
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/dev/store[39m
+
+ [32m✓[39m src/modules/module54.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+[90mstdout[2m | src/catalog/search.test.ts[2m > [22m[2mcatalog search[2m > [22m[2mlogs slow queries
+[22m[39m[search] query #0 took 200ms: SELECT * FROM items WHERE title LIKE '%red%'
+[search] query #1 took 201ms: SELECT * FROM items WHERE title LIKE '%red%'
+[search] query #2 took 202ms: SELECT * FROM items WHERE title LIKE '%red%'
+[search] query #3 took 203ms: SELECT * FROM items WHERE title LIKE '%red%'
+[search] query #4 took 204ms: SELECT * FROM items WHERE title LIKE '%red%'
+[search] query #5 took 205ms: SELECT * FROM items WHERE title LIKE '%red%'
+[search] query #6 took 206ms: SELECT * FROM items WHERE title LIKE '%red%'
+[search] query #7 took 207ms: SELECT * FROM items WHERE title LIKE '%red%'
+[search] query #8 took 208ms: SELECT * FROM items WHERE title LIKE '%red%'
+[search] query #9 took 209ms: SELECT * FROM items WHERE title LIKE '%red%'
+[search] query #10 took 210ms: SELECT * FROM items WHERE title LIKE '%red%'
+[search] query #11 took 211ms: SELECT * FROM items WHERE title LIKE '%red%'
+
+[90mstderr[2m | src/catalog/search.test.ts[2m > [22m[2mcatalog search[2m > [22m[2mlogs slow queries
+[22m[39m[search] index is stale, rebuilding in background
+
+ [31m❯[39m src/catalog/search.test.ts [2m([22m[2m4 tests[22m[2m | [22m[31m3 failed[39m[2m)[22m[32m 26[2mms[22m[39m
+   [31m❯[39m catalog search [2m(4)[22m
+[31m     [31m×[31m finds 3 items for "red"[39m[32m 18[2mms[22m[39m
+[31m     [31m×[31m finds 3 items for "shoe"[39m[32m 2[2mms[22m[39m
+[31m     [31m×[31m finds 2 items for "hat"[39m[32m 1[2mms[22m[39m
+     [32m✓[39m logs slow queries[32m 2[2mms[22m[39m
+ [32m✓[39m src/modules/module83.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/modules/module40.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+ [31m❯[39m src/catalog/import.test.ts [2m([22m[2m0 test[22m[2m)[22m
+ [32m✓[39m src/modules/module63.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m src/modules/module37.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/modules/module95.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/modules/module30.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [31m❯[39m src/orders/pricing.test.ts [2m([22m[2m6 tests[22m[2m | [22m[31m2 failed[39m[2m | [22m[33m1 skipped[39m[2m | [22m[90m1 todo[39m[2m)[22m[32m 11[2mms[22m[39m
+   [31m❯[39m pricing [2m(6)[22m
+     [32m✓[39m subtotal adds every line[32m 3[2mms[22m[39m
+     [32m✓[39m coupon takes its percent off[32m 0[2mms[22m[39m
+[31m     [31m×[31m no coupon means full price[39m[32m 4[2mms[22m[39m
+[31m     [31m×[31m tax uses the rate of the sku prefix[39m[32m 1[2mms[22m[39m
+     [2m[90m↓[39m[22m multi-currency orders
+     [2m[90m□[39m[22m rounding per line
+ [31m❯[39m src/orders/invoice.test.ts [2m([22m[2m3 tests[22m[2m | [22m[31m2 failed[39m[2m)[22m[32m 129[2mms[22m[39m
+   [31m❯[39m invoice [2m(3)[22m
+[31m     [31m×[31m is created open with totals[39m[32m 17[2mms[22m[39m
+[31m     [31m×[31m sends the email in time[39m[32m 106[2mms[22m[39m
+     [32m✓[39m background sync does not throw[32m 3[2mms[22m[39m
+ [32m✓[39m src/modules/module146.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module136.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module108.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module142.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/modules/module143.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/modules/module6.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+[90mstdout[2m | src/modules/module50.test.ts[2m > [22m[2mmodule 50[2m > [22m[2mprints progress
+[22m[39mmodule 50 step [33m0[39m done
+module 50 step [33m1[39m done
+module 50 step [33m2[39m done
+module 50 step [33m3[39m done
+module 50 step [33m4[39m done
+
+ [32m✓[39m src/modules/module57.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module97.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 27[2mms[22m[39m
+ [32m✓[39m src/modules/module35.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 29[2mms[22m[39m
+ [32m✓[39m src/modules/module50.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/modules/module93.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/modules/module19.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m src/modules/module81.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module77.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module72.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/modules/module125.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module105.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/modules/module133.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+[90mstdout[2m | src/modules/module100.test.ts[2m > [22m[2mmodule 100[2m > [22m[2mprints progress
+[22m[39mmodule 100 step [33m0[39m done
+module 100 step [33m1[39m done
+module 100 step [33m2[39m done
+module 100 step [33m3[39m done
+module 100 step [33m4[39m done
+
+ [32m✓[39m src/modules/module100.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m src/modules/module24.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module145.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module60.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module67.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m src/modules/module137.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/modules/module32.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+[90mstdout[2m | src/modules/module150.test.ts[2m > [22m[2mmodule 150[2m > [22m[2mprints progress
+[22m[39mmodule 150 step [33m0[39m done
+module 150 step [33m1[39m done
+module 150 step [33m2[39m done
+module 150 step [33m3[39m done
+module 150 step [33m4[39m done
+
+ [32m✓[39m src/modules/module150.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m src/modules/module148.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m src/modules/module76.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m src/modules/module117.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/modules/module147.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m src/modules/module127.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 88[2mms[22m[39m
+ [32m✓[39m src/modules/module130.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module62.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module87.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/modules/module79.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module111.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m src/modules/module44.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/modules/module55.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/modules/module53.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module131.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module42.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module31.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m src/modules/module59.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module56.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module99.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module27.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module74.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module106.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module12.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module4.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/modules/module10.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/modules/module107.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/modules/module102.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module101.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module124.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module47.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m src/modules/module5.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/modules/module43.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m src/modules/module28.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/modules/module89.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 39[2mms[22m[39m
+ [32m✓[39m src/modules/module121.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m src/modules/module112.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module41.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module22.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module126.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module68.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/modules/module36.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module3.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module129.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/modules/module73.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module92.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module114.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module96.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module17.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module14.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module58.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m src/modules/module29.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module109.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/modules/module11.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module71.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module33.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/modules/module110.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/modules/module86.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module132.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module149.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module34.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module52.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m src/modules/module123.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/modules/module104.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/modules/module98.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module21.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m src/modules/module16.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module49.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/modules/module70.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module23.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module141.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/modules/module13.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m src/modules/module85.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module90.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module116.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module84.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module7.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module138.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/modules/module91.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/modules/module88.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module18.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/modules/module144.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module9.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/modules/module115.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m src/modules/module78.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/modules/module26.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module2.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module118.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module113.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module122.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/modules/module135.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/modules/module20.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 32[2mms[22m[39m
+ [32m✓[39m src/modules/module119.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module120.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module25.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module103.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module51.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m src/modules/module140.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m src/modules/module45.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/modules/module46.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module61.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m src/modules/module139.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module8.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/modules/module69.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+ [32m✓[39m src/modules/module66.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m src/modules/module94.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [32m✓[39m src/modules/module15.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+ [32m✓[39m src/modules/module134.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module64.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module80.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m src/modules/module75.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module48.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m src/modules/module38.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module82.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m src/modules/module39.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module65.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module128.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m src/modules/module1.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Suites 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/catalog/import.test.ts[2m [ src/catalog/import.test.ts ][22m
+[31m[1mError[22m: Cannot find module './csv.ts' imported from /home/dev/store/src/catalog/import.test.ts[39m
+[36m [2m❯[22m src/catalog/import.test.ts:[2m2:1[22m[39m
+    [90m  1|[39m [35mimport[39m { expect[33m,[39m test } [35mfrom[39m [32m"vitest"[39m[33m;[39m
+    [90m  2|[39m [35mimport[39m { parseCsv } [35mfrom[39m [32m"./csv.ts"[39m[33m;[39m
+    [90m   |[39m [31m^[39m
+    [90m  3|[39m test("imports a csv", () => { expect(parseCsv("a,b")).toEqual([["a", "…
+    [90m  4|[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/8]⎯[22m[39m
+
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 7 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/catalog/search.test.ts[2m > [22mcatalog search[2m > [22mfinds 3 items for "red"
+[31m[1mAssertionError[22m: expected [ 'red shoe', 'red hat' ] to have a length of 3 but got 2[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 3[39m
+[31m+ 2[39m
+
+[36m [2m❯[22m src/catalog/search.test.ts:[2m6:65[22m[39m
+    [90m  4|[39m [34mdescribe[39m([32m"catalog search"[39m[33m,[39m () [33m=>[39m {
+    [90m  5|[39m   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]] as const)…
+    [90m  6|[39m     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHave…
+    [90m   |[39m                                                                 [31m^[39m
+    [90m  7|[39m   }
+    [90m  8|[39m   [34mtest[39m([32m"logs slow queries"[39m[33m,[39m () [33m=>[39m {
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/8]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/catalog/search.test.ts[2m > [22mcatalog search[2m > [22mfinds 3 items for "shoe"
+[31m[1mAssertionError[22m: expected [ 'red shoe', 'blue shoe' ] to have a length of 3 but got 2[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 3[39m
+[31m+ 2[39m
+
+[36m [2m❯[22m src/catalog/search.test.ts:[2m6:65[22m[39m
+    [90m  4|[39m [34mdescribe[39m([32m"catalog search"[39m[33m,[39m () [33m=>[39m {
+    [90m  5|[39m   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]] as const)…
+    [90m  6|[39m     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHave…
+    [90m   |[39m                                                                 [31m^[39m
+    [90m  7|[39m   }
+    [90m  8|[39m   [34mtest[39m([32m"logs slow queries"[39m[33m,[39m () [33m=>[39m {
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/8]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/catalog/search.test.ts[2m > [22mcatalog search[2m > [22mfinds 2 items for "hat"
+[31m[1mAssertionError[22m: expected [ 'red hat' ] to have a length of 2 but got 1[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 2[39m
+[31m+ 1[39m
+
+[36m [2m❯[22m src/catalog/search.test.ts:[2m6:65[22m[39m
+    [90m  4|[39m [34mdescribe[39m([32m"catalog search"[39m[33m,[39m () [33m=>[39m {
+    [90m  5|[39m   for (const [q, n] of [["red", 3], ["shoe", 3], ["hat", 2]] as const)…
+    [90m  6|[39m     test(`finds ${n} items for "${q}"`, () => { expect(find(q)).toHave…
+    [90m   |[39m                                                                 [31m^[39m
+    [90m  7|[39m   }
+    [90m  8|[39m   [34mtest[39m([32m"logs slow queries"[39m[33m,[39m () [33m=>[39m {
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/8]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/orders/invoice.test.ts[2m > [22minvoice[2m > [22mis created open with totals
+[31m[1mAssertionError[22m: expected { id: 7, number: 'INV-7', …(3) } to deeply equal { id: 7, number: 'INV-0007', …(3) }[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[33m@@ -4,11 +4,11 @@[39m
+[2m      {[22m
+[2m        "qty": 2,[22m
+[2m        "sku": "BK-1",[22m
+[2m      },[22m
+[2m    ],[22m
+[32m-   "number": "INV-0007",[39m
+[31m+   "number": "INV-7",[39m
+[2m    "status": "open",[22m
+[2m    "totals": {[22m
+[2m      "gross": 27.5,[22m
+[2m      "net": 25,[22m
+[2m      "tax": 2.5,[22m
+
+[36m [2m❯[22m src/orders/invoice.test.ts:[2m7:24[22m[39m
+    [90m  5|[39m [34mdescribe[39m([32m"invoice"[39m[33m,[39m () [33m=>[39m {
+    [90m  6|[39m   [34mtest[39m([32m"is created open with totals"[39m[33m,[39m () [33m=>[39m {
+    [90m  7|[39m     expect(invoice(7)).toEqual({ id: 7, number: "INV-0007", status: "o…
+    [90m   |[39m                        [31m^[39m
+    [90m  8|[39m   })[33m;[39m
+    [90m  9|[39m   [34mtest[39m([32m"sends the email in time"[39m[33m,[39m [35masync[39m () [33m=>[39m {
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/8]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/orders/invoice.test.ts[2m > [22minvoice[2m > [22msends the email in time
+[31m[1mTestTimeoutError[22m: Test timed out in 100ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".[39m
+[36m [2m❯[22m src/orders/invoice.test.ts:[2m9:3[22m[39m
+    [90m  7|[39m     expect(invoice(7)).toEqual({ id: 7, number: "INV-0007", status: "o…
+    [90m  8|[39m   })[33m;[39m
+    [90m  9|[39m   [34mtest[39m([32m"sends the email in time"[39m[33m,[39m [35masync[39m () [33m=>[39m {
+    [90m   |[39m   [31m^[39m
+    [90m 10|[39m     [35mawait[39m [35mnew[39m [33mPromise[39m((resolve) [33m=>[39m [34msetTimeout[39m(resolve[33m,[39m [34m400[39m))[33m;[39m
+    [90m 11|[39m   }[33m,[39m [34m100[39m)[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/8]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/orders/pricing.test.ts[2m > [22mpricing[2m > [22mno coupon means full price
+[31m[1mTypeError[22m: Cannot read properties of undefined (reading 'percent')[39m
+[36m [2m❯[22m applyCoupon src/orders/pricing.ts:[2m8:39[22m[39m
+    [90m  6|[39m [35mexport[39m [35mfunction[39m [34mapplyCoupon[39m(order[33m:[39m [33mOrder[39m)[33m:[39m number {
+    [90m  7|[39m   [35mconst[39m base [33m=[39m [34msubtotal[39m(order)[33m;[39m
+    [90m  8|[39m   [35mreturn[39m base [33m-[39m base [33m*[39m (order[33m.[39mcoupon[33m![39m[33m.[39mpercent [33m/[39m [34m100[39m)[33m;[39m
+    [90m   |[39m                                       [31m^[39m
+    [90m  9|[39m }
+    [90m 10|[39m export function taxFor(order: Order, rates: Record<string, number>): n…
+[90m [2m❯[22m src/orders/pricing.test.ts:[2m9:53[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/8]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m src/orders/pricing.test.ts[2m > [22mpricing[2m > [22mtax uses the rate of the sku prefix
+[31m[1mTypeError[22m: Cannot read properties of undefined (reading 'rate')[39m
+[36m [2m❯[22m src/orders/pricing.ts:[2m11:102[22m[39m
+    [90m  9|[39m }
+    [90m 10|[39m export function taxFor(order: Order, rates: Record<string, number>): n…
+    [90m 11|[39m   return order.lines.reduce((sum, line) => sum + line.price * line.qty…
+    [90m   |[39m                                                                                                      [31m^[39m
+    [90m 12|[39m }
+    [90m 13|[39m
+[90m [2m❯[22m taxFor src/orders/pricing.ts:[2m11:22[22m[39m
+[90m [2m❯[22m src/orders/pricing.test.ts:[2m11:12[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/8]⎯[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯[39m[1m[41m Unhandled Errors [49m[22m[31m⎯⎯⎯⎯⎯⎯[39m
+[31m[1m
+Vitest caught 1 unhandled error during the test run.
+This might cause false positive tests. Resolve unhandled errors to make sure your tests are not affected.[22m[39m
+
+[31m⎯⎯⎯⎯⎯[39m[1m[41m Uncaught Exception [49m[22m[31m⎯⎯⎯⎯⎯[39m
+[31m[1mError[22m: sync worker crashed: connection refused 127.0.0.1:5432[39m
+[36m [2m❯[22m Timeout._onTimeout src/orders/invoice.test.ts:[2m13:30[22m[39m
+    [90m 11|[39m   }[33m,[39m [34m100[39m)[33m;[39m
+    [90m 12|[39m   [34mtest[39m([32m"background sync does not throw"[39m[33m,[39m () [33m=>[39m {
+    [90m 13|[39m     setTimeout(() => { throw new Error("sync worker crashed: connectio…
+    [90m   |[39m                              [31m^[39m
+    [90m 14|[39m   })[33m;[39m
+    [90m 15|[39m })[33m;[39m
+[90m [2m❯[22m listOnTimeout node:internal/timers:[2m685:17[22m[39m
+[90m [2m❯[22m process.processTimers node:internal/timers:[2m618:7[22m[39m
+
+[31mThis error originated in "[1msrc/orders/invoice.test.ts[22m" test file. It doesn't mean the error was thrown inside the file itself, but while it was running.[39m
+[31m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[39m
+
+
+[2m Test Files [22m [1m[31m4 failed[39m[22m[2m | [22m[1m[32m150 passed[39m[22m[90m (154)[39m
+[2m      Tests [22m [1m[31m7 failed[39m[22m[2m | [22m[1m[32m907 passed[39m[22m[2m | [22m[33m1 skipped[39m[2m | [22m[90m1 todo[39m[90m (916)[39m
+[2m     Errors [22m [1m[31m1 error[39m[22m
+[2m   Start at [22m 01:30:33
+[2m   Duration [22m 6.99s[2m (import 44%, tests 22%, transform 17%, worker 16%, environment 1%)[22m
+
+[2m    Isolate [22m [33m154 workers spawned[39m[2m · ~397ms startup each (spawn + environment, per file)[22m
+[2m            [22m [2mat least ~5.16s faster with [22m[33misolate: false[39m[2m — reuses workers across files instead of one per file[22m
+

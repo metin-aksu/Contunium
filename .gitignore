@@ -1,0 +1,14 @@
+# Kişisel Claude Code ayarları (makineye özel hafıza klasörü yolu), git'e girmez
+.claude/settings.local.json
+
+# macOS klasör meta verisi
+.DS_Store
+
+/assets
+/assets/*
+/.claude
+/.claude/*
+
+# Geliştirme belgeleri (proje rehberi, yol haritası, kararlar) yalnızca bu makinede
+/CLAUDE.md
+/app/docs

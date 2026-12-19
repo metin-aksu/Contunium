@@ -1,0 +1,907 @@
+FAIL src/rules.test.js
+  ● rate limit rules › tier 1 gets 10 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 11
+    Received: 10
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 2 gets 20 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 21
+    Received: 40
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 3 gets 30 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 31
+    Received: 30
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 4 gets 40 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 41
+    Received: 80
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 5 gets 50 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 51
+    Received: 50
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 6 gets 60 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 61
+    Received: 120
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 7 gets 70 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 71
+    Received: 70
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 8 gets 80 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 81
+    Received: 160
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 9 gets 90 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 91
+    Received: 90
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 10 gets 100 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 101
+    Received: 200
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 11 gets 110 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 111
+    Received: 110
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 12 gets 120 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 121
+    Received: 240
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 13 gets 130 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 131
+    Received: 130
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 14 gets 140 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 141
+    Received: 280
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 15 gets 150 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 151
+    Received: 150
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 16 gets 160 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 161
+    Received: 320
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 17 gets 170 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 171
+    Received: 170
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 18 gets 180 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 181
+    Received: 360
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 19 gets 190 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 191
+    Received: 190
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+  ● rate limit rules › tier 20 gets 200 requests
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 201
+    Received: 400
+
+      3 |   for (let i = 1; i <= 20; i++) {
+      4 |     test(`tier ${i} gets ${i * 10} requests`, () => {
+    > 5 |       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1);
+        |                                                        ^
+      6 |     });
+      7 |   }
+      8 | });
+
+      at Object.toBe (src/rules.test.js:5:56)
+
+FAIL src/routes.test.js
+  ● routes › GET /orders/1 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/2 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/3 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/4 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/5 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/6 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/7 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/8 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/9 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/10 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/11 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/12 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/13 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/14 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/15 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/16 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/17 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/18 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/19 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/20 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/21 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/22 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/23 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/24 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/25 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/26 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/27 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/28 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/29 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/30 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/31 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/32 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/33 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/34 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/35 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/36 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/37 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/38 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/39 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+  ● routes › GET /orders/40 answers 200
+
+    connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+
+      1 | async function get(path) {
+    > 2 |   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.split("/")[1]})`);
+        |         ^
+      3 | }
+      4 | module.exports = { get };
+      5 |
+
+      at get (src/client.js:2:9)
+      at Object.get (src/routes.test.js:5:21)
+
+Test Suites: 2 failed, 2 total
+Tests:       60 failed, 60 total
+Snapshots:   0 total
+Time:        0.905 s
+Ran all test suites.

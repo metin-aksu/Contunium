@@ -1,0 +1,507 @@
+
+ RUN  v5.1.2 /home/dev/api
+
+ ❯ src/rules.test.ts (20 tests | 20 failed) 20ms
+   ❯ rate limit rules (20)
+     × tier 1 gets 10 requests 9ms
+     × tier 2 gets 20 requests 1ms
+     × tier 3 gets 30 requests 1ms
+     × tier 4 gets 40 requests 1ms
+     × tier 5 gets 50 requests 1ms
+     × tier 6 gets 60 requests 0ms
+     × tier 7 gets 70 requests 0ms
+     × tier 8 gets 80 requests 0ms
+     × tier 9 gets 90 requests 1ms
+     × tier 10 gets 100 requests 1ms
+     × tier 11 gets 110 requests 0ms
+     × tier 12 gets 120 requests 0ms
+     × tier 13 gets 130 requests 0ms
+     × tier 14 gets 140 requests 0ms
+     × tier 15 gets 150 requests 0ms
+     × tier 16 gets 160 requests 0ms
+     × tier 17 gets 170 requests 0ms
+     × tier 18 gets 180 requests 0ms
+     × tier 19 gets 190 requests 0ms
+     × tier 20 gets 200 requests 0ms
+ ❯ src/routes.test.ts (40 tests | 40 failed) 17ms
+   ❯ routes (40)
+     × GET /orders/1 answers 200 5ms
+     × GET /orders/2 answers 200 0ms
+     × GET /orders/3 answers 200 0ms
+     × GET /orders/4 answers 200 0ms
+     × GET /orders/5 answers 200 0ms
+     × GET /orders/6 answers 200 0ms
+     × GET /orders/7 answers 200 0ms
+     × GET /orders/8 answers 200 0ms
+     × GET /orders/9 answers 200 0ms
+     × GET /orders/10 answers 200 0ms
+     × GET /orders/11 answers 200 0ms
+     × GET /orders/12 answers 200 0ms
+     × GET /orders/13 answers 200 0ms
+     × GET /orders/14 answers 200 0ms
+     × GET /orders/15 answers 200 0ms
+     × GET /orders/16 answers 200 0ms
+     × GET /orders/17 answers 200 0ms
+     × GET /orders/18 answers 200 0ms
+     × GET /orders/19 answers 200 0ms
+     × GET /orders/20 answers 200 0ms
+     × GET /orders/21 answers 200 0ms
+     × GET /orders/22 answers 200 0ms
+     × GET /orders/23 answers 200 0ms
+     × GET /orders/24 answers 200 0ms
+     × GET /orders/25 answers 200 0ms
+     × GET /orders/26 answers 200 0ms
+     × GET /orders/27 answers 200 0ms
+     × GET /orders/28 answers 200 0ms
+     × GET /orders/29 answers 200 0ms
+     × GET /orders/30 answers 200 0ms
+     × GET /orders/31 answers 200 0ms
+     × GET /orders/32 answers 200 0ms
+     × GET /orders/33 answers 200 0ms
+     × GET /orders/34 answers 200 0ms
+     × GET /orders/35 answers 200 0ms
+     × GET /orders/36 answers 200 0ms
+     × GET /orders/37 answers 200 0ms
+     × GET /orders/38 answers 200 0ms
+     × GET /orders/39 answers 200 0ms
+     × GET /orders/40 answers 200 0ms
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 60 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/routes.test.ts > routes > GET /orders/1 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/2 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/3 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/4 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/5 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/6 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/7 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/8 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/9 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/10 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/11 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/12 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/13 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/14 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/15 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/16 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/17 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/18 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/19 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/20 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/21 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/22 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/23 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/24 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/25 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/26 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/27 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/28 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/29 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/30 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/31 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/32 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/33 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/34 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/35 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/36 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/37 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/38 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/39 answers 200
+ FAIL  src/routes.test.ts > routes > GET /orders/40 answers 200
+Error: connect ECONNREFUSED 127.0.0.1:8080 (GET orders)
+ ❯ get src/client.ts:2:9
+      1| export async function get(path: string): Promise<{ status: number; bod…
+      2|   throw new Error(`connect ECONNREFUSED 127.0.0.1:8080 (GET ${path.spl…
+       |         ^
+      3| }
+      4|
+ ❯ src/routes.test.ts:6:21
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 1 gets 10 requests
+AssertionError: expected 10 to be 11 // Object.is equality
+
+- Expected
++ Received
+
+- 11
++ 10
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 2 gets 20 requests
+AssertionError: expected 40 to be 21 // Object.is equality
+
+- Expected
++ Received
+
+- 21
++ 40
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 3 gets 30 requests
+AssertionError: expected 30 to be 31 // Object.is equality
+
+- Expected
++ Received
+
+- 31
++ 30
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 4 gets 40 requests
+AssertionError: expected 80 to be 41 // Object.is equality
+
+- Expected
++ Received
+
+- 41
++ 80
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 5 gets 50 requests
+AssertionError: expected 50 to be 51 // Object.is equality
+
+- Expected
++ Received
+
+- 51
++ 50
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 6 gets 60 requests
+AssertionError: expected 120 to be 61 // Object.is equality
+
+- Expected
++ Received
+
+- 61
++ 120
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 7 gets 70 requests
+AssertionError: expected 70 to be 71 // Object.is equality
+
+- Expected
++ Received
+
+- 71
++ 70
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 8 gets 80 requests
+AssertionError: expected 160 to be 81 // Object.is equality
+
+- Expected
++ Received
+
+- 81
++ 160
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 9 gets 90 requests
+AssertionError: expected 90 to be 91 // Object.is equality
+
+- Expected
++ Received
+
+- 91
++ 90
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 10 gets 100 requests
+AssertionError: expected 200 to be 101 // Object.is equality
+
+- Expected
++ Received
+
+- 101
++ 200
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 11 gets 110 requests
+AssertionError: expected 110 to be 111 // Object.is equality
+
+- Expected
++ Received
+
+- 111
++ 110
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 12 gets 120 requests
+AssertionError: expected 240 to be 121 // Object.is equality
+
+- Expected
++ Received
+
+- 121
++ 240
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 13 gets 130 requests
+AssertionError: expected 130 to be 131 // Object.is equality
+
+- Expected
++ Received
+
+- 131
++ 130
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[14/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 14 gets 140 requests
+AssertionError: expected 280 to be 141 // Object.is equality
+
+- Expected
++ Received
+
+- 141
++ 280
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[15/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 15 gets 150 requests
+AssertionError: expected 150 to be 151 // Object.is equality
+
+- Expected
++ Received
+
+- 151
++ 150
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[16/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 16 gets 160 requests
+AssertionError: expected 320 to be 161 // Object.is equality
+
+- Expected
++ Received
+
+- 161
++ 320
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[17/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 17 gets 170 requests
+AssertionError: expected 170 to be 171 // Object.is equality
+
+- Expected
++ Received
+
+- 171
++ 170
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[18/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 18 gets 180 requests
+AssertionError: expected 360 to be 181 // Object.is equality
+
+- Expected
++ Received
+
+- 181
++ 360
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[19/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 19 gets 190 requests
+AssertionError: expected 190 to be 191 // Object.is equality
+
+- Expected
++ Received
+
+- 191
++ 190
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[20/21]⎯
+
+ FAIL  src/rules.test.ts > rate limit rules > tier 20 gets 200 requests
+AssertionError: expected 400 to be 201 // Object.is equality
+
+- Expected
++ Received
+
+- 201
++ 400
+
+ ❯ src/rules.test.ts:6:56
+      4|   for (let i = 1; i <= 20; i++) {
+      5|     test(`tier ${i} gets ${i * 10} requests`, () => {
+      6|       expect(limit(i % 2 ? "silver" : "gold", i * 10)).toBe(i * 10 + 1…
+       |                                                        ^
+      7|     });
+      8|   }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[21/21]⎯
+
+
+ Test Files  2 failed (2)
+      Tests  60 failed (60)
+   Start at  01:31:21
+   Duration  310ms (transform 39%, tests 27%, import 24%, worker 10%)
+

@@ -5,5 +5,8 @@
   "name": "contunium",
   "compatibility_date": "2026-12-16",
   "observability": { "enabled": true },
+  // Served only at contunium.com: no workers.dev address, no preview addresses.
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": { "directory": "." }
 }
